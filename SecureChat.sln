@@ -1,0 +1,67 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SecureChat.Server", "SecureChat\SecureChat.Server\SecureChat.Server.csproj", "{64D263BD-E195-959F-DD08-E7307106FE3F}"
+EndProject
+Project("{E53339B2-1760-4266-BCC7-CA923CBCF16C}") = "docker-compose", "docker-compose.dcproj", "{81DDED9D-158B-E303-5F62-77A2896D2A5A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Cryptography", "SecureChat\Cryptography\Cryptography.csproj", "{33BC6E00-BE5A-DEEF-1294-9F7896B563E7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SecureChat.Broker", "SecureChat\SecureChat.Broker\SecureChat.Broker.csproj", "{B2B9228D-9723-AF0B-1619-C1080EE08BCD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SecureChat.Database", "SecureChat\SecureChat.Database\SecureChat.Database.csproj", "{A6A0DBB4-C1D4-5F53-AD1E-2FF6536630C2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SecureChat.Common", "SecureChat\SecureChat.Common\SecureChat.Common.csproj", "{40DC2980-B46D-4DF7-EF13-7EDBCC0B12AE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SecureChat.NewClient", "SecureChat\SecureChat.NewClient\SecureChat.NewClient.csproj", "{F669ECB6-1BC1-C8F9-E42F-1054CF9147AB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SecureChat.Cryptography.Tests", "SecureChat\SecureChat.Cryptography.Tests\SecureChat.Cryptography.Tests.csproj", "{D5FDFF44-F433-9A32-4A38-BDF2CA4D4397}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{64D263BD-E195-959F-DD08-E7307106FE3F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{64D263BD-E195-959F-DD08-E7307106FE3F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{64D263BD-E195-959F-DD08-E7307106FE3F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{64D263BD-E195-959F-DD08-E7307106FE3F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{81DDED9D-158B-E303-5F62-77A2896D2A5A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{81DDED9D-158B-E303-5F62-77A2896D2A5A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{81DDED9D-158B-E303-5F62-77A2896D2A5A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{81DDED9D-158B-E303-5F62-77A2896D2A5A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{33BC6E00-BE5A-DEEF-1294-9F7896B563E7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{33BC6E00-BE5A-DEEF-1294-9F7896B563E7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{33BC6E00-BE5A-DEEF-1294-9F7896B563E7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{33BC6E00-BE5A-DEEF-1294-9F7896B563E7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B2B9228D-9723-AF0B-1619-C1080EE08BCD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B2B9228D-9723-AF0B-1619-C1080EE08BCD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B2B9228D-9723-AF0B-1619-C1080EE08BCD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B2B9228D-9723-AF0B-1619-C1080EE08BCD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A6A0DBB4-C1D4-5F53-AD1E-2FF6536630C2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A6A0DBB4-C1D4-5F53-AD1E-2FF6536630C2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A6A0DBB4-C1D4-5F53-AD1E-2FF6536630C2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A6A0DBB4-C1D4-5F53-AD1E-2FF6536630C2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{40DC2980-B46D-4DF7-EF13-7EDBCC0B12AE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{40DC2980-B46D-4DF7-EF13-7EDBCC0B12AE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{40DC2980-B46D-4DF7-EF13-7EDBCC0B12AE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{40DC2980-B46D-4DF7-EF13-7EDBCC0B12AE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F669ECB6-1BC1-C8F9-E42F-1054CF9147AB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F669ECB6-1BC1-C8F9-E42F-1054CF9147AB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F669ECB6-1BC1-C8F9-E42F-1054CF9147AB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F669ECB6-1BC1-C8F9-E42F-1054CF9147AB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D5FDFF44-F433-9A32-4A38-BDF2CA4D4397}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D5FDFF44-F433-9A32-4A38-BDF2CA4D4397}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D5FDFF44-F433-9A32-4A38-BDF2CA4D4397}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D5FDFF44-F433-9A32-4A38-BDF2CA4D4397}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4E67AFDD-4E64-464E-9F2A-4FDB7EDB0147}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,475 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\TorchPochmak\\Desktop\\Help\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F669ECB6-1BC1-C8F9-E42F-1054CF9147AB}|SecureChat\\SecureChat.NewClient\\SecureChat.NewClient.csproj|c:\\users\\torchpochmak\\desktop\\help\\securechat\\securechat.newclient\\viewmodels\\perschatviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F669ECB6-1BC1-C8F9-E42F-1054CF9147AB}|SecureChat\\SecureChat.NewClient\\SecureChat.NewClient.csproj|solutionrelative:securechat\\securechat.newclient\\viewmodels\\perschatviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F669ECB6-1BC1-C8F9-E42F-1054CF9147AB}|SecureChat\\SecureChat.NewClient\\SecureChat.NewClient.csproj|c:\\users\\torchpochmak\\desktop\\help\\securechat\\securechat.newclient\\views\\perschatview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F669ECB6-1BC1-C8F9-E42F-1054CF9147AB}|SecureChat\\SecureChat.NewClient\\SecureChat.NewClient.csproj|solutionrelative:securechat\\securechat.newclient\\views\\perschatview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F669ECB6-1BC1-C8F9-E42F-1054CF9147AB}|SecureChat\\SecureChat.NewClient\\SecureChat.NewClient.csproj|c:\\users\\torchpochmak\\desktop\\help\\securechat\\securechat.newclient\\views\\registerview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F669ECB6-1BC1-C8F9-E42F-1054CF9147AB}|SecureChat\\SecureChat.NewClient\\SecureChat.NewClient.csproj|solutionrelative:securechat\\securechat.newclient\\views\\registerview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F669ECB6-1BC1-C8F9-E42F-1054CF9147AB}|SecureChat\\SecureChat.NewClient\\SecureChat.NewClient.csproj|c:\\users\\torchpochmak\\desktop\\help\\securechat\\securechat.newclient\\views\\loginview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F669ECB6-1BC1-C8F9-E42F-1054CF9147AB}|SecureChat\\SecureChat.NewClient\\SecureChat.NewClient.csproj|solutionrelative:securechat\\securechat.newclient\\views\\loginview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F669ECB6-1BC1-C8F9-E42F-1054CF9147AB}|SecureChat\\SecureChat.NewClient\\SecureChat.NewClient.csproj|c:\\users\\torchpochmak\\desktop\\help\\securechat\\securechat.newclient\\views\\chatsview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F669ECB6-1BC1-C8F9-E42F-1054CF9147AB}|SecureChat\\SecureChat.NewClient\\SecureChat.NewClient.csproj|solutionrelative:securechat\\securechat.newclient\\views\\chatsview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F669ECB6-1BC1-C8F9-E42F-1054CF9147AB}|SecureChat\\SecureChat.NewClient\\SecureChat.NewClient.csproj|c:\\users\\torchpochmak\\desktop\\help\\securechat\\securechat.newclient\\views\\perschatview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F669ECB6-1BC1-C8F9-E42F-1054CF9147AB}|SecureChat\\SecureChat.NewClient\\SecureChat.NewClient.csproj|solutionrelative:securechat\\securechat.newclient\\views\\perschatview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F669ECB6-1BC1-C8F9-E42F-1054CF9147AB}|SecureChat\\SecureChat.NewClient\\SecureChat.NewClient.csproj|c:\\users\\torchpochmak\\desktop\\help\\securechat\\securechat.newclient\\views\\newchatdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F669ECB6-1BC1-C8F9-E42F-1054CF9147AB}|SecureChat\\SecureChat.NewClient\\SecureChat.NewClient.csproj|solutionrelative:securechat\\securechat.newclient\\views\\newchatdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64D263BD-E195-959F-DD08-E7307106FE3F}|SecureChat\\SecureChat.Server\\SecureChat.Server.csproj|c:\\users\\torchpochmak\\desktop\\help\\securechat\\securechat.server\\crypto\\diffiehellmangenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64D263BD-E195-959F-DD08-E7307106FE3F}|SecureChat\\SecureChat.Server\\SecureChat.Server.csproj|solutionrelative:securechat\\securechat.server\\crypto\\diffiehellmangenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F669ECB6-1BC1-C8F9-E42F-1054CF9147AB}|SecureChat\\SecureChat.NewClient\\SecureChat.NewClient.csproj|c:\\users\\torchpochmak\\desktop\\help\\securechat\\securechat.newclient\\services\\eventservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F669ECB6-1BC1-C8F9-E42F-1054CF9147AB}|SecureChat\\SecureChat.NewClient\\SecureChat.NewClient.csproj|solutionrelative:securechat\\securechat.newclient\\services\\eventservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64D263BD-E195-959F-DD08-E7307106FE3F}|SecureChat\\SecureChat.Server\\SecureChat.Server.csproj|c:\\users\\torchpochmak\\desktop\\help\\securechat\\securechat.server\\controllers\\chatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64D263BD-E195-959F-DD08-E7307106FE3F}|SecureChat\\SecureChat.Server\\SecureChat.Server.csproj|solutionrelative:securechat\\securechat.server\\controllers\\chatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64D263BD-E195-959F-DD08-E7307106FE3F}|SecureChat\\SecureChat.Server\\SecureChat.Server.csproj|c:\\users\\torchpochmak\\desktop\\help\\securechat\\securechat.server\\services\\redisconsumerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64D263BD-E195-959F-DD08-E7307106FE3F}|SecureChat\\SecureChat.Server\\SecureChat.Server.csproj|solutionrelative:securechat\\securechat.server\\services\\redisconsumerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40DC2980-B46D-4DF7-EF13-7EDBCC0B12AE}|SecureChat\\SecureChat.Common\\SecureChat.Common.csproj|c:\\users\\torchpochmak\\desktop\\help\\securechat\\securechat.common\\models\\chatstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40DC2980-B46D-4DF7-EF13-7EDBCC0B12AE}|SecureChat\\SecureChat.Common\\SecureChat.Common.csproj|solutionrelative:securechat\\securechat.common\\models\\chatstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F669ECB6-1BC1-C8F9-E42F-1054CF9147AB}|SecureChat\\SecureChat.NewClient\\SecureChat.NewClient.csproj|c:\\users\\torchpochmak\\desktop\\help\\securechat\\securechat.newclient\\views\\chatsview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F669ECB6-1BC1-C8F9-E42F-1054CF9147AB}|SecureChat\\SecureChat.NewClient\\SecureChat.NewClient.csproj|solutionrelative:securechat\\securechat.newclient\\views\\chatsview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F669ECB6-1BC1-C8F9-E42F-1054CF9147AB}|SecureChat\\SecureChat.NewClient\\SecureChat.NewClient.csproj|c:\\users\\torchpochmak\\desktop\\help\\securechat\\securechat.newclient\\converters\\bytearraytoimageconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F669ECB6-1BC1-C8F9-E42F-1054CF9147AB}|SecureChat\\SecureChat.NewClient\\SecureChat.NewClient.csproj|solutionrelative:securechat\\securechat.newclient\\converters\\bytearraytoimageconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F669ECB6-1BC1-C8F9-E42F-1054CF9147AB}|SecureChat\\SecureChat.NewClient\\SecureChat.NewClient.csproj|c:\\users\\torchpochmak\\desktop\\help\\securechat\\securechat.newclient\\services\\chatstoragemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F669ECB6-1BC1-C8F9-E42F-1054CF9147AB}|SecureChat\\SecureChat.NewClient\\SecureChat.NewClient.csproj|solutionrelative:securechat\\securechat.newclient\\services\\chatstoragemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F669ECB6-1BC1-C8F9-E42F-1054CF9147AB}|SecureChat\\SecureChat.NewClient\\SecureChat.NewClient.csproj|c:\\users\\torchpochmak\\desktop\\help\\securechat\\securechat.newclient\\viewmodels\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F669ECB6-1BC1-C8F9-E42F-1054CF9147AB}|SecureChat\\SecureChat.NewClient\\SecureChat.NewClient.csproj|solutionrelative:securechat\\securechat.newclient\\viewmodels\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F669ECB6-1BC1-C8F9-E42F-1054CF9147AB}|SecureChat\\SecureChat.NewClient\\SecureChat.NewClient.csproj|c:\\users\\torchpochmak\\desktop\\help\\securechat\\securechat.newclient\\viewmodels\\chatsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F669ECB6-1BC1-C8F9-E42F-1054CF9147AB}|SecureChat\\SecureChat.NewClient\\SecureChat.NewClient.csproj|solutionrelative:securechat\\securechat.newclient\\viewmodels\\chatsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33BC6E00-BE5A-DEEF-1294-9F7896B563E7}|SecureChat\\Cryptography\\Cryptography.csproj|c:\\users\\torchpochmak\\desktop\\help\\securechat\\cryptography\\interfaces\\isymmetricencryptionalgorithm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33BC6E00-BE5A-DEEF-1294-9F7896B563E7}|SecureChat\\Cryptography\\Cryptography.csproj|solutionrelative:securechat\\cryptography\\interfaces\\isymmetricencryptionalgorithm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5FDFF44-F433-9A32-4A38-BDF2CA4D4397}|SecureChat\\SecureChat.Cryptography.Tests\\SecureChat.Cryptography.Tests.csproj|c:\\users\\torchpochmak\\desktop\\help\\securechat\\securechat.cryptography.tests\\algorithmcomparisontests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5FDFF44-F433-9A32-4A38-BDF2CA4D4397}|SecureChat\\SecureChat.Cryptography.Tests\\SecureChat.Cryptography.Tests.csproj|solutionrelative:securechat\\securechat.cryptography.tests\\algorithmcomparisontests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F669ECB6-1BC1-C8F9-E42F-1054CF9147AB}|SecureChat\\SecureChat.NewClient\\SecureChat.NewClient.csproj|c:\\users\\torchpochmak\\desktop\\help\\securechat\\securechat.newclient\\services\\cryptoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F669ECB6-1BC1-C8F9-E42F-1054CF9147AB}|SecureChat\\SecureChat.NewClient\\SecureChat.NewClient.csproj|solutionrelative:securechat\\securechat.newclient\\services\\cryptoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5FDFF44-F433-9A32-4A38-BDF2CA4D4397}|SecureChat\\SecureChat.Cryptography.Tests\\SecureChat.Cryptography.Tests.csproj|c:\\users\\torchpochmak\\desktop\\help\\securechat\\securechat.cryptography.tests\\cryptotestbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5FDFF44-F433-9A32-4A38-BDF2CA4D4397}|SecureChat\\SecureChat.Cryptography.Tests\\SecureChat.Cryptography.Tests.csproj|solutionrelative:securechat\\securechat.cryptography.tests\\cryptotestbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33BC6E00-BE5A-DEEF-1294-9F7896B563E7}|SecureChat\\Cryptography\\Cryptography.csproj|c:\\users\\torchpochmak\\desktop\\help\\securechat\\cryptography\\rc5\\rc5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33BC6E00-BE5A-DEEF-1294-9F7896B563E7}|SecureChat\\Cryptography\\Cryptography.csproj|solutionrelative:securechat\\cryptography\\rc5\\rc5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33BC6E00-BE5A-DEEF-1294-9F7896B563E7}|SecureChat\\Cryptography\\Cryptography.csproj|c:\\users\\torchpochmak\\desktop\\help\\securechat\\cryptography\\rc5\\keyexpansion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33BC6E00-BE5A-DEEF-1294-9F7896B563E7}|SecureChat\\Cryptography\\Cryptography.csproj|solutionrelative:securechat\\cryptography\\rc5\\keyexpansion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33BC6E00-BE5A-DEEF-1294-9F7896B563E7}|SecureChat\\Cryptography\\Cryptography.csproj|c:\\users\\torchpochmak\\desktop\\help\\securechat\\cryptography\\ciphermode\\cbc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33BC6E00-BE5A-DEEF-1294-9F7896B563E7}|SecureChat\\Cryptography\\Cryptography.csproj|solutionrelative:securechat\\cryptography\\ciphermode\\cbc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33BC6E00-BE5A-DEEF-1294-9F7896B563E7}|SecureChat\\Cryptography\\Cryptography.csproj|c:\\users\\torchpochmak\\desktop\\help\\securechat\\cryptography\\ciphermode\\rd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33BC6E00-BE5A-DEEF-1294-9F7896B563E7}|SecureChat\\Cryptography\\Cryptography.csproj|solutionrelative:securechat\\cryptography\\ciphermode\\rd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33BC6E00-BE5A-DEEF-1294-9F7896B563E7}|SecureChat\\Cryptography\\Cryptography.csproj|c:\\users\\torchpochmak\\desktop\\help\\securechat\\cryptography\\contextcrypto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33BC6E00-BE5A-DEEF-1294-9F7896B563E7}|SecureChat\\Cryptography\\Cryptography.csproj|solutionrelative:securechat\\cryptography\\contextcrypto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33BC6E00-BE5A-DEEF-1294-9F7896B563E7}|SecureChat\\Cryptography\\Cryptography.csproj|c:\\users\\torchpochmak\\desktop\\help\\securechat\\cryptography\\ciphermode\\ctr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33BC6E00-BE5A-DEEF-1294-9F7896B563E7}|SecureChat\\Cryptography\\Cryptography.csproj|solutionrelative:securechat\\cryptography\\ciphermode\\ctr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33BC6E00-BE5A-DEEF-1294-9F7896B563E7}|SecureChat\\Cryptography\\Cryptography.csproj|c:\\users\\torchpochmak\\desktop\\help\\securechat\\cryptography\\serpent\\serpent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33BC6E00-BE5A-DEEF-1294-9F7896B563E7}|SecureChat\\Cryptography\\Cryptography.csproj|solutionrelative:securechat\\cryptography\\serpent\\serpent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LoginView.xaml",
+              "DocumentMoniker": "C:\\Users\\TorchPochmak\\Desktop\\Help\\SecureChat\\SecureChat.NewClient\\Views\\LoginView.xaml",
+              "RelativeDocumentMoniker": "SecureChat\\SecureChat.NewClient\\Views\\LoginView.xaml",
+              "ToolTip": "C:\\Users\\TorchPochmak\\Desktop\\Help\\SecureChat\\SecureChat.NewClient\\Views\\LoginView.xaml",
+              "RelativeToolTip": "SecureChat\\SecureChat.NewClient\\Views\\LoginView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-25T05:35:10.848Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "NewChatDialog.xaml",
+              "DocumentMoniker": "C:\\Users\\TorchPochmak\\Desktop\\Help\\SecureChat\\SecureChat.NewClient\\Views\\NewChatDialog.xaml",
+              "RelativeDocumentMoniker": "SecureChat\\SecureChat.NewClient\\Views\\NewChatDialog.xaml",
+              "ToolTip": "C:\\Users\\TorchPochmak\\Desktop\\Help\\SecureChat\\SecureChat.NewClient\\Views\\NewChatDialog.xaml",
+              "RelativeToolTip": "SecureChat\\SecureChat.NewClient\\Views\\NewChatDialog.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-25T05:33:31.959Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PersChatView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\TorchPochmak\\Desktop\\Help\\SecureChat\\SecureChat.NewClient\\Views\\PersChatView.xaml.cs",
+              "RelativeDocumentMoniker": "SecureChat\\SecureChat.NewClient\\Views\\PersChatView.xaml.cs",
+              "ToolTip": "C:\\Users\\TorchPochmak\\Desktop\\Help\\SecureChat\\SecureChat.NewClient\\Views\\PersChatView.xaml.cs",
+              "RelativeToolTip": "SecureChat\\SecureChat.NewClient\\Views\\PersChatView.xaml.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAowAwAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T05:58:52.154Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PersChatViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\TorchPochmak\\Desktop\\Help\\SecureChat\\SecureChat.NewClient\\ViewModels\\PersChatViewModel.cs",
+              "RelativeDocumentMoniker": "SecureChat\\SecureChat.NewClient\\ViewModels\\PersChatViewModel.cs",
+              "ToolTip": "C:\\Users\\TorchPochmak\\Desktop\\Help\\SecureChat\\SecureChat.NewClient\\ViewModels\\PersChatViewModel.cs*",
+              "RelativeToolTip": "SecureChat\\SecureChat.NewClient\\ViewModels\\PersChatViewModel.cs*",
+              "ViewState": "AgIAAKYAAAAAAAAAAAAuwK8AAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T04:31:24.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RegisterView.xaml",
+              "DocumentMoniker": "C:\\Users\\TorchPochmak\\Desktop\\Help\\SecureChat\\SecureChat.NewClient\\Views\\RegisterView.xaml",
+              "RelativeDocumentMoniker": "SecureChat\\SecureChat.NewClient\\Views\\RegisterView.xaml",
+              "ToolTip": "C:\\Users\\TorchPochmak\\Desktop\\Help\\SecureChat\\SecureChat.NewClient\\Views\\RegisterView.xaml",
+              "RelativeToolTip": "SecureChat\\SecureChat.NewClient\\Views\\RegisterView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-25T05:35:39.637Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PersChatView.xaml",
+              "DocumentMoniker": "C:\\Users\\TorchPochmak\\Desktop\\Help\\SecureChat\\SecureChat.NewClient\\Views\\PersChatView.xaml",
+              "RelativeDocumentMoniker": "SecureChat\\SecureChat.NewClient\\Views\\PersChatView.xaml",
+              "ToolTip": "C:\\Users\\TorchPochmak\\Desktop\\Help\\SecureChat\\SecureChat.NewClient\\Views\\PersChatView.xaml",
+              "RelativeToolTip": "SecureChat\\SecureChat.NewClient\\Views\\PersChatView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-23T09:18:58.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DiffieHellmanGenerator.cs",
+              "DocumentMoniker": "C:\\Users\\TorchPochmak\\Desktop\\Help\\SecureChat\\SecureChat.Server\\Crypto\\DiffieHellmanGenerator.cs",
+              "RelativeDocumentMoniker": "SecureChat\\SecureChat.Server\\Crypto\\DiffieHellmanGenerator.cs",
+              "ToolTip": "C:\\Users\\TorchPochmak\\Desktop\\Help\\SecureChat\\SecureChat.Server\\Crypto\\DiffieHellmanGenerator.cs",
+              "RelativeToolTip": "SecureChat\\SecureChat.Server\\Crypto\\DiffieHellmanGenerator.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBQAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T19:41:18.118Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ChatsView.xaml",
+              "DocumentMoniker": "C:\\Users\\TorchPochmak\\Desktop\\Help\\SecureChat\\SecureChat.NewClient\\Views\\ChatsView.xaml",
+              "RelativeDocumentMoniker": "SecureChat\\SecureChat.NewClient\\Views\\ChatsView.xaml",
+              "ToolTip": "C:\\Users\\TorchPochmak\\Desktop\\Help\\SecureChat\\SecureChat.NewClient\\Views\\ChatsView.xaml",
+              "RelativeToolTip": "SecureChat\\SecureChat.NewClient\\Views\\ChatsView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-22T06:08:36.518Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EventService.cs",
+              "DocumentMoniker": "C:\\Users\\TorchPochmak\\Desktop\\Help\\SecureChat\\SecureChat.NewClient\\Services\\EventService.cs",
+              "RelativeDocumentMoniker": "SecureChat\\SecureChat.NewClient\\Services\\EventService.cs",
+              "ToolTip": "C:\\Users\\TorchPochmak\\Desktop\\Help\\SecureChat\\SecureChat.NewClient\\Services\\EventService.cs",
+              "RelativeToolTip": "SecureChat\\SecureChat.NewClient\\Services\\EventService.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAowF0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T05:53:39.001Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ChatController.cs",
+              "DocumentMoniker": "C:\\Users\\TorchPochmak\\Desktop\\Help\\SecureChat\\SecureChat.Server\\Controllers\\ChatController.cs",
+              "RelativeDocumentMoniker": "SecureChat\\SecureChat.Server\\Controllers\\ChatController.cs",
+              "ToolTip": "C:\\Users\\TorchPochmak\\Desktop\\Help\\SecureChat\\SecureChat.Server\\Controllers\\ChatController.cs",
+              "RelativeToolTip": "SecureChat\\SecureChat.Server\\Controllers\\ChatController.cs",
+              "ViewState": "AgIAAMkAAAAAAAAAAAAkwNoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T14:34:09.444Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RedisConsumerService.cs",
+              "DocumentMoniker": "C:\\Users\\TorchPochmak\\Desktop\\Help\\SecureChat\\SecureChat.Server\\Services\\RedisConsumerService.cs",
+              "RelativeDocumentMoniker": "SecureChat\\SecureChat.Server\\Services\\RedisConsumerService.cs",
+              "ToolTip": "C:\\Users\\TorchPochmak\\Desktop\\Help\\SecureChat\\SecureChat.Server\\Services\\RedisConsumerService.cs",
+              "RelativeToolTip": "SecureChat\\SecureChat.Server\\Services\\RedisConsumerService.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T18:37:19.774Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ChatState.cs",
+              "DocumentMoniker": "C:\\Users\\TorchPochmak\\Desktop\\Help\\SecureChat\\SecureChat.Common\\Models\\ChatState.cs",
+              "RelativeDocumentMoniker": "SecureChat\\SecureChat.Common\\Models\\ChatState.cs",
+              "ToolTip": "C:\\Users\\TorchPochmak\\Desktop\\Help\\SecureChat\\SecureChat.Common\\Models\\ChatState.cs",
+              "RelativeToolTip": "SecureChat\\SecureChat.Common\\Models\\ChatState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T14:58:43.873Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ChatsView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\TorchPochmak\\Desktop\\Help\\SecureChat\\SecureChat.NewClient\\Views\\ChatsView.xaml.cs",
+              "RelativeDocumentMoniker": "SecureChat\\SecureChat.NewClient\\Views\\ChatsView.xaml.cs",
+              "ToolTip": "C:\\Users\\TorchPochmak\\Desktop\\Help\\SecureChat\\SecureChat.NewClient\\Views\\ChatsView.xaml.cs",
+              "RelativeToolTip": "SecureChat\\SecureChat.NewClient\\Views\\ChatsView.xaml.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T06:08:42.007Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ByteArrayToImageConverter.cs",
+              "DocumentMoniker": "C:\\Users\\TorchPochmak\\Desktop\\Help\\SecureChat\\SecureChat.NewClient\\Converters\\ByteArrayToImageConverter.cs",
+              "RelativeDocumentMoniker": "SecureChat\\SecureChat.NewClient\\Converters\\ByteArrayToImageConverter.cs",
+              "ToolTip": "C:\\Users\\TorchPochmak\\Desktop\\Help\\SecureChat\\SecureChat.NewClient\\Converters\\ByteArrayToImageConverter.cs",
+              "RelativeToolTip": "SecureChat\\SecureChat.NewClient\\Converters\\ByteArrayToImageConverter.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAgwB0AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T09:03:35.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ChatsViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\TorchPochmak\\Desktop\\Help\\SecureChat\\SecureChat.NewClient\\ViewModels\\ChatsViewModel.cs",
+              "RelativeDocumentMoniker": "SecureChat\\SecureChat.NewClient\\ViewModels\\ChatsViewModel.cs",
+              "ToolTip": "C:\\Users\\TorchPochmak\\Desktop\\Help\\SecureChat\\SecureChat.NewClient\\ViewModels\\ChatsViewModel.cs",
+              "RelativeToolTip": "SecureChat\\SecureChat.NewClient\\ViewModels\\ChatsViewModel.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAMwEsAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T06:08:51.04Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CTR.cs",
+              "DocumentMoniker": "C:\\Users\\TorchPochmak\\Desktop\\Help\\SecureChat\\Cryptography\\CipherMode\\CTR.cs",
+              "RelativeDocumentMoniker": "SecureChat\\Cryptography\\CipherMode\\CTR.cs",
+              "ToolTip": "C:\\Users\\TorchPochmak\\Desktop\\Help\\SecureChat\\Cryptography\\CipherMode\\CTR.cs",
+              "RelativeToolTip": "SecureChat\\Cryptography\\CipherMode\\CTR.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAIwGEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T03:45:25.524Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CBC.cs",
+              "DocumentMoniker": "C:\\Users\\TorchPochmak\\Desktop\\Help\\SecureChat\\Cryptography\\CipherMode\\CBC.cs",
+              "RelativeDocumentMoniker": "SecureChat\\Cryptography\\CipherMode\\CBC.cs",
+              "ToolTip": "C:\\Users\\TorchPochmak\\Desktop\\Help\\SecureChat\\Cryptography\\CipherMode\\CBC.cs",
+              "RelativeToolTip": "SecureChat\\Cryptography\\CipherMode\\CBC.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA1wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T04:27:04.85Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "RC5.cs",
+              "DocumentMoniker": "C:\\Users\\TorchPochmak\\Desktop\\Help\\SecureChat\\Cryptography\\RC5\\RC5.cs",
+              "RelativeDocumentMoniker": "SecureChat\\Cryptography\\RC5\\RC5.cs",
+              "ToolTip": "C:\\Users\\TorchPochmak\\Desktop\\Help\\SecureChat\\Cryptography\\RC5\\RC5.cs",
+              "RelativeToolTip": "SecureChat\\Cryptography\\RC5\\RC5.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T03:43:17.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ChatStorageManager.cs",
+              "DocumentMoniker": "C:\\Users\\TorchPochmak\\Desktop\\Help\\SecureChat\\SecureChat.NewClient\\Services\\ChatStorageManager.cs",
+              "RelativeDocumentMoniker": "SecureChat\\SecureChat.NewClient\\Services\\ChatStorageManager.cs",
+              "ToolTip": "C:\\Users\\TorchPochmak\\Desktop\\Help\\SecureChat\\SecureChat.NewClient\\Services\\ChatStorageManager.cs",
+              "RelativeToolTip": "SecureChat\\SecureChat.NewClient\\Services\\ChatStorageManager.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAD4v3cAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T05:55:07.418Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MainWindowViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\TorchPochmak\\Desktop\\Help\\SecureChat\\SecureChat.NewClient\\ViewModels\\MainWindowViewModel.cs",
+              "RelativeDocumentMoniker": "SecureChat\\SecureChat.NewClient\\ViewModels\\MainWindowViewModel.cs",
+              "ToolTip": "C:\\Users\\TorchPochmak\\Desktop\\Help\\SecureChat\\SecureChat.NewClient\\ViewModels\\MainWindowViewModel.cs",
+              "RelativeToolTip": "SecureChat\\SecureChat.NewClient\\ViewModels\\MainWindowViewModel.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAA5wCsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T06:11:13.085Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AlgorithmComparisonTests.cs",
+              "DocumentMoniker": "C:\\Users\\TorchPochmak\\Desktop\\Help\\SecureChat\\SecureChat.Cryptography.Tests\\AlgorithmComparisonTests.cs",
+              "RelativeDocumentMoniker": "SecureChat\\SecureChat.Cryptography.Tests\\AlgorithmComparisonTests.cs",
+              "ToolTip": "C:\\Users\\TorchPochmak\\Desktop\\Help\\SecureChat\\SecureChat.Cryptography.Tests\\AlgorithmComparisonTests.cs",
+              "RelativeToolTip": "SecureChat\\SecureChat.Cryptography.Tests\\AlgorithmComparisonTests.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAqwIYAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T03:41:18.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ISymmetricEncryptionAlgorithm.cs",
+              "DocumentMoniker": "C:\\Users\\TorchPochmak\\Desktop\\Help\\SecureChat\\Cryptography\\Interfaces\\ISymmetricEncryptionAlgorithm.cs",
+              "RelativeDocumentMoniker": "SecureChat\\Cryptography\\Interfaces\\ISymmetricEncryptionAlgorithm.cs",
+              "ToolTip": "C:\\Users\\TorchPochmak\\Desktop\\Help\\SecureChat\\Cryptography\\Interfaces\\ISymmetricEncryptionAlgorithm.cs",
+              "RelativeToolTip": "SecureChat\\Cryptography\\Interfaces\\ISymmetricEncryptionAlgorithm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T03:43:31.557Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CryptoService.cs",
+              "DocumentMoniker": "C:\\Users\\TorchPochmak\\Desktop\\Help\\SecureChat\\SecureChat.NewClient\\Services\\CryptoService.cs",
+              "RelativeDocumentMoniker": "SecureChat\\SecureChat.NewClient\\Services\\CryptoService.cs",
+              "ToolTip": "C:\\Users\\TorchPochmak\\Desktop\\Help\\SecureChat\\SecureChat.NewClient\\Services\\CryptoService.cs",
+              "RelativeToolTip": "SecureChat\\SecureChat.NewClient\\Services\\CryptoService.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAwwDMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T05:35:07.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CryptoTestBase.cs",
+              "DocumentMoniker": "C:\\Users\\TorchPochmak\\Desktop\\Help\\SecureChat\\SecureChat.Cryptography.Tests\\CryptoTestBase.cs",
+              "RelativeDocumentMoniker": "SecureChat\\SecureChat.Cryptography.Tests\\CryptoTestBase.cs",
+              "ToolTip": "C:\\Users\\TorchPochmak\\Desktop\\Help\\SecureChat\\SecureChat.Cryptography.Tests\\CryptoTestBase.cs",
+              "RelativeToolTip": "SecureChat\\SecureChat.Cryptography.Tests\\CryptoTestBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T05:26:18.592Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "KeyExpansion.cs",
+              "DocumentMoniker": "C:\\Users\\TorchPochmak\\Desktop\\Help\\SecureChat\\Cryptography\\RC5\\KeyExpansion.cs",
+              "RelativeDocumentMoniker": "SecureChat\\Cryptography\\RC5\\KeyExpansion.cs",
+              "ToolTip": "C:\\Users\\TorchPochmak\\Desktop\\Help\\SecureChat\\Cryptography\\RC5\\KeyExpansion.cs",
+              "RelativeToolTip": "SecureChat\\Cryptography\\RC5\\KeyExpansion.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAYwBkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T04:37:16.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Serpent.cs",
+              "DocumentMoniker": "C:\\Users\\TorchPochmak\\Desktop\\Help\\SecureChat\\Cryptography\\Serpent\\Serpent.cs",
+              "RelativeDocumentMoniker": "SecureChat\\Cryptography\\Serpent\\Serpent.cs",
+              "ToolTip": "C:\\Users\\TorchPochmak\\Desktop\\Help\\SecureChat\\Cryptography\\Serpent\\Serpent.cs",
+              "RelativeToolTip": "SecureChat\\Cryptography\\Serpent\\Serpent.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T03:43:24.187Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "RD.cs",
+              "DocumentMoniker": "C:\\Users\\TorchPochmak\\Desktop\\Help\\SecureChat\\Cryptography\\CipherMode\\RD.cs",
+              "RelativeDocumentMoniker": "SecureChat\\Cryptography\\CipherMode\\RD.cs",
+              "ToolTip": "C:\\Users\\TorchPochmak\\Desktop\\Help\\SecureChat\\Cryptography\\CipherMode\\RD.cs",
+              "RelativeToolTip": "SecureChat\\Cryptography\\CipherMode\\RD.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEkAAABtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T03:48:31.82Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ContextCrypto.cs",
+              "DocumentMoniker": "C:\\Users\\TorchPochmak\\Desktop\\Help\\SecureChat\\Cryptography\\ContextCrypto.cs",
+              "RelativeDocumentMoniker": "SecureChat\\Cryptography\\ContextCrypto.cs",
+              "ToolTip": "C:\\Users\\TorchPochmak\\Desktop\\Help\\SecureChat\\Cryptography\\ContextCrypto.cs",
+              "RelativeToolTip": "SecureChat\\Cryptography\\ContextCrypto.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAA9wEgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T03:48:18.999Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

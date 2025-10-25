@@ -1,0 +1,1116 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="8119eef1-e819-417d-9be3-26d33f59fde7" name="TorchPochmak@DESKTOP-LRFJRMC 2025-10-22 02:19:57" runUser="DESKTOP-LRFJRMC\TorchPochmak" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2025-10-22T02:19:57.9131168+03:00" queuing="2025-10-22T02:19:57.9131173+03:00" start="2025-10-22T02:19:57.1665261+03:00" finish="2025-10-22T02:20:01.8893901+03:00" />
+  <TestSettings name="default" id="f8b96ec0-1302-45fe-8726-3d3ba8e11645">
+    <Deployment runDeploymentRoot="TorchPochmak_DESKTOP-LRFJRMC_2025-10-22_02_19_57" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="8c39ebe5-d6f1-46d4-80ea-9b8895d8c1f1" testId="b637aa43-c16b-9994-cf14-6e25e8b69273" testName="SecureChat.Cryptography.Tests.AlgorithmComparisonTests.AllAlgorithms_StringData_ShouldWork" computerName="DESKTOP-LRFJRMC" duration="00:00:00.0016302" startTime="2025-10-22T02:20:01.8407741+03:00" endTime="2025-10-22T02:20:01.8407744+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8c39ebe5-d6f1-46d4-80ea-9b8895d8c1f1">
+      <Output>
+        <ErrorInfo>
+          <Message>Assert.Equal() Failure: Strings differ&#xD;
+Expected: "Hello, World!"&#xD;
+Actual:   "Hello, World!\0\0\0"&#xD;
+                        ↑ (pos 13)</Message>
+          <StackTrace>   at SecureChat.Cryptography.Tests.AlgorithmComparisonTests.AllAlgorithms_StringData_ShouldWork() in c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\AlgorithmComparisonTests.cs:line 169&#xD;
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)&#xD;
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="af340a46-4afd-43ed-bf93-b17b4a4fb48a" testId="3f4f44cf-3a1b-11fe-29a8-00a234160f9c" testName="CFBTests.Encrypt_Decrypt_RC5OFB_Padded" computerName="DESKTOP-LRFJRMC" duration="00:00:00.0002868" startTime="2025-10-22T02:19:57.9157751+03:00" endTime="2025-10-22T02:19:57.9157754+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="af340a46-4afd-43ed-bf93-b17b4a4fb48a">
+      <Output>
+        <ErrorInfo>
+          <Message>System.ArgumentException : IV length must match algorithm block size (8 bytes)</Message>
+          <StackTrace>   at Cryptography.CipherMode.OFB.EncryptOFB(Byte[] data, ISymmetricEncryptionAlgorithm encryptor, Byte[] IV) in c:\Users\TorchPochmak\Desktop\Help\SecureChat\Cryptography\CipherMode\OFB.cs:line 26&#xD;
+   at CFBTests.Encrypt_Decrypt_RC5OFB_Padded() in c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\CFBTests.cs:line 111&#xD;
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)&#xD;
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="59779230-f10c-47c9-801f-d3b1eaff79ae" testId="77159d1b-a326-4e4d-5915-a28903519327" testName="SecureChat.Cryptography.Tests.AlgorithmComparisonTests.AllAlgorithms_EdgeCases_ShouldHandleGracefully" computerName="DESKTOP-LRFJRMC" duration="00:00:00.0011909" startTime="2025-10-22T02:20:01.8423259+03:00" endTime="2025-10-22T02:20:01.8423262+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="59779230-f10c-47c9-801f-d3b1eaff79ae">
+      <Output>
+        <ErrorInfo>
+          <Message>Assert.NotEmpty() Failure: Collection was empty</Message>
+          <StackTrace>   at SecureChat.Cryptography.Tests.CryptoTestBase.TestRoundTrip[T](T algorithm, Byte[] originalData, Byte[] key) in c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\CryptoTestBase.cs:line 57&#xD;
+   at SecureChat.Cryptography.Tests.AlgorithmComparisonTests.AllAlgorithms_EdgeCases_ShouldHandleGracefully() in c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\AlgorithmComparisonTests.cs:line 131&#xD;
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)&#xD;
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="186bb852-ec29-4987-a746-274b5b2e97eb" testId="07b955a6-6737-2d85-6ef1-08a3945f4676" testName="SecureChat.Cryptography.Tests.AlgorithmComparisonTests.AllAlgorithms_CrossCompatibilityTest_ShouldWork" computerName="DESKTOP-LRFJRMC" duration="00:00:00.0004001" startTime="2025-10-22T02:20:01.8378633+03:00" endTime="2025-10-22T02:20:01.8378634+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="186bb852-ec29-4987-a746-274b5b2e97eb" />
+    <UnitTestResult executionId="a1190207-ee96-44a4-94e1-176c4b42343d" testId="770de030-864f-ec6f-fd91-51a219099393" testName="CFBTests.Encrypt_Decrypt_SerpentECB_AllPaddings(mode: Zeros)" computerName="DESKTOP-LRFJRMC" duration="00:00:00.0043683" startTime="2025-10-22T02:19:57.8997345+03:00" endTime="2025-10-22T02:19:57.8997347+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a1190207-ee96-44a4-94e1-176c4b42343d">
+      <Output>
+        <ErrorInfo>
+          <Message>System.AggregateException : One or more errors occurred. (Offset and length were out of bounds for the array or count is greater than the number of elements from index to the end of the source collection.)&#xD;
+---- System.ArgumentException : Offset and length were out of bounds for the array or count is greater than the number of elements from index to the end of the source collection.</Message>
+          <StackTrace>   at System.Threading.Tasks.TaskReplicator.Run[TState](ReplicatableUserAction`1 action, ParallelOptions options, Boolean stopOnFirstFailure)&#xD;
+   at System.Threading.Tasks.Parallel.ForWorker[TLocal,TInt](TInt fromInclusive, TInt toExclusive, ParallelOptions parallelOptions, Action`1 body, Action`2 bodyWithState, Func`4 bodyWithLocal, Func`1 localInit, Action`1 localFinally)&#xD;
+--- End of stack trace from previous location ---&#xD;
+   at System.Threading.Tasks.Parallel.ForWorker[TLocal,TInt](TInt fromInclusive, TInt toExclusive, ParallelOptions parallelOptions, Action`1 body, Action`2 bodyWithState, Func`4 bodyWithLocal, Func`1 localInit, Action`1 localFinally)&#xD;
+   at System.Threading.Tasks.Parallel.For(Int32 fromInclusive, Int32 toExclusive, Action`1 body)&#xD;
+   at Cryptography.CipherMode.ECB.DecryptECB(Byte[] data, ISymmetricEncryptionAlgorithm encryptor) in c:\Users\TorchPochmak\Desktop\Help\SecureChat\Cryptography\CipherMode\ECB.cs:line 53&#xD;
+   at CFBTests.Encrypt_Decrypt_SerpentECB_AllPaddings(Mode mode) in c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\CFBTests.cs:line 163&#xD;
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)&#xD;
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)&#xD;
+----- Inner Stack Trace -----&#xD;
+   at System.Buffer.BlockCopy(Array src, Int32 srcOffset, Array dst, Int32 dstOffset, Int32 count)&#xD;
+   at Cryptography.CipherMode.ECB.&lt;&gt;c__DisplayClass2_0.&lt;DecryptECB&gt;b__0(Int32 i) in c:\Users\TorchPochmak\Desktop\Help\SecureChat\Cryptography\CipherMode\ECB.cs:line 59&#xD;
+   at System.Threading.Tasks.Parallel.&lt;&gt;c__DisplayClass19_0`2.&lt;ForWorker&gt;b__1(RangeWorker&amp; currentWorker, Int64 timeout, Boolean&amp; replicationDelegateYieldedBeforeCompletion)&#xD;
+--- End of stack trace from previous location ---&#xD;
+   at System.Threading.Tasks.Parallel.&lt;&gt;c__DisplayClass19_0`2.&lt;ForWorker&gt;b__1(RangeWorker&amp; currentWorker, Int64 timeout, Boolean&amp; replicationDelegateYieldedBeforeCompletion)&#xD;
+   at System.Threading.Tasks.TaskReplicator.Replica.Execute()</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="cd3e0eea-3e92-4f51-8b2d-171dbbc484d3" testId="e9448e6c-dd58-8cf0-3d33-18efe20cd09f" testName="SecureChat.Cryptography.Tests.CipherModeTests.CTR_StreamCipher_ShouldWork" computerName="DESKTOP-LRFJRMC" duration="00:00:00.0013782" startTime="2025-10-22T02:19:57.8629172+03:00" endTime="2025-10-22T02:19:57.8629174+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="cd3e0eea-3e92-4f51-8b2d-171dbbc484d3">
+      <Output>
+        <ErrorInfo>
+          <Message>Assert.Equal() Failure: Collections differ&#xD;
+Expected: [···, 103, 75]&#xD;
+Actual:   [···, 103, 75, 16, 16, 16, ···]&#xD;
+                         ↑ (pos 48)</Message>
+          <StackTrace>   at SecureChat.Cryptography.Tests.CipherModeTests.CTR_StreamCipher_ShouldWork() in c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\CipherModeTests.cs:line 117&#xD;
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)&#xD;
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="b5a9cd76-d8ca-4a38-a886-aa44a56447d4" testId="b93e1029-9d9f-06d3-b197-be4b2fedd0ea" testName="CFBTests.Encrypt_Decrypt_RC5ECB_Padded" computerName="DESKTOP-LRFJRMC" duration="00:00:00.0002942" startTime="2025-10-22T02:19:57.8734542+03:00" endTime="2025-10-22T02:19:57.8734543+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b5a9cd76-d8ca-4a38-a886-aa44a56447d4" />
+    <UnitTestResult executionId="1eb93e2b-c8ea-48b8-9a1d-fed355eae778" testId="ba787b02-2f52-b205-1cd4-6f6a5377995a" testName="CFBTests.Encrypt_Decrypt_RC5ECB_AllPaddings(mode: Zeros)" computerName="DESKTOP-LRFJRMC" duration="00:00:00.0110027" startTime="2025-10-22T02:19:57.8631358+03:00" endTime="2025-10-22T02:19:57.8631358+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1eb93e2b-c8ea-48b8-9a1d-fed355eae778" />
+    <UnitTestResult executionId="854a409f-1a4d-452f-a902-318caa5c70a8" testId="6053df38-f94f-c396-fd4c-b239221a85db" testName="SecureChat.Cryptography.Tests.CipherModeTests.RD_RandomDelta_ShouldWork" computerName="DESKTOP-LRFJRMC" duration="00:00:00.0067922" startTime="2025-10-22T02:19:57.8612426+03:00" endTime="2025-10-22T02:19:57.8612427+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="854a409f-1a4d-452f-a902-318caa5c70a8" />
+    <UnitTestResult executionId="6ba2afd8-2ed9-4eb8-9bc7-c7914d6173a0" testId="af7cc2d6-95a5-c3f5-d3ef-1d702b5abd16" testName="SecureChat.Cryptography.Tests.AlgorithmComparisonTests.RC5_ConsistencyTest_ShouldProduceConsistentResults" computerName="DESKTOP-LRFJRMC" duration="00:00:00.0003753" startTime="2025-10-22T02:20:01.8408343+03:00" endTime="2025-10-22T02:20:01.8408344+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6ba2afd8-2ed9-4eb8-9bc7-c7914d6173a0" />
+    <UnitTestResult executionId="0084a5a1-5e13-445f-97f2-1056a570f558" testId="6fc5972b-cda0-ce23-29fb-42173b2b1e01" testName="SecureChat.Cryptography.Tests.AlgorithmComparisonTests.AllAlgorithms_KeySensitivity_ShouldProduceDifferentResults" computerName="DESKTOP-LRFJRMC" duration="00:00:00.0073524" startTime="2025-10-22T02:19:57.7590864+03:00" endTime="2025-10-22T02:19:57.7590867+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0084a5a1-5e13-445f-97f2-1056a570f558" />
+    <UnitTestResult executionId="d4da6258-4725-4e6c-a0f0-f38cdce390f5" testId="a8e7ae93-5b18-9904-141b-2be5d17cca92" testName="CFBTests.Encrypt_Decrypt_RC5ECB_AllPaddings(mode: ANSI_X_923)" computerName="DESKTOP-LRFJRMC" duration="00:00:00.0003253" startTime="2025-10-22T02:19:57.8632469+03:00" endTime="2025-10-22T02:19:57.8632469+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d4da6258-4725-4e6c-a0f0-f38cdce390f5" />
+    <UnitTestResult executionId="e1099dac-d6d9-4822-80a3-a3dfe21bec2e" testId="47d80017-5079-cd1a-52db-0291d3c5f868" testName="SecureChat.Cryptography.Tests.CipherModeTests.OFB_OutputFeedback_ShouldWork" computerName="DESKTOP-LRFJRMC" duration="00:00:00.0007390" startTime="2025-10-22T02:19:57.8935211+03:00" endTime="2025-10-22T02:19:57.8935214+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e1099dac-d6d9-4822-80a3-a3dfe21bec2e">
+      <Output>
+        <ErrorInfo>
+          <Message>System.ArgumentException : IV length must match algorithm block size (8 bytes)</Message>
+          <StackTrace>   at Cryptography.CipherMode.OFB.EncryptOFB(Byte[] data, ISymmetricEncryptionAlgorithm encryptor, Byte[] IV) in c:\Users\TorchPochmak\Desktop\Help\SecureChat\Cryptography\CipherMode\OFB.cs:line 26&#xD;
+   at SecureChat.Cryptography.Tests.CipherModeTests.OFB_OutputFeedback_ShouldWork() in c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\CipherModeTests.cs:line 149&#xD;
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)&#xD;
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="e356ed5b-333d-4975-a116-a9aeec27622c" testId="1deff00a-21ee-1893-db5c-d36ddaeceafa" testName="SecureChat.Cryptography.Tests.CipherModeTests.CipherMode_BlockSizeDetection_ShouldWork(algorithmType: typeof(Cryptography.Serpent.Serpent), expectedBlockSize: 16)" computerName="DESKTOP-LRFJRMC" duration="00:00:00.0007488" startTime="2025-10-22T02:19:58.9104283+03:00" endTime="2025-10-22T02:19:58.9104285+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e356ed5b-333d-4975-a116-a9aeec27622c">
+      <Output>
+        <ErrorInfo>
+          <Message>System.AggregateException : One or more errors occurred. (Offset and length were out of bounds for the array or count is greater than the number of elements from index to the end of the source collection.)&#xD;
+---- System.ArgumentException : Offset and length were out of bounds for the array or count is greater than the number of elements from index to the end of the source collection.</Message>
+          <StackTrace>   at System.Threading.Tasks.TaskReplicator.Run[TState](ReplicatableUserAction`1 action, ParallelOptions options, Boolean stopOnFirstFailure)&#xD;
+   at System.Threading.Tasks.Parallel.ForWorker[TLocal,TInt](TInt fromInclusive, TInt toExclusive, ParallelOptions parallelOptions, Action`1 body, Action`2 bodyWithState, Func`4 bodyWithLocal, Func`1 localInit, Action`1 localFinally)&#xD;
+--- End of stack trace from previous location ---&#xD;
+   at System.Threading.Tasks.Parallel.ForWorker[TLocal,TInt](TInt fromInclusive, TInt toExclusive, ParallelOptions parallelOptions, Action`1 body, Action`2 bodyWithState, Func`4 bodyWithLocal, Func`1 localInit, Action`1 localFinally)&#xD;
+   at System.Threading.Tasks.Parallel.For(Int32 fromInclusive, Int32 toExclusive, Action`1 body)&#xD;
+   at Cryptography.CipherMode.ECB.DecryptECB(Byte[] data, ISymmetricEncryptionAlgorithm encryptor) in c:\Users\TorchPochmak\Desktop\Help\SecureChat\Cryptography\CipherMode\ECB.cs:line 53&#xD;
+   at SecureChat.Cryptography.Tests.CipherModeTests.CipherMode_BlockSizeDetection_ShouldWork(Type algorithmType, Int32 expectedBlockSize) in c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\CipherModeTests.cs:line 27&#xD;
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)&#xD;
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)&#xD;
+----- Inner Stack Trace -----&#xD;
+   at System.Buffer.BlockCopy(Array src, Int32 srcOffset, Array dst, Int32 dstOffset, Int32 count)&#xD;
+   at Cryptography.CipherMode.ECB.&lt;&gt;c__DisplayClass2_0.&lt;DecryptECB&gt;b__0(Int32 i) in c:\Users\TorchPochmak\Desktop\Help\SecureChat\Cryptography\CipherMode\ECB.cs:line 59&#xD;
+   at System.Threading.Tasks.Parallel.&lt;&gt;c__DisplayClass19_0`2.&lt;ForWorker&gt;b__1(RangeWorker&amp; currentWorker, Int64 timeout, Boolean&amp; replicationDelegateYieldedBeforeCompletion)&#xD;
+--- End of stack trace from previous location ---&#xD;
+   at System.Threading.Tasks.Parallel.&lt;&gt;c__DisplayClass19_0`2.&lt;ForWorker&gt;b__1(RangeWorker&amp; currentWorker, Int64 timeout, Boolean&amp; replicationDelegateYieldedBeforeCompletion)&#xD;
+   at System.Threading.Tasks.TaskReplicator.Replica.Execute()</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="84abff7b-650a-483f-9d96-254cefd2ac83" testId="fc5a3e8f-d345-0e6f-ab94-fed96b68dd64" testName="SerpentTests.Encrypt_Decrypt_MatchesBouncyCastle" computerName="DESKTOP-LRFJRMC" duration="00:00:00.0075987" startTime="2025-10-22T02:19:57.7745513+03:00" endTime="2025-10-22T02:19:57.7745525+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="84abff7b-650a-483f-9d96-254cefd2ac83">
+      <Output>
+        <ErrorInfo>
+          <Message>System.ArgumentException : Data length must be a multiple of 16</Message>
+          <StackTrace>   at Cryptography.Serpent.Serpent.Decrypt(Byte[] data) in c:\Users\TorchPochmak\Desktop\Help\SecureChat\Cryptography\Serpent\Serpent.cs:line 86&#xD;
+   at Cryptography.CipherMode.CBC.DecryptCBC(Byte[] data, ISymmetricEncryptionAlgorithm encryptor, Byte[] IV) in c:\Users\TorchPochmak\Desktop\Help\SecureChat\Cryptography\CipherMode\CBC.cs:line 48&#xD;
+   at SerpentTests.Encrypt_Decrypt_MatchesBouncyCastle() in c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\SerpentTests.cs:line 37&#xD;
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)&#xD;
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="a0b90c9b-8acd-4cdd-84f1-ee1d4fcf50d9" testId="a98ed175-6229-0758-25de-bcc88e1b52be" testName="SecureChat.Cryptography.Tests.CipherModeTests.AllModes_Performance_ShouldCompleteInReasonableTime" computerName="DESKTOP-LRFJRMC" duration="00:00:01.1023197" startTime="2025-10-22T02:19:58.9085629+03:00" endTime="2025-10-22T02:19:58.9085631+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a0b90c9b-8acd-4cdd-84f1-ee1d4fcf50d9">
+      <Output>
+        <ErrorInfo>
+          <Message>System.ArgumentException : IV length must match algorithm block size (8 bytes)</Message>
+          <StackTrace>   at Cryptography.CipherMode.CTR.EncryptCTR(Byte[] data, ISymmetricEncryptionAlgorithm encryptor, Byte[] IV) in c:\Users\TorchPochmak\Desktop\Help\SecureChat\Cryptography\CipherMode\CTR.cs:line 26&#xD;
+   at SecureChat.Cryptography.Tests.CipherModeTests.AllModes_Performance_ShouldCompleteInReasonableTime() in c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\CipherModeTests.cs:line 299&#xD;
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)&#xD;
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="de3870fb-a5a6-4496-a0cd-0bf1b7ffe951" testId="b6834e5d-7f1f-5f58-e77f-5a8644616959" testName="SecureChat.Cryptography.Tests.AlgorithmComparisonTests.AllAlgorithms_StressTest_ShouldWork" computerName="DESKTOP-LRFJRMC" duration="00:00:00.0009525" startTime="2025-10-22T02:20:01.4966484+03:00" endTime="2025-10-22T02:20:01.4966485+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="de3870fb-a5a6-4496-a0cd-0bf1b7ffe951">
+      <Output>
+        <ErrorInfo>
+          <Message>Assert.Equal() Failure: Collections differ&#xD;
+Expected: [···, 13, 237]&#xD;
+Actual:   [···, 13, 237, 0, 0, 0, ···]&#xD;
+                         ↑ (pos 17)</Message>
+          <StackTrace>   at SecureChat.Cryptography.Tests.CryptoTestBase.TestRoundTrip[T](T algorithm, Byte[] originalData, Byte[] key) in c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\CryptoTestBase.cs:line 66&#xD;
+   at SecureChat.Cryptography.Tests.AlgorithmComparisonTests.AllAlgorithms_StressTest_ShouldWork() in c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\AlgorithmComparisonTests.cs:line 230&#xD;
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)&#xD;
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="100d9070-de7d-42bc-bcd1-bd93dcd3b0ff" testId="7bf22607-e281-9b12-d7ae-61149731d306" testName="SecureChat.Cryptography.Tests.CipherModeTests.AllModes_Consistency_ShouldWork" computerName="DESKTOP-LRFJRMC" duration="00:00:00.0005626" startTime="2025-10-22T02:19:57.8718151+03:00" endTime="2025-10-22T02:19:57.8718158+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="100d9070-de7d-42bc-bcd1-bd93dcd3b0ff">
+      <Output>
+        <ErrorInfo>
+          <Message>System.ArgumentException : IV length must match algorithm block size (8 bytes)</Message>
+          <StackTrace>   at Cryptography.CipherMode.CTR.EncryptCTR(Byte[] data, ISymmetricEncryptionAlgorithm encryptor, Byte[] IV) in c:\Users\TorchPochmak\Desktop\Help\SecureChat\Cryptography\CipherMode\CTR.cs:line 26&#xD;
+   at SecureChat.Cryptography.Tests.CipherModeTests.AllModes_Consistency_ShouldWork() in c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\CipherModeTests.cs:line 271&#xD;
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)&#xD;
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="f16355e3-2ba4-4659-91c6-f91627df3813" testId="406b3bb9-3e20-a704-0fb6-25f4d437059e" testName="CFBTests.Encrypt_Decrypt_SerpentECB_Padded" computerName="DESKTOP-LRFJRMC" duration="00:00:00.0018062" startTime="2025-10-22T02:19:57.9195793+03:00" endTime="2025-10-22T02:19:57.9195796+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f16355e3-2ba4-4659-91c6-f91627df3813">
+      <Output>
+        <ErrorInfo>
+          <Message>System.AggregateException : One or more errors occurred. (Offset and length were out of bounds for the array or count is greater than the number of elements from index to the end of the source collection.)&#xD;
+---- System.ArgumentException : Offset and length were out of bounds for the array or count is greater than the number of elements from index to the end of the source collection.</Message>
+          <StackTrace>   at System.Threading.Tasks.TaskReplicator.Run[TState](ReplicatableUserAction`1 action, ParallelOptions options, Boolean stopOnFirstFailure)&#xD;
+   at System.Threading.Tasks.Parallel.ForWorker[TLocal,TInt](TInt fromInclusive, TInt toExclusive, ParallelOptions parallelOptions, Action`1 body, Action`2 bodyWithState, Func`4 bodyWithLocal, Func`1 localInit, Action`1 localFinally)&#xD;
+--- End of stack trace from previous location ---&#xD;
+   at System.Threading.Tasks.Parallel.ForWorker[TLocal,TInt](TInt fromInclusive, TInt toExclusive, ParallelOptions parallelOptions, Action`1 body, Action`2 bodyWithState, Func`4 bodyWithLocal, Func`1 localInit, Action`1 localFinally)&#xD;
+   at System.Threading.Tasks.Parallel.For(Int32 fromInclusive, Int32 toExclusive, Action`1 body)&#xD;
+   at Cryptography.CipherMode.ECB.DecryptECB(Byte[] data, ISymmetricEncryptionAlgorithm encryptor) in c:\Users\TorchPochmak\Desktop\Help\SecureChat\Cryptography\CipherMode\ECB.cs:line 53&#xD;
+   at CFBTests.Encrypt_Decrypt_SerpentECB_Padded() in c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\CFBTests.cs:line 47&#xD;
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)&#xD;
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)&#xD;
+----- Inner Stack Trace -----&#xD;
+   at System.Buffer.BlockCopy(Array src, Int32 srcOffset, Array dst, Int32 dstOffset, Int32 count)&#xD;
+   at Cryptography.CipherMode.ECB.&lt;&gt;c__DisplayClass2_0.&lt;DecryptECB&gt;b__0(Int32 i) in c:\Users\TorchPochmak\Desktop\Help\SecureChat\Cryptography\CipherMode\ECB.cs:line 59&#xD;
+   at System.Threading.Tasks.Parallel.&lt;&gt;c__DisplayClass19_0`2.&lt;ForWorker&gt;b__1(RangeWorker&amp; currentWorker, Int64 timeout, Boolean&amp; replicationDelegateYieldedBeforeCompletion)&#xD;
+--- End of stack trace from previous location ---&#xD;
+   at System.Threading.Tasks.Parallel.&lt;&gt;c__DisplayClass19_0`2.&lt;ForWorker&gt;b__1(RangeWorker&amp; currentWorker, Int64 timeout, Boolean&amp; replicationDelegateYieldedBeforeCompletion)&#xD;
+   at System.Threading.Tasks.TaskReplicator.Replica.Execute()</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="80b4cec0-f555-4821-9248-f84e0ceb1ba7" testId="9ebced8e-a3b8-1a09-a31e-52774edccd30" testName="SecureChat.Cryptography.Tests.CipherModeTests.AllModes_WithEmptyData_ShouldWork" computerName="DESKTOP-LRFJRMC" duration="00:00:00.0003267" startTime="2025-10-22T02:19:57.8732825+03:00" endTime="2025-10-22T02:19:57.8732826+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="80b4cec0-f555-4821-9248-f84e0ceb1ba7">
+      <Output>
+        <ErrorInfo>
+          <Message>System.ArgumentException : IV length must match algorithm block size (8 bytes)</Message>
+          <StackTrace>   at Cryptography.CipherMode.CTR.EncryptCTR(Byte[] data, ISymmetricEncryptionAlgorithm encryptor, Byte[] IV) in c:\Users\TorchPochmak\Desktop\Help\SecureChat\Cryptography\CipherMode\CTR.cs:line 26&#xD;
+   at SecureChat.Cryptography.Tests.CipherModeTests.AllModes_WithEmptyData_ShouldWork() in c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\CipherModeTests.cs:line 246&#xD;
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)&#xD;
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="fc5cd4e0-b857-4471-9110-4272054ce924" testId="e1cbb350-f807-9440-4d04-cc66801c4b4b" testName="CFBTests.Encrypt_Decrypt_SerpentCFB_Padded" computerName="DESKTOP-LRFJRMC" duration="00:00:00.0206132" startTime="2025-10-22T02:19:57.7919922+03:00" endTime="2025-10-22T02:19:57.7919928+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="fc5cd4e0-b857-4471-9110-4272054ce924">
+      <Output>
+        <ErrorInfo>
+          <Message>Assert.Equal() Failure: Collections differ&#xD;
+                          ↓ (pos 16)&#xD;
+Expected: [···, 115, 116, 32, 73, 110, ···]&#xD;
+Actual:   [···, 115, 116, 31, 91, 197, ···]&#xD;
+                          ↑ (pos 16)</Message>
+          <StackTrace>   at CFBTests.Encrypt_Decrypt_SerpentCFB_Padded() in c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\CFBTests.cs:line 75&#xD;
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)&#xD;
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="ce612397-227f-43a2-af41-c892ce38f4eb" testId="44271796-9669-5ef7-721c-59d8a2d53081" testName="CFBTests.Encrypt_Decrypt_SerpentCBC_Padded" computerName="DESKTOP-LRFJRMC" duration="00:00:00.0075561" startTime="2025-10-22T02:19:57.7730069+03:00" endTime="2025-10-22T02:19:57.7730077+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ce612397-227f-43a2-af41-c892ce38f4eb">
+      <Output>
+        <ErrorInfo>
+          <Message>System.ArgumentException : Data length must be a multiple of 16</Message>
+          <StackTrace>   at Cryptography.Serpent.Serpent.Decrypt(Byte[] data) in c:\Users\TorchPochmak\Desktop\Help\SecureChat\Cryptography\Serpent\Serpent.cs:line 86&#xD;
+   at Cryptography.CipherMode.CBC.DecryptCBC(Byte[] data, ISymmetricEncryptionAlgorithm encryptor, Byte[] IV) in c:\Users\TorchPochmak\Desktop\Help\SecureChat\Cryptography\CipherMode\CBC.cs:line 48&#xD;
+   at CFBTests.Encrypt_Decrypt_SerpentCBC_Padded() in c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\CFBTests.cs:line 21&#xD;
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)&#xD;
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="1cd85bcd-1538-41b3-9f94-f11397c592f3" testId="6b7d1b7f-05d2-05c6-5cb9-c11e08e9b26d" testName="CFBTests.Encrypt_Decrypt_RC5CBC_Padded" computerName="DESKTOP-LRFJRMC" duration="00:00:00.0002211" startTime="2025-10-22T02:19:57.9159691+03:00" endTime="2025-10-22T02:19:57.9159692+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1cd85bcd-1538-41b3-9f94-f11397c592f3" />
+    <UnitTestResult executionId="6a7fbc74-3735-4e61-807c-35bb6835c85a" testId="391f2524-eb66-659c-f6d1-a22c4de4be6a" testName="CFBTests.Encrypt_Decrypt_SerpentCBC_AllPaddings(mode: ANSI_X_923)" computerName="DESKTOP-LRFJRMC" duration="00:00:00.0003156" startTime="2025-10-22T02:19:57.8720906+03:00" endTime="2025-10-22T02:19:57.8720908+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6a7fbc74-3735-4e61-807c-35bb6835c85a" />
+    <UnitTestResult executionId="9392c522-4ac5-413c-8670-709e20071c99" testId="49c6a503-89d4-7e60-f167-f3806e56de9c" testName="SecureChat.Cryptography.Tests.AlgorithmComparisonTests.Serpent_ConsistencyTest_ShouldProduceConsistentResults" computerName="DESKTOP-LRFJRMC" duration="00:00:00.0002205" startTime="2025-10-22T02:20:01.4970562+03:00" endTime="2025-10-22T02:20:01.4970562+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9392c522-4ac5-413c-8670-709e20071c99">
+      <Output>
+        <ErrorInfo>
+          <Message>System.ArgumentException : Serpent key scheduler requires a 128-bit (16-byte) key</Message>
+          <StackTrace>   at Cryptography.Serpent.Serpent.KeySchedule(Byte[] key) in c:\Users\TorchPochmak\Desktop\Help\SecureChat\Cryptography\Serpent\Serpent.cs:line 141&#xD;
+   at Cryptography.Serpent.Serpent..ctor(Byte[] key) in c:\Users\TorchPochmak\Desktop\Help\SecureChat\Cryptography\Serpent\Serpent.cs:line 36&#xD;
+   at SecureChat.Cryptography.Tests.AlgorithmComparisonTests.Serpent_ConsistencyTest_ShouldProduceConsistentResults() in c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\AlgorithmComparisonTests.cs:line 49&#xD;
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)&#xD;
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="fe326f28-98c2-4f2e-b3e9-6a767f519245" testId="b79b76f1-d1d9-b0b9-53cf-5b49fee526a4" testName="CFBTests.Encrypt_Decrypt_SerpentCBC_AllPaddings(mode: ISO_10126)" computerName="DESKTOP-LRFJRMC" duration="00:00:00.0002109" startTime="2025-10-22T02:19:57.8734085+03:00" endTime="2025-10-22T02:19:57.8734085+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="fe326f28-98c2-4f2e-b3e9-6a767f519245" />
+    <UnitTestResult executionId="50a15f53-d6ad-439c-a4b2-645d248b87bb" testId="dd675968-e172-ddd5-6e7a-6eb13df1aac7" testName="CFBTests.Encrypt_Decrypt_RC5CBC_AllPaddings(mode: Zeros)" computerName="DESKTOP-LRFJRMC" duration="00:00:00.0000853" startTime="2025-10-22T02:19:57.8789500+03:00" endTime="2025-10-22T02:19:57.8789501+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="50a15f53-d6ad-439c-a4b2-645d248b87bb" />
+    <UnitTestResult executionId="75c535fd-ab8b-4bf6-acf1-b9aee7f0db34" testId="00966d12-7c73-5024-824b-704298131983" testName="CFBTests.Encrypt_Decrypt_RC5ECB_AllPaddings(mode: ISO_10126)" computerName="DESKTOP-LRFJRMC" duration="00:00:00.0003579" startTime="2025-10-22T02:19:57.8688999+03:00" endTime="2025-10-22T02:19:57.8689003+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="75c535fd-ab8b-4bf6-acf1-b9aee7f0db34" />
+    <UnitTestResult executionId="99f2245b-e05b-440c-99df-d42e3f53b931" testId="75b9ad22-cdda-e91f-bfd1-e0c3d87041f7" testName="CFBTests.Encrypt_Decrypt_RC5ECB_AllPaddings(mode: PKCS7)" computerName="DESKTOP-LRFJRMC" duration="00:00:00.0003336" startTime="2025-10-22T02:19:57.8631723+03:00" endTime="2025-10-22T02:19:57.8631724+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="99f2245b-e05b-440c-99df-d42e3f53b931" />
+    <UnitTestResult executionId="f11610fa-bdf7-4e26-b725-995ff5156b59" testId="32dfe2a7-75bd-adeb-dec4-09090c9d4a4a" testName="CFBTests.Encrypt_Decrypt_SerpentCBC_AllPaddings(mode: PKCS7)" computerName="DESKTOP-LRFJRMC" duration="00:00:00.0002079" startTime="2025-10-22T02:19:57.8733737+03:00" endTime="2025-10-22T02:19:57.8733738+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f11610fa-bdf7-4e26-b725-995ff5156b59" />
+    <UnitTestResult executionId="c7187dd3-833c-47c4-89b3-86fdea3fac73" testId="74e4cb9f-a153-c972-713c-57613b4b9356" testName="SecureChat.Cryptography.Tests.CipherModeTests.CBC_WithDifferentIVs_ShouldProduceDifferentResults" computerName="DESKTOP-LRFJRMC" duration="00:00:00.0003162" startTime="2025-10-22T02:19:57.8559602+03:00" endTime="2025-10-22T02:19:57.8559605+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c7187dd3-833c-47c4-89b3-86fdea3fac73" />
+    <UnitTestResult executionId="1ce66239-9575-433e-9497-0db01efefea3" testId="4a356ecc-1f2a-a53c-9ae8-8241c818e7fb" testName="CFBTests.Encrypt_Decrypt_RC5CBC_AllPaddings(mode: ISO_10126)" computerName="DESKTOP-LRFJRMC" duration="00:00:00.0000774" startTime="2025-10-22T02:19:57.8789080+03:00" endTime="2025-10-22T02:19:57.8789081+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1ce66239-9575-433e-9497-0db01efefea3" />
+    <UnitTestResult executionId="56bb79aa-3a66-469c-9c29-2a70e7553fed" testId="5f0c09ab-3b78-759a-b8da-8cf090a4443a" testName="CFBTests.Encrypt_Decrypt_SerpentECB_AllPaddings(mode: ANSI_X_923)" computerName="DESKTOP-LRFJRMC" duration="00:00:00.0002962" startTime="2025-10-22T02:19:57.9152152+03:00" endTime="2025-10-22T02:19:57.9152155+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="56bb79aa-3a66-469c-9c29-2a70e7553fed">
+      <Output>
+        <ErrorInfo>
+          <Message>System.AggregateException : One or more errors occurred. (Offset and length were out of bounds for the array or count is greater than the number of elements from index to the end of the source collection.)&#xD;
+---- System.ArgumentException : Offset and length were out of bounds for the array or count is greater than the number of elements from index to the end of the source collection.</Message>
+          <StackTrace>   at System.Threading.Tasks.TaskReplicator.Run[TState](ReplicatableUserAction`1 action, ParallelOptions options, Boolean stopOnFirstFailure)&#xD;
+   at System.Threading.Tasks.Parallel.ForWorker[TLocal,TInt](TInt fromInclusive, TInt toExclusive, ParallelOptions parallelOptions, Action`1 body, Action`2 bodyWithState, Func`4 bodyWithLocal, Func`1 localInit, Action`1 localFinally)&#xD;
+--- End of stack trace from previous location ---&#xD;
+   at System.Threading.Tasks.Parallel.ForWorker[TLocal,TInt](TInt fromInclusive, TInt toExclusive, ParallelOptions parallelOptions, Action`1 body, Action`2 bodyWithState, Func`4 bodyWithLocal, Func`1 localInit, Action`1 localFinally)&#xD;
+   at System.Threading.Tasks.Parallel.For(Int32 fromInclusive, Int32 toExclusive, Action`1 body)&#xD;
+   at Cryptography.CipherMode.ECB.DecryptECB(Byte[] data, ISymmetricEncryptionAlgorithm encryptor) in c:\Users\TorchPochmak\Desktop\Help\SecureChat\Cryptography\CipherMode\ECB.cs:line 53&#xD;
+   at CFBTests.Encrypt_Decrypt_SerpentECB_AllPaddings(Mode mode) in c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\CFBTests.cs:line 163&#xD;
+   at InvokeStub_CFBTests.Encrypt_Decrypt_SerpentECB_AllPaddings(Object, Span`1)&#xD;
+   at System.Reflection.MethodBaseInvoker.InvokeWithOneArg(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)&#xD;
+----- Inner Stack Trace -----&#xD;
+   at System.Buffer.BlockCopy(Array src, Int32 srcOffset, Array dst, Int32 dstOffset, Int32 count)&#xD;
+   at Cryptography.CipherMode.ECB.&lt;&gt;c__DisplayClass2_0.&lt;DecryptECB&gt;b__0(Int32 i) in c:\Users\TorchPochmak\Desktop\Help\SecureChat\Cryptography\CipherMode\ECB.cs:line 59&#xD;
+   at System.Threading.Tasks.Parallel.&lt;&gt;c__DisplayClass19_0`2.&lt;ForWorker&gt;b__1(RangeWorker&amp; currentWorker, Int64 timeout, Boolean&amp; replicationDelegateYieldedBeforeCompletion)&#xD;
+--- End of stack trace from previous location ---&#xD;
+   at System.Threading.Tasks.Parallel.&lt;&gt;c__DisplayClass19_0`2.&lt;ForWorker&gt;b__1(RangeWorker&amp; currentWorker, Int64 timeout, Boolean&amp; replicationDelegateYieldedBeforeCompletion)&#xD;
+   at System.Threading.Tasks.TaskReplicator.Replica.Execute()</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="a8119571-b71f-4e8e-9f21-beca915579c7" testId="005164a1-358f-5634-ff06-1f971ad06c3d" testName="CFBTests.Encrypt_Decrypt_SerpentECB_AllPaddings(mode: ISO_10126)" computerName="DESKTOP-LRFJRMC" duration="00:00:00.0003474" startTime="2025-10-22T02:19:57.9115737+03:00" endTime="2025-10-22T02:19:57.9115742+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a8119571-b71f-4e8e-9f21-beca915579c7">
+      <Output>
+        <ErrorInfo>
+          <Message>System.AggregateException : One or more errors occurred. (Offset and length were out of bounds for the array or count is greater than the number of elements from index to the end of the source collection.)&#xD;
+---- System.ArgumentException : Offset and length were out of bounds for the array or count is greater than the number of elements from index to the end of the source collection.</Message>
+          <StackTrace>   at System.Threading.Tasks.TaskReplicator.Run[TState](ReplicatableUserAction`1 action, ParallelOptions options, Boolean stopOnFirstFailure)&#xD;
+   at System.Threading.Tasks.Parallel.ForWorker[TLocal,TInt](TInt fromInclusive, TInt toExclusive, ParallelOptions parallelOptions, Action`1 body, Action`2 bodyWithState, Func`4 bodyWithLocal, Func`1 localInit, Action`1 localFinally)&#xD;
+--- End of stack trace from previous location ---&#xD;
+   at System.Threading.Tasks.Parallel.ForWorker[TLocal,TInt](TInt fromInclusive, TInt toExclusive, ParallelOptions parallelOptions, Action`1 body, Action`2 bodyWithState, Func`4 bodyWithLocal, Func`1 localInit, Action`1 localFinally)&#xD;
+   at System.Threading.Tasks.Parallel.For(Int32 fromInclusive, Int32 toExclusive, Action`1 body)&#xD;
+   at Cryptography.CipherMode.ECB.DecryptECB(Byte[] data, ISymmetricEncryptionAlgorithm encryptor) in c:\Users\TorchPochmak\Desktop\Help\SecureChat\Cryptography\CipherMode\ECB.cs:line 53&#xD;
+   at CFBTests.Encrypt_Decrypt_SerpentECB_AllPaddings(Mode mode) in c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\CFBTests.cs:line 163&#xD;
+   at InvokeStub_CFBTests.Encrypt_Decrypt_SerpentECB_AllPaddings(Object, Span`1)&#xD;
+   at System.Reflection.MethodBaseInvoker.InvokeWithOneArg(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)&#xD;
+----- Inner Stack Trace -----&#xD;
+   at System.Buffer.BlockCopy(Array src, Int32 srcOffset, Array dst, Int32 dstOffset, Int32 count)&#xD;
+   at Cryptography.CipherMode.ECB.&lt;&gt;c__DisplayClass2_0.&lt;DecryptECB&gt;b__0(Int32 i) in c:\Users\TorchPochmak\Desktop\Help\SecureChat\Cryptography\CipherMode\ECB.cs:line 59&#xD;
+   at System.Threading.Tasks.Parallel.&lt;&gt;c__DisplayClass19_0`2.&lt;ForWorker&gt;b__1(RangeWorker&amp; currentWorker, Int64 timeout, Boolean&amp; replicationDelegateYieldedBeforeCompletion)&#xD;
+--- End of stack trace from previous location ---&#xD;
+   at System.Threading.Tasks.Parallel.&lt;&gt;c__DisplayClass19_0`2.&lt;ForWorker&gt;b__1(RangeWorker&amp; currentWorker, Int64 timeout, Boolean&amp; replicationDelegateYieldedBeforeCompletion)&#xD;
+   at System.Threading.Tasks.TaskReplicator.Replica.Execute()</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="e202ecf5-5dfd-47e2-94ab-fbe48c500644" testId="0fa01d71-114e-6879-cae0-5935ce2c816c" testName="CFBTests.Encrypt_Decrypt_RC5CBC_AllPaddings(mode: ANSI_X_923)" computerName="DESKTOP-LRFJRMC" duration="00:00:00.0002745" startTime="2025-10-22T02:19:57.8788640+03:00" endTime="2025-10-22T02:19:57.8788640+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e202ecf5-5dfd-47e2-94ab-fbe48c500644" />
+    <UnitTestResult executionId="d270dcd5-b3f7-42cb-8d90-3f885d3d15c3" testId="6ec7362b-a7dc-35d6-08f0-4309887a543b" testName="RC5Tests.Encrypt_Decrypt_MatchesBouncyCastle" computerName="DESKTOP-LRFJRMC" duration="00:00:00.0155026" startTime="2025-10-22T02:19:57.7642392+03:00" endTime="2025-10-22T02:19:57.7642400+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d270dcd5-b3f7-42cb-8d90-3f885d3d15c3" />
+    <UnitTestResult executionId="26f79289-07fa-4a1a-af41-9cf7a971b49b" testId="7c48e35c-cce7-4e57-f39f-80e8b882b962" testName="CFBTests.Encrypt_Decrypt_SerpentECB_AllPaddings(mode: PKCS7)" computerName="DESKTOP-LRFJRMC" duration="00:00:00.0005809" startTime="2025-10-22T02:19:57.9060419+03:00" endTime="2025-10-22T02:19:57.9060429+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="26f79289-07fa-4a1a-af41-9cf7a971b49b">
+      <Output>
+        <ErrorInfo>
+          <Message>System.AggregateException : One or more errors occurred. (Offset and length were out of bounds for the array or count is greater than the number of elements from index to the end of the source collection.) (Offset and length were out of bounds for the array or count is greater than the number of elements from index to the end of the source collection.)&#xD;
+---- System.ArgumentException : Offset and length were out of bounds for the array or count is greater than the number of elements from index to the end of the source collection.&#xD;
+---- System.ArgumentException : Offset and length were out of bounds for the array or count is greater than the number of elements from index to the end of the source collection.</Message>
+          <StackTrace>   at System.Threading.Tasks.TaskReplicator.Run[TState](ReplicatableUserAction`1 action, ParallelOptions options, Boolean stopOnFirstFailure)&#xD;
+   at System.Threading.Tasks.Parallel.ForWorker[TLocal,TInt](TInt fromInclusive, TInt toExclusive, ParallelOptions parallelOptions, Action`1 body, Action`2 bodyWithState, Func`4 bodyWithLocal, Func`1 localInit, Action`1 localFinally)&#xD;
+--- End of stack trace from previous location ---&#xD;
+   at System.Threading.Tasks.Parallel.ForWorker[TLocal,TInt](TInt fromInclusive, TInt toExclusive, ParallelOptions parallelOptions, Action`1 body, Action`2 bodyWithState, Func`4 bodyWithLocal, Func`1 localInit, Action`1 localFinally)&#xD;
+   at System.Threading.Tasks.Parallel.For(Int32 fromInclusive, Int32 toExclusive, Action`1 body)&#xD;
+   at Cryptography.CipherMode.ECB.DecryptECB(Byte[] data, ISymmetricEncryptionAlgorithm encryptor) in c:\Users\TorchPochmak\Desktop\Help\SecureChat\Cryptography\CipherMode\ECB.cs:line 53&#xD;
+   at CFBTests.Encrypt_Decrypt_SerpentECB_AllPaddings(Mode mode) in c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\CFBTests.cs:line 163&#xD;
+   at InvokeStub_CFBTests.Encrypt_Decrypt_SerpentECB_AllPaddings(Object, Span`1)&#xD;
+   at System.Reflection.MethodBaseInvoker.InvokeWithOneArg(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)&#xD;
+----- Inner Stack Trace #1 (System.ArgumentException) -----&#xD;
+   at System.Buffer.BlockCopy(Array src, Int32 srcOffset, Array dst, Int32 dstOffset, Int32 count)&#xD;
+   at Cryptography.CipherMode.ECB.&lt;&gt;c__DisplayClass2_0.&lt;DecryptECB&gt;b__0(Int32 i) in c:\Users\TorchPochmak\Desktop\Help\SecureChat\Cryptography\CipherMode\ECB.cs:line 59&#xD;
+   at System.Threading.Tasks.Parallel.&lt;&gt;c__DisplayClass19_0`2.&lt;ForWorker&gt;b__1(RangeWorker&amp; currentWorker, Int64 timeout, Boolean&amp; replicationDelegateYieldedBeforeCompletion)&#xD;
+--- End of stack trace from previous location ---&#xD;
+   at System.Threading.Tasks.Parallel.&lt;&gt;c__DisplayClass19_0`2.&lt;ForWorker&gt;b__1(RangeWorker&amp; currentWorker, Int64 timeout, Boolean&amp; replicationDelegateYieldedBeforeCompletion)&#xD;
+   at System.Threading.Tasks.TaskReplicator.Replica.Execute()&#xD;
+----- Inner Stack Trace #2 (System.ArgumentException) -----&#xD;
+   at System.Buffer.BlockCopy(Array src, Int32 srcOffset, Array dst, Int32 dstOffset, Int32 count)&#xD;
+   at Cryptography.CipherMode.ECB.&lt;&gt;c__DisplayClass2_0.&lt;DecryptECB&gt;b__0(Int32 i) in c:\Users\TorchPochmak\Desktop\Help\SecureChat\Cryptography\CipherMode\ECB.cs:line 59&#xD;
+   at System.Threading.Tasks.Parallel.&lt;&gt;c__DisplayClass19_0`2.&lt;ForWorker&gt;b__1(RangeWorker&amp; currentWorker, Int64 timeout, Boolean&amp; replicationDelegateYieldedBeforeCompletion)&#xD;
+--- End of stack trace from previous location ---&#xD;
+   at System.Threading.Tasks.Parallel.&lt;&gt;c__DisplayClass19_0`2.&lt;ForWorker&gt;b__1(RangeWorker&amp; currentWorker, Int64 timeout, Boolean&amp; replicationDelegateYieldedBeforeCompletion)&#xD;
+   at System.Threading.Tasks.TaskReplicator.Replica.Execute()</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="a81c58cf-e373-4166-b738-648b4648537f" testId="aace09e2-e4f5-11f0-28b6-2467745b5dc9" testName="SecureChat.Cryptography.Tests.CipherModeTests.PCBC_PropagatingCipherBlockChaining_ShouldWork" computerName="DESKTOP-LRFJRMC" duration="00:00:00.0006523" startTime="2025-10-22T02:19:57.8632051+03:00" endTime="2025-10-22T02:19:57.8632051+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a81c58cf-e373-4166-b738-648b4648537f" />
+    <UnitTestResult executionId="8ad52e7b-a0c9-4cec-8985-8e15c069ebff" testId="01a489b8-7b45-3861-fb3d-7bef7761227a" testName="SecureChat.Cryptography.Tests.CipherModeTests.ECB_MultipleBlocks_ShouldWork" computerName="DESKTOP-LRFJRMC" duration="00:00:00.0018710" startTime="2025-10-22T02:19:57.8630664+03:00" endTime="2025-10-22T02:19:57.8630665+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8ad52e7b-a0c9-4cec-8985-8e15c069ebff" />
+    <UnitTestResult executionId="0bf4a245-fc1a-4faa-91f7-dee19f787ec7" testId="97f80d17-9b6e-c3f1-6dd7-bf4f0835c8cc" testName="CFBTests.Encrypt_Decrypt_SerpentCBC_AllPaddings(mode: Zeros)" computerName="DESKTOP-LRFJRMC" duration="00:00:00.0003371" startTime="2025-10-22T02:19:57.8733380+03:00" endTime="2025-10-22T02:19:57.8733381+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0bf4a245-fc1a-4faa-91f7-dee19f787ec7" />
+    <UnitTestResult executionId="99a0ab34-f745-457b-a39e-ecdc54ef4212" testId="99044bd6-895d-75c1-3fe3-846cb4d5bdd1" testName="SecureChat.Cryptography.Tests.AlgorithmComparisonTests.AllAlgorithms_PerformanceComparison_ShouldCompleteInReasonableTime" computerName="DESKTOP-LRFJRMC" duration="00:00:03.7383035" startTime="2025-10-22T02:20:01.4945939+03:00" endTime="2025-10-22T02:20:01.4945949+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="99a0ab34-f745-457b-a39e-ecdc54ef4212" />
+    <UnitTestResult executionId="f07defe9-d46a-4769-bda8-3137c7525208" testId="07f5c7ec-1927-8c95-75f5-b090251cc289" testName="SecureChat.Cryptography.Tests.CipherModeTests.CFB_FeedbackMode_ShouldWork" computerName="DESKTOP-LRFJRMC" duration="00:00:00.0378122" startTime="2025-10-22T02:19:57.7899948+03:00" endTime="2025-10-22T02:19:57.7899957+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f07defe9-d46a-4769-bda8-3137c7525208">
+      <Output>
+        <ErrorInfo>
+          <Message>Assert.Equal() Failure: Collections differ&#xD;
+                         ↓ (pos 8)&#xD;
+Expected: [···, 86, 235, 59, 166, 103, ···]&#xD;
+Actual:   [···, 86, 235, 24, 133, 199, ···]&#xD;
+                         ↑ (pos 8)</Message>
+          <StackTrace>   at SecureChat.Cryptography.Tests.CipherModeTests.CFB_FeedbackMode_ShouldWork() in c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\CipherModeTests.cs:line 135&#xD;
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)&#xD;
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="e3e609da-2d3b-4f26-9145-142c33a84b17" testId="b44c9835-8bd0-f81e-8652-b9dc3298b55e" testName="CFBTests.Encrypt_Decrypt_RC5CBC_AllPaddings(mode: PKCS7)" computerName="DESKTOP-LRFJRMC" duration="00:00:00.0002426" startTime="2025-10-22T02:19:57.8788160+03:00" endTime="2025-10-22T02:19:57.8788161+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e3e609da-2d3b-4f26-9145-142c33a84b17" />
+    <UnitTestResult executionId="c087517e-e17d-49c1-b651-3c6dfa20daf9" testId="43db68f0-415b-e18e-308d-cf8d1928f1f2" testName="SecureChat.Cryptography.Tests.UnitTest1.Test1" computerName="DESKTOP-LRFJRMC" duration="00:00:00.0027260" startTime="2025-10-22T02:19:57.7548164+03:00" endTime="2025-10-22T02:19:57.7548563+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c087517e-e17d-49c1-b651-3c6dfa20daf9" />
+    <UnitTestResult executionId="1345b4d7-3377-4cb6-8e4a-4b7d0565f7b5" testId="cc3a7a7f-4486-1123-4862-a0efa6838dd3" testName="CFBTests.Encrypt_Decrypt_RC5CFB_Padded" computerName="DESKTOP-LRFJRMC" duration="00:00:00.0004855" startTime="2025-10-22T02:19:57.8784730+03:00" endTime="2025-10-22T02:19:57.8784733+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1345b4d7-3377-4cb6-8e4a-4b7d0565f7b5">
+      <Output>
+        <ErrorInfo>
+          <Message>Assert.Equal() Failure: Collections differ&#xD;
+                        ↓ (pos 8)&#xD;
+Expected: [···, 66, 32, 84, 101, 115, ···]&#xD;
+Actual:   [···, 66, 32, 128, 225, 124, ···]&#xD;
+                        ↑ (pos 8)</Message>
+          <StackTrace>   at CFBTests.Encrypt_Decrypt_RC5CFB_Padded() in c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\CFBTests.cs:line 88&#xD;
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)&#xD;
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="0307d645-bfe3-4c36-9f0b-aac61c23a396" testId="f943094e-a171-ff79-7287-1c4fbd0de16e" testName="SecureChat.Cryptography.Tests.CipherModeTests.AllModes_WithStringData_ShouldWork" computerName="DESKTOP-LRFJRMC" duration="00:00:00.0014252" startTime="2025-10-22T02:19:57.8771762+03:00" endTime="2025-10-22T02:19:57.8771765+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0307d645-bfe3-4c36-9f0b-aac61c23a396">
+      <Output>
+        <ErrorInfo>
+          <Message>System.ArgumentException : Source array was not long enough. Check the source index, length, and the array's lower bounds. (Parameter 'sourceArray')</Message>
+          <StackTrace>   at System.Array.CopyImpl(Array sourceArray, Int32 sourceIndex, Array destinationArray, Int32 destinationIndex, Int32 length, Boolean reliable)&#xD;
+   at System.Array.Copy(Array sourceArray, Int32 sourceIndex, Array destinationArray, Int32 destinationIndex, Int32 length)&#xD;
+   at Cryptography.CipherMode.CBC.EncryptCBC(Byte[] data, ISymmetricEncryptionAlgorithm encryptor, Byte[] IV) in c:\Users\TorchPochmak\Desktop\Help\SecureChat\Cryptography\CipherMode\CBC.cs:line 26&#xD;
+   at SecureChat.Cryptography.Tests.CipherModeTests.AllModes_WithStringData_ShouldWork() in c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\CipherModeTests.cs:line 213&#xD;
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)&#xD;
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="cf03c4d6-4cdc-4191-8caf-acd9cd68cb03" testId="3d295954-dcf1-d067-6e61-df2921d9cc2e" testName="SecureChat.Cryptography.Tests.AlgorithmComparisonTests.AllAlgorithms_MemoryUsage_ShouldNotLeak" computerName="DESKTOP-LRFJRMC" duration="00:00:00.3409243" startTime="2025-10-22T02:20:01.8374011+03:00" endTime="2025-10-22T02:20:01.8374017+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="cf03c4d6-4cdc-4191-8caf-acd9cd68cb03" />
+    <UnitTestResult executionId="6ddfba51-2a9b-4bfe-805a-1770138aff2b" testId="97798fc9-4d57-83f5-eb38-70677cf3ceac" testName="CFBTests.Encrypt_Decrypt_SerpentOFB_Padded" computerName="DESKTOP-LRFJRMC" duration="00:00:00.0005982" startTime="2025-10-22T02:19:57.8945153+03:00" endTime="2025-10-22T02:19:57.8945156+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6ddfba51-2a9b-4bfe-805a-1770138aff2b">
+      <Output>
+        <ErrorInfo>
+          <Message>Assert.Equal() Failure: Collections differ&#xD;
+Expected: [···, 116, 33]&#xD;
+Actual:   [···, 116, 33, 9, 9, 9, ···]&#xD;
+                         ↑ (pos 23)</Message>
+          <StackTrace>   at CFBTests.Encrypt_Decrypt_SerpentOFB_Padded() in c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\CFBTests.cs:line 101&#xD;
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)&#xD;
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="SecureChat.Cryptography.Tests.UnitTest1.Test1" storage="c:\users\torchpochmak\desktop\help\securechat\securechat.cryptography.tests\bin\debug\net9.0\securechat.cryptography.tests.dll" id="43db68f0-415b-e18e-308d-cf8d1928f1f2">
+      <Execution id="c087517e-e17d-49c1-b651-3c6dfa20daf9" />
+      <TestMethod codeBase="c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\bin\Debug\net9.0\SecureChat.Cryptography.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="SecureChat.Cryptography.Tests.UnitTest1" name="Test1" />
+    </UnitTest>
+    <UnitTest name="CFBTests.Encrypt_Decrypt_RC5CBC_Padded" storage="c:\users\torchpochmak\desktop\help\securechat\securechat.cryptography.tests\bin\debug\net9.0\securechat.cryptography.tests.dll" id="6b7d1b7f-05d2-05c6-5cb9-c11e08e9b26d">
+      <Execution id="1cd85bcd-1538-41b3-9f94-f11397c592f3" />
+      <TestMethod codeBase="c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\bin\Debug\net9.0\SecureChat.Cryptography.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="CFBTests" name="Encrypt_Decrypt_RC5CBC_Padded" />
+    </UnitTest>
+    <UnitTest name="SecureChat.Cryptography.Tests.AlgorithmComparisonTests.AllAlgorithms_PerformanceComparison_ShouldCompleteInReasonableTime" storage="c:\users\torchpochmak\desktop\help\securechat\securechat.cryptography.tests\bin\debug\net9.0\securechat.cryptography.tests.dll" id="99044bd6-895d-75c1-3fe3-846cb4d5bdd1">
+      <Execution id="99a0ab34-f745-457b-a39e-ecdc54ef4212" />
+      <TestMethod codeBase="c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\bin\Debug\net9.0\SecureChat.Cryptography.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="SecureChat.Cryptography.Tests.AlgorithmComparisonTests" name="AllAlgorithms_PerformanceComparison_ShouldCompleteInReasonableTime" />
+    </UnitTest>
+    <UnitTest name="CFBTests.Encrypt_Decrypt_SerpentOFB_Padded" storage="c:\users\torchpochmak\desktop\help\securechat\securechat.cryptography.tests\bin\debug\net9.0\securechat.cryptography.tests.dll" id="97798fc9-4d57-83f5-eb38-70677cf3ceac">
+      <Execution id="6ddfba51-2a9b-4bfe-805a-1770138aff2b" />
+      <TestMethod codeBase="c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\bin\Debug\net9.0\SecureChat.Cryptography.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="CFBTests" name="Encrypt_Decrypt_SerpentOFB_Padded" />
+    </UnitTest>
+    <UnitTest name="SecureChat.Cryptography.Tests.AlgorithmComparisonTests.Serpent_ConsistencyTest_ShouldProduceConsistentResults" storage="c:\users\torchpochmak\desktop\help\securechat\securechat.cryptography.tests\bin\debug\net9.0\securechat.cryptography.tests.dll" id="49c6a503-89d4-7e60-f167-f3806e56de9c">
+      <Execution id="9392c522-4ac5-413c-8670-709e20071c99" />
+      <TestMethod codeBase="c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\bin\Debug\net9.0\SecureChat.Cryptography.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="SecureChat.Cryptography.Tests.AlgorithmComparisonTests" name="Serpent_ConsistencyTest_ShouldProduceConsistentResults" />
+    </UnitTest>
+    <UnitTest name="CFBTests.Encrypt_Decrypt_RC5ECB_AllPaddings(mode: Zeros)" storage="c:\users\torchpochmak\desktop\help\securechat\securechat.cryptography.tests\bin\debug\net9.0\securechat.cryptography.tests.dll" id="ba787b02-2f52-b205-1cd4-6f6a5377995a">
+      <Execution id="1eb93e2b-c8ea-48b8-9a1d-fed355eae778" />
+      <TestMethod codeBase="c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\bin\Debug\net9.0\SecureChat.Cryptography.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="CFBTests" name="Encrypt_Decrypt_RC5ECB_AllPaddings" />
+    </UnitTest>
+    <UnitTest name="SecureChat.Cryptography.Tests.CipherModeTests.AllModes_WithEmptyData_ShouldWork" storage="c:\users\torchpochmak\desktop\help\securechat\securechat.cryptography.tests\bin\debug\net9.0\securechat.cryptography.tests.dll" id="9ebced8e-a3b8-1a09-a31e-52774edccd30">
+      <Execution id="80b4cec0-f555-4821-9248-f84e0ceb1ba7" />
+      <TestMethod codeBase="c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\bin\Debug\net9.0\SecureChat.Cryptography.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="SecureChat.Cryptography.Tests.CipherModeTests" name="AllModes_WithEmptyData_ShouldWork" />
+    </UnitTest>
+    <UnitTest name="SecureChat.Cryptography.Tests.CipherModeTests.CFB_FeedbackMode_ShouldWork" storage="c:\users\torchpochmak\desktop\help\securechat\securechat.cryptography.tests\bin\debug\net9.0\securechat.cryptography.tests.dll" id="07f5c7ec-1927-8c95-75f5-b090251cc289">
+      <Execution id="f07defe9-d46a-4769-bda8-3137c7525208" />
+      <TestMethod codeBase="c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\bin\Debug\net9.0\SecureChat.Cryptography.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="SecureChat.Cryptography.Tests.CipherModeTests" name="CFB_FeedbackMode_ShouldWork" />
+    </UnitTest>
+    <UnitTest name="SecureChat.Cryptography.Tests.CipherModeTests.PCBC_PropagatingCipherBlockChaining_ShouldWork" storage="c:\users\torchpochmak\desktop\help\securechat\securechat.cryptography.tests\bin\debug\net9.0\securechat.cryptography.tests.dll" id="aace09e2-e4f5-11f0-28b6-2467745b5dc9">
+      <Execution id="a81c58cf-e373-4166-b738-648b4648537f" />
+      <TestMethod codeBase="c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\bin\Debug\net9.0\SecureChat.Cryptography.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="SecureChat.Cryptography.Tests.CipherModeTests" name="PCBC_PropagatingCipherBlockChaining_ShouldWork" />
+    </UnitTest>
+    <UnitTest name="CFBTests.Encrypt_Decrypt_RC5CBC_AllPaddings(mode: PKCS7)" storage="c:\users\torchpochmak\desktop\help\securechat\securechat.cryptography.tests\bin\debug\net9.0\securechat.cryptography.tests.dll" id="b44c9835-8bd0-f81e-8652-b9dc3298b55e">
+      <Execution id="e3e609da-2d3b-4f26-9145-142c33a84b17" />
+      <TestMethod codeBase="c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\bin\Debug\net9.0\SecureChat.Cryptography.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="CFBTests" name="Encrypt_Decrypt_RC5CBC_AllPaddings" />
+    </UnitTest>
+    <UnitTest name="SecureChat.Cryptography.Tests.CipherModeTests.AllModes_Consistency_ShouldWork" storage="c:\users\torchpochmak\desktop\help\securechat\securechat.cryptography.tests\bin\debug\net9.0\securechat.cryptography.tests.dll" id="7bf22607-e281-9b12-d7ae-61149731d306">
+      <Execution id="100d9070-de7d-42bc-bcd1-bd93dcd3b0ff" />
+      <TestMethod codeBase="c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\bin\Debug\net9.0\SecureChat.Cryptography.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="SecureChat.Cryptography.Tests.CipherModeTests" name="AllModes_Consistency_ShouldWork" />
+    </UnitTest>
+    <UnitTest name="SecureChat.Cryptography.Tests.AlgorithmComparisonTests.RC5_ConsistencyTest_ShouldProduceConsistentResults" storage="c:\users\torchpochmak\desktop\help\securechat\securechat.cryptography.tests\bin\debug\net9.0\securechat.cryptography.tests.dll" id="af7cc2d6-95a5-c3f5-d3ef-1d702b5abd16">
+      <Execution id="6ba2afd8-2ed9-4eb8-9bc7-c7914d6173a0" />
+      <TestMethod codeBase="c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\bin\Debug\net9.0\SecureChat.Cryptography.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="SecureChat.Cryptography.Tests.AlgorithmComparisonTests" name="RC5_ConsistencyTest_ShouldProduceConsistentResults" />
+    </UnitTest>
+    <UnitTest name="SecureChat.Cryptography.Tests.CipherModeTests.RD_RandomDelta_ShouldWork" storage="c:\users\torchpochmak\desktop\help\securechat\securechat.cryptography.tests\bin\debug\net9.0\securechat.cryptography.tests.dll" id="6053df38-f94f-c396-fd4c-b239221a85db">
+      <Execution id="854a409f-1a4d-452f-a902-318caa5c70a8" />
+      <TestMethod codeBase="c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\bin\Debug\net9.0\SecureChat.Cryptography.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="SecureChat.Cryptography.Tests.CipherModeTests" name="RD_RandomDelta_ShouldWork" />
+    </UnitTest>
+    <UnitTest name="CFBTests.Encrypt_Decrypt_RC5CBC_AllPaddings(mode: ISO_10126)" storage="c:\users\torchpochmak\desktop\help\securechat\securechat.cryptography.tests\bin\debug\net9.0\securechat.cryptography.tests.dll" id="4a356ecc-1f2a-a53c-9ae8-8241c818e7fb">
+      <Execution id="1ce66239-9575-433e-9497-0db01efefea3" />
+      <TestMethod codeBase="c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\bin\Debug\net9.0\SecureChat.Cryptography.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="CFBTests" name="Encrypt_Decrypt_RC5CBC_AllPaddings" />
+    </UnitTest>
+    <UnitTest name="SecureChat.Cryptography.Tests.CipherModeTests.AllModes_Performance_ShouldCompleteInReasonableTime" storage="c:\users\torchpochmak\desktop\help\securechat\securechat.cryptography.tests\bin\debug\net9.0\securechat.cryptography.tests.dll" id="a98ed175-6229-0758-25de-bcc88e1b52be">
+      <Execution id="a0b90c9b-8acd-4cdd-84f1-ee1d4fcf50d9" />
+      <TestMethod codeBase="c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\bin\Debug\net9.0\SecureChat.Cryptography.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="SecureChat.Cryptography.Tests.CipherModeTests" name="AllModes_Performance_ShouldCompleteInReasonableTime" />
+    </UnitTest>
+    <UnitTest name="SecureChat.Cryptography.Tests.CipherModeTests.CipherMode_BlockSizeDetection_ShouldWork(algorithmType: typeof(Cryptography.Serpent.Serpent), expectedBlockSize: 16)" storage="c:\users\torchpochmak\desktop\help\securechat\securechat.cryptography.tests\bin\debug\net9.0\securechat.cryptography.tests.dll" id="1deff00a-21ee-1893-db5c-d36ddaeceafa">
+      <Execution id="e356ed5b-333d-4975-a116-a9aeec27622c" />
+      <TestMethod codeBase="c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\bin\Debug\net9.0\SecureChat.Cryptography.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="SecureChat.Cryptography.Tests.CipherModeTests" name="CipherMode_BlockSizeDetection_ShouldWork" />
+    </UnitTest>
+    <UnitTest name="SecureChat.Cryptography.Tests.AlgorithmComparisonTests.AllAlgorithms_KeySensitivity_ShouldProduceDifferentResults" storage="c:\users\torchpochmak\desktop\help\securechat\securechat.cryptography.tests\bin\debug\net9.0\securechat.cryptography.tests.dll" id="6fc5972b-cda0-ce23-29fb-42173b2b1e01">
+      <Execution id="0084a5a1-5e13-445f-97f2-1056a570f558" />
+      <TestMethod codeBase="c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\bin\Debug\net9.0\SecureChat.Cryptography.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="SecureChat.Cryptography.Tests.AlgorithmComparisonTests" name="AllAlgorithms_KeySensitivity_ShouldProduceDifferentResults" />
+    </UnitTest>
+    <UnitTest name="CFBTests.Encrypt_Decrypt_SerpentCBC_AllPaddings(mode: ISO_10126)" storage="c:\users\torchpochmak\desktop\help\securechat\securechat.cryptography.tests\bin\debug\net9.0\securechat.cryptography.tests.dll" id="b79b76f1-d1d9-b0b9-53cf-5b49fee526a4">
+      <Execution id="fe326f28-98c2-4f2e-b3e9-6a767f519245" />
+      <TestMethod codeBase="c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\bin\Debug\net9.0\SecureChat.Cryptography.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="CFBTests" name="Encrypt_Decrypt_SerpentCBC_AllPaddings" />
+    </UnitTest>
+    <UnitTest name="CFBTests.Encrypt_Decrypt_RC5OFB_Padded" storage="c:\users\torchpochmak\desktop\help\securechat\securechat.cryptography.tests\bin\debug\net9.0\securechat.cryptography.tests.dll" id="3f4f44cf-3a1b-11fe-29a8-00a234160f9c">
+      <Execution id="af340a46-4afd-43ed-bf93-b17b4a4fb48a" />
+      <TestMethod codeBase="c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\bin\Debug\net9.0\SecureChat.Cryptography.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="CFBTests" name="Encrypt_Decrypt_RC5OFB_Padded" />
+    </UnitTest>
+    <UnitTest name="SecureChat.Cryptography.Tests.CipherModeTests.OFB_OutputFeedback_ShouldWork" storage="c:\users\torchpochmak\desktop\help\securechat\securechat.cryptography.tests\bin\debug\net9.0\securechat.cryptography.tests.dll" id="47d80017-5079-cd1a-52db-0291d3c5f868">
+      <Execution id="e1099dac-d6d9-4822-80a3-a3dfe21bec2e" />
+      <TestMethod codeBase="c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\bin\Debug\net9.0\SecureChat.Cryptography.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="SecureChat.Cryptography.Tests.CipherModeTests" name="OFB_OutputFeedback_ShouldWork" />
+    </UnitTest>
+    <UnitTest name="CFBTests.Encrypt_Decrypt_SerpentECB_AllPaddings(mode: ANSI_X_923)" storage="c:\users\torchpochmak\desktop\help\securechat\securechat.cryptography.tests\bin\debug\net9.0\securechat.cryptography.tests.dll" id="5f0c09ab-3b78-759a-b8da-8cf090a4443a">
+      <Execution id="56bb79aa-3a66-469c-9c29-2a70e7553fed" />
+      <TestMethod codeBase="c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\bin\Debug\net9.0\SecureChat.Cryptography.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="CFBTests" name="Encrypt_Decrypt_SerpentECB_AllPaddings" />
+    </UnitTest>
+    <UnitTest name="SecureChat.Cryptography.Tests.AlgorithmComparisonTests.AllAlgorithms_StringData_ShouldWork" storage="c:\users\torchpochmak\desktop\help\securechat\securechat.cryptography.tests\bin\debug\net9.0\securechat.cryptography.tests.dll" id="b637aa43-c16b-9994-cf14-6e25e8b69273">
+      <Execution id="8c39ebe5-d6f1-46d4-80ea-9b8895d8c1f1" />
+      <TestMethod codeBase="c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\bin\Debug\net9.0\SecureChat.Cryptography.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="SecureChat.Cryptography.Tests.AlgorithmComparisonTests" name="AllAlgorithms_StringData_ShouldWork" />
+    </UnitTest>
+    <UnitTest name="SecureChat.Cryptography.Tests.AlgorithmComparisonTests.AllAlgorithms_StressTest_ShouldWork" storage="c:\users\torchpochmak\desktop\help\securechat\securechat.cryptography.tests\bin\debug\net9.0\securechat.cryptography.tests.dll" id="b6834e5d-7f1f-5f58-e77f-5a8644616959">
+      <Execution id="de3870fb-a5a6-4496-a0cd-0bf1b7ffe951" />
+      <TestMethod codeBase="c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\bin\Debug\net9.0\SecureChat.Cryptography.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="SecureChat.Cryptography.Tests.AlgorithmComparisonTests" name="AllAlgorithms_StressTest_ShouldWork" />
+    </UnitTest>
+    <UnitTest name="CFBTests.Encrypt_Decrypt_SerpentCBC_Padded" storage="c:\users\torchpochmak\desktop\help\securechat\securechat.cryptography.tests\bin\debug\net9.0\securechat.cryptography.tests.dll" id="44271796-9669-5ef7-721c-59d8a2d53081">
+      <Execution id="ce612397-227f-43a2-af41-c892ce38f4eb" />
+      <TestMethod codeBase="c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\bin\Debug\net9.0\SecureChat.Cryptography.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="CFBTests" name="Encrypt_Decrypt_SerpentCBC_Padded" />
+    </UnitTest>
+    <UnitTest name="SecureChat.Cryptography.Tests.AlgorithmComparisonTests.AllAlgorithms_MemoryUsage_ShouldNotLeak" storage="c:\users\torchpochmak\desktop\help\securechat\securechat.cryptography.tests\bin\debug\net9.0\securechat.cryptography.tests.dll" id="3d295954-dcf1-d067-6e61-df2921d9cc2e">
+      <Execution id="cf03c4d6-4cdc-4191-8caf-acd9cd68cb03" />
+      <TestMethod codeBase="c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\bin\Debug\net9.0\SecureChat.Cryptography.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="SecureChat.Cryptography.Tests.AlgorithmComparisonTests" name="AllAlgorithms_MemoryUsage_ShouldNotLeak" />
+    </UnitTest>
+    <UnitTest name="CFBTests.Encrypt_Decrypt_RC5ECB_AllPaddings(mode: ISO_10126)" storage="c:\users\torchpochmak\desktop\help\securechat\securechat.cryptography.tests\bin\debug\net9.0\securechat.cryptography.tests.dll" id="00966d12-7c73-5024-824b-704298131983">
+      <Execution id="75c535fd-ab8b-4bf6-acf1-b9aee7f0db34" />
+      <TestMethod codeBase="c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\bin\Debug\net9.0\SecureChat.Cryptography.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="CFBTests" name="Encrypt_Decrypt_RC5ECB_AllPaddings" />
+    </UnitTest>
+    <UnitTest name="CFBTests.Encrypt_Decrypt_SerpentECB_AllPaddings(mode: ISO_10126)" storage="c:\users\torchpochmak\desktop\help\securechat\securechat.cryptography.tests\bin\debug\net9.0\securechat.cryptography.tests.dll" id="005164a1-358f-5634-ff06-1f971ad06c3d">
+      <Execution id="a8119571-b71f-4e8e-9f21-beca915579c7" />
+      <TestMethod codeBase="c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\bin\Debug\net9.0\SecureChat.Cryptography.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="CFBTests" name="Encrypt_Decrypt_SerpentECB_AllPaddings" />
+    </UnitTest>
+    <UnitTest name="CFBTests.Encrypt_Decrypt_RC5CBC_AllPaddings(mode: ANSI_X_923)" storage="c:\users\torchpochmak\desktop\help\securechat\securechat.cryptography.tests\bin\debug\net9.0\securechat.cryptography.tests.dll" id="0fa01d71-114e-6879-cae0-5935ce2c816c">
+      <Execution id="e202ecf5-5dfd-47e2-94ab-fbe48c500644" />
+      <TestMethod codeBase="c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\bin\Debug\net9.0\SecureChat.Cryptography.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="CFBTests" name="Encrypt_Decrypt_RC5CBC_AllPaddings" />
+    </UnitTest>
+    <UnitTest name="SecureChat.Cryptography.Tests.CipherModeTests.AllModes_WithStringData_ShouldWork" storage="c:\users\torchpochmak\desktop\help\securechat\securechat.cryptography.tests\bin\debug\net9.0\securechat.cryptography.tests.dll" id="f943094e-a171-ff79-7287-1c4fbd0de16e">
+      <Execution id="0307d645-bfe3-4c36-9f0b-aac61c23a396" />
+      <TestMethod codeBase="c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\bin\Debug\net9.0\SecureChat.Cryptography.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="SecureChat.Cryptography.Tests.CipherModeTests" name="AllModes_WithStringData_ShouldWork" />
+    </UnitTest>
+    <UnitTest name="SecureChat.Cryptography.Tests.AlgorithmComparisonTests.AllAlgorithms_CrossCompatibilityTest_ShouldWork" storage="c:\users\torchpochmak\desktop\help\securechat\securechat.cryptography.tests\bin\debug\net9.0\securechat.cryptography.tests.dll" id="07b955a6-6737-2d85-6ef1-08a3945f4676">
+      <Execution id="186bb852-ec29-4987-a746-274b5b2e97eb" />
+      <TestMethod codeBase="c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\bin\Debug\net9.0\SecureChat.Cryptography.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="SecureChat.Cryptography.Tests.AlgorithmComparisonTests" name="AllAlgorithms_CrossCompatibilityTest_ShouldWork" />
+    </UnitTest>
+    <UnitTest name="CFBTests.Encrypt_Decrypt_SerpentCFB_Padded" storage="c:\users\torchpochmak\desktop\help\securechat\securechat.cryptography.tests\bin\debug\net9.0\securechat.cryptography.tests.dll" id="e1cbb350-f807-9440-4d04-cc66801c4b4b">
+      <Execution id="fc5cd4e0-b857-4471-9110-4272054ce924" />
+      <TestMethod codeBase="c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\bin\Debug\net9.0\SecureChat.Cryptography.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="CFBTests" name="Encrypt_Decrypt_SerpentCFB_Padded" />
+    </UnitTest>
+    <UnitTest name="CFBTests.Encrypt_Decrypt_RC5CBC_AllPaddings(mode: Zeros)" storage="c:\users\torchpochmak\desktop\help\securechat\securechat.cryptography.tests\bin\debug\net9.0\securechat.cryptography.tests.dll" id="dd675968-e172-ddd5-6e7a-6eb13df1aac7">
+      <Execution id="50a15f53-d6ad-439c-a4b2-645d248b87bb" />
+      <TestMethod codeBase="c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\bin\Debug\net9.0\SecureChat.Cryptography.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="CFBTests" name="Encrypt_Decrypt_RC5CBC_AllPaddings" />
+    </UnitTest>
+    <UnitTest name="CFBTests.Encrypt_Decrypt_RC5CFB_Padded" storage="c:\users\torchpochmak\desktop\help\securechat\securechat.cryptography.tests\bin\debug\net9.0\securechat.cryptography.tests.dll" id="cc3a7a7f-4486-1123-4862-a0efa6838dd3">
+      <Execution id="1345b4d7-3377-4cb6-8e4a-4b7d0565f7b5" />
+      <TestMethod codeBase="c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\bin\Debug\net9.0\SecureChat.Cryptography.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="CFBTests" name="Encrypt_Decrypt_RC5CFB_Padded" />
+    </UnitTest>
+    <UnitTest name="CFBTests.Encrypt_Decrypt_SerpentECB_AllPaddings(mode: Zeros)" storage="c:\users\torchpochmak\desktop\help\securechat\securechat.cryptography.tests\bin\debug\net9.0\securechat.cryptography.tests.dll" id="770de030-864f-ec6f-fd91-51a219099393">
+      <Execution id="a1190207-ee96-44a4-94e1-176c4b42343d" />
+      <TestMethod codeBase="c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\bin\Debug\net9.0\SecureChat.Cryptography.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="CFBTests" name="Encrypt_Decrypt_SerpentECB_AllPaddings" />
+    </UnitTest>
+    <UnitTest name="RC5Tests.Encrypt_Decrypt_MatchesBouncyCastle" storage="c:\users\torchpochmak\desktop\help\securechat\securechat.cryptography.tests\bin\debug\net9.0\securechat.cryptography.tests.dll" id="6ec7362b-a7dc-35d6-08f0-4309887a543b">
+      <Execution id="d270dcd5-b3f7-42cb-8d90-3f885d3d15c3" />
+      <TestMethod codeBase="c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\bin\Debug\net9.0\SecureChat.Cryptography.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="RC5Tests" name="Encrypt_Decrypt_MatchesBouncyCastle" />
+    </UnitTest>
+    <UnitTest name="CFBTests.Encrypt_Decrypt_SerpentCBC_AllPaddings(mode: PKCS7)" storage="c:\users\torchpochmak\desktop\help\securechat\securechat.cryptography.tests\bin\debug\net9.0\securechat.cryptography.tests.dll" id="32dfe2a7-75bd-adeb-dec4-09090c9d4a4a">
+      <Execution id="f11610fa-bdf7-4e26-b725-995ff5156b59" />
+      <TestMethod codeBase="c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\bin\Debug\net9.0\SecureChat.Cryptography.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="CFBTests" name="Encrypt_Decrypt_SerpentCBC_AllPaddings" />
+    </UnitTest>
+    <UnitTest name="CFBTests.Encrypt_Decrypt_SerpentECB_AllPaddings(mode: PKCS7)" storage="c:\users\torchpochmak\desktop\help\securechat\securechat.cryptography.tests\bin\debug\net9.0\securechat.cryptography.tests.dll" id="7c48e35c-cce7-4e57-f39f-80e8b882b962">
+      <Execution id="26f79289-07fa-4a1a-af41-9cf7a971b49b" />
+      <TestMethod codeBase="c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\bin\Debug\net9.0\SecureChat.Cryptography.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="CFBTests" name="Encrypt_Decrypt_SerpentECB_AllPaddings" />
+    </UnitTest>
+    <UnitTest name="CFBTests.Encrypt_Decrypt_RC5ECB_AllPaddings(mode: ANSI_X_923)" storage="c:\users\torchpochmak\desktop\help\securechat\securechat.cryptography.tests\bin\debug\net9.0\securechat.cryptography.tests.dll" id="a8e7ae93-5b18-9904-141b-2be5d17cca92">
+      <Execution id="d4da6258-4725-4e6c-a0f0-f38cdce390f5" />
+      <TestMethod codeBase="c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\bin\Debug\net9.0\SecureChat.Cryptography.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="CFBTests" name="Encrypt_Decrypt_RC5ECB_AllPaddings" />
+    </UnitTest>
+    <UnitTest name="SecureChat.Cryptography.Tests.CipherModeTests.CTR_StreamCipher_ShouldWork" storage="c:\users\torchpochmak\desktop\help\securechat\securechat.cryptography.tests\bin\debug\net9.0\securechat.cryptography.tests.dll" id="e9448e6c-dd58-8cf0-3d33-18efe20cd09f">
+      <Execution id="cd3e0eea-3e92-4f51-8b2d-171dbbc484d3" />
+      <TestMethod codeBase="c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\bin\Debug\net9.0\SecureChat.Cryptography.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="SecureChat.Cryptography.Tests.CipherModeTests" name="CTR_StreamCipher_ShouldWork" />
+    </UnitTest>
+    <UnitTest name="CFBTests.Encrypt_Decrypt_SerpentCBC_AllPaddings(mode: ANSI_X_923)" storage="c:\users\torchpochmak\desktop\help\securechat\securechat.cryptography.tests\bin\debug\net9.0\securechat.cryptography.tests.dll" id="391f2524-eb66-659c-f6d1-a22c4de4be6a">
+      <Execution id="6a7fbc74-3735-4e61-807c-35bb6835c85a" />
+      <TestMethod codeBase="c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\bin\Debug\net9.0\SecureChat.Cryptography.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="CFBTests" name="Encrypt_Decrypt_SerpentCBC_AllPaddings" />
+    </UnitTest>
+    <UnitTest name="CFBTests.Encrypt_Decrypt_RC5ECB_AllPaddings(mode: PKCS7)" storage="c:\users\torchpochmak\desktop\help\securechat\securechat.cryptography.tests\bin\debug\net9.0\securechat.cryptography.tests.dll" id="75b9ad22-cdda-e91f-bfd1-e0c3d87041f7">
+      <Execution id="99f2245b-e05b-440c-99df-d42e3f53b931" />
+      <TestMethod codeBase="c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\bin\Debug\net9.0\SecureChat.Cryptography.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="CFBTests" name="Encrypt_Decrypt_RC5ECB_AllPaddings" />
+    </UnitTest>
+    <UnitTest name="SecureChat.Cryptography.Tests.CipherModeTests.CBC_WithDifferentIVs_ShouldProduceDifferentResults" storage="c:\users\torchpochmak\desktop\help\securechat\securechat.cryptography.tests\bin\debug\net9.0\securechat.cryptography.tests.dll" id="74e4cb9f-a153-c972-713c-57613b4b9356">
+      <Execution id="c7187dd3-833c-47c4-89b3-86fdea3fac73" />
+      <TestMethod codeBase="c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\bin\Debug\net9.0\SecureChat.Cryptography.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="SecureChat.Cryptography.Tests.CipherModeTests" name="CBC_WithDifferentIVs_ShouldProduceDifferentResults" />
+    </UnitTest>
+    <UnitTest name="SecureChat.Cryptography.Tests.CipherModeTests.ECB_MultipleBlocks_ShouldWork" storage="c:\users\torchpochmak\desktop\help\securechat\securechat.cryptography.tests\bin\debug\net9.0\securechat.cryptography.tests.dll" id="01a489b8-7b45-3861-fb3d-7bef7761227a">
+      <Execution id="8ad52e7b-a0c9-4cec-8985-8e15c069ebff" />
+      <TestMethod codeBase="c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\bin\Debug\net9.0\SecureChat.Cryptography.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="SecureChat.Cryptography.Tests.CipherModeTests" name="ECB_MultipleBlocks_ShouldWork" />
+    </UnitTest>
+    <UnitTest name="SecureChat.Cryptography.Tests.AlgorithmComparisonTests.AllAlgorithms_EdgeCases_ShouldHandleGracefully" storage="c:\users\torchpochmak\desktop\help\securechat\securechat.cryptography.tests\bin\debug\net9.0\securechat.cryptography.tests.dll" id="77159d1b-a326-4e4d-5915-a28903519327">
+      <Execution id="59779230-f10c-47c9-801f-d3b1eaff79ae" />
+      <TestMethod codeBase="c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\bin\Debug\net9.0\SecureChat.Cryptography.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="SecureChat.Cryptography.Tests.AlgorithmComparisonTests" name="AllAlgorithms_EdgeCases_ShouldHandleGracefully" />
+    </UnitTest>
+    <UnitTest name="CFBTests.Encrypt_Decrypt_SerpentCBC_AllPaddings(mode: Zeros)" storage="c:\users\torchpochmak\desktop\help\securechat\securechat.cryptography.tests\bin\debug\net9.0\securechat.cryptography.tests.dll" id="97f80d17-9b6e-c3f1-6dd7-bf4f0835c8cc">
+      <Execution id="0bf4a245-fc1a-4faa-91f7-dee19f787ec7" />
+      <TestMethod codeBase="c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\bin\Debug\net9.0\SecureChat.Cryptography.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="CFBTests" name="Encrypt_Decrypt_SerpentCBC_AllPaddings" />
+    </UnitTest>
+    <UnitTest name="CFBTests.Encrypt_Decrypt_RC5ECB_Padded" storage="c:\users\torchpochmak\desktop\help\securechat\securechat.cryptography.tests\bin\debug\net9.0\securechat.cryptography.tests.dll" id="b93e1029-9d9f-06d3-b197-be4b2fedd0ea">
+      <Execution id="b5a9cd76-d8ca-4a38-a886-aa44a56447d4" />
+      <TestMethod codeBase="c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\bin\Debug\net9.0\SecureChat.Cryptography.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="CFBTests" name="Encrypt_Decrypt_RC5ECB_Padded" />
+    </UnitTest>
+    <UnitTest name="CFBTests.Encrypt_Decrypt_SerpentECB_Padded" storage="c:\users\torchpochmak\desktop\help\securechat\securechat.cryptography.tests\bin\debug\net9.0\securechat.cryptography.tests.dll" id="406b3bb9-3e20-a704-0fb6-25f4d437059e">
+      <Execution id="f16355e3-2ba4-4659-91c6-f91627df3813" />
+      <TestMethod codeBase="c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\bin\Debug\net9.0\SecureChat.Cryptography.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="CFBTests" name="Encrypt_Decrypt_SerpentECB_Padded" />
+    </UnitTest>
+    <UnitTest name="SerpentTests.Encrypt_Decrypt_MatchesBouncyCastle" storage="c:\users\torchpochmak\desktop\help\securechat\securechat.cryptography.tests\bin\debug\net9.0\securechat.cryptography.tests.dll" id="fc5a3e8f-d345-0e6f-ab94-fed96b68dd64">
+      <Execution id="84abff7b-650a-483f-9d96-254cefd2ac83" />
+      <TestMethod codeBase="c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\bin\Debug\net9.0\SecureChat.Cryptography.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="SerpentTests" name="Encrypt_Decrypt_MatchesBouncyCastle" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="b637aa43-c16b-9994-cf14-6e25e8b69273" executionId="8c39ebe5-d6f1-46d4-80ea-9b8895d8c1f1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="3f4f44cf-3a1b-11fe-29a8-00a234160f9c" executionId="af340a46-4afd-43ed-bf93-b17b4a4fb48a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="77159d1b-a326-4e4d-5915-a28903519327" executionId="59779230-f10c-47c9-801f-d3b1eaff79ae" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="07b955a6-6737-2d85-6ef1-08a3945f4676" executionId="186bb852-ec29-4987-a746-274b5b2e97eb" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="770de030-864f-ec6f-fd91-51a219099393" executionId="a1190207-ee96-44a4-94e1-176c4b42343d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e9448e6c-dd58-8cf0-3d33-18efe20cd09f" executionId="cd3e0eea-3e92-4f51-8b2d-171dbbc484d3" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b93e1029-9d9f-06d3-b197-be4b2fedd0ea" executionId="b5a9cd76-d8ca-4a38-a886-aa44a56447d4" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ba787b02-2f52-b205-1cd4-6f6a5377995a" executionId="1eb93e2b-c8ea-48b8-9a1d-fed355eae778" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6053df38-f94f-c396-fd4c-b239221a85db" executionId="854a409f-1a4d-452f-a902-318caa5c70a8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="af7cc2d6-95a5-c3f5-d3ef-1d702b5abd16" executionId="6ba2afd8-2ed9-4eb8-9bc7-c7914d6173a0" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6fc5972b-cda0-ce23-29fb-42173b2b1e01" executionId="0084a5a1-5e13-445f-97f2-1056a570f558" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a8e7ae93-5b18-9904-141b-2be5d17cca92" executionId="d4da6258-4725-4e6c-a0f0-f38cdce390f5" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="47d80017-5079-cd1a-52db-0291d3c5f868" executionId="e1099dac-d6d9-4822-80a3-a3dfe21bec2e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="1deff00a-21ee-1893-db5c-d36ddaeceafa" executionId="e356ed5b-333d-4975-a116-a9aeec27622c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="fc5a3e8f-d345-0e6f-ab94-fed96b68dd64" executionId="84abff7b-650a-483f-9d96-254cefd2ac83" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a98ed175-6229-0758-25de-bcc88e1b52be" executionId="a0b90c9b-8acd-4cdd-84f1-ee1d4fcf50d9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b6834e5d-7f1f-5f58-e77f-5a8644616959" executionId="de3870fb-a5a6-4496-a0cd-0bf1b7ffe951" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7bf22607-e281-9b12-d7ae-61149731d306" executionId="100d9070-de7d-42bc-bcd1-bd93dcd3b0ff" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="406b3bb9-3e20-a704-0fb6-25f4d437059e" executionId="f16355e3-2ba4-4659-91c6-f91627df3813" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9ebced8e-a3b8-1a09-a31e-52774edccd30" executionId="80b4cec0-f555-4821-9248-f84e0ceb1ba7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e1cbb350-f807-9440-4d04-cc66801c4b4b" executionId="fc5cd4e0-b857-4471-9110-4272054ce924" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="44271796-9669-5ef7-721c-59d8a2d53081" executionId="ce612397-227f-43a2-af41-c892ce38f4eb" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6b7d1b7f-05d2-05c6-5cb9-c11e08e9b26d" executionId="1cd85bcd-1538-41b3-9f94-f11397c592f3" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="391f2524-eb66-659c-f6d1-a22c4de4be6a" executionId="6a7fbc74-3735-4e61-807c-35bb6835c85a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="49c6a503-89d4-7e60-f167-f3806e56de9c" executionId="9392c522-4ac5-413c-8670-709e20071c99" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b79b76f1-d1d9-b0b9-53cf-5b49fee526a4" executionId="fe326f28-98c2-4f2e-b3e9-6a767f519245" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="dd675968-e172-ddd5-6e7a-6eb13df1aac7" executionId="50a15f53-d6ad-439c-a4b2-645d248b87bb" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="00966d12-7c73-5024-824b-704298131983" executionId="75c535fd-ab8b-4bf6-acf1-b9aee7f0db34" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="75b9ad22-cdda-e91f-bfd1-e0c3d87041f7" executionId="99f2245b-e05b-440c-99df-d42e3f53b931" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="32dfe2a7-75bd-adeb-dec4-09090c9d4a4a" executionId="f11610fa-bdf7-4e26-b725-995ff5156b59" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="74e4cb9f-a153-c972-713c-57613b4b9356" executionId="c7187dd3-833c-47c4-89b3-86fdea3fac73" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="4a356ecc-1f2a-a53c-9ae8-8241c818e7fb" executionId="1ce66239-9575-433e-9497-0db01efefea3" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5f0c09ab-3b78-759a-b8da-8cf090a4443a" executionId="56bb79aa-3a66-469c-9c29-2a70e7553fed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="005164a1-358f-5634-ff06-1f971ad06c3d" executionId="a8119571-b71f-4e8e-9f21-beca915579c7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="0fa01d71-114e-6879-cae0-5935ce2c816c" executionId="e202ecf5-5dfd-47e2-94ab-fbe48c500644" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6ec7362b-a7dc-35d6-08f0-4309887a543b" executionId="d270dcd5-b3f7-42cb-8d90-3f885d3d15c3" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7c48e35c-cce7-4e57-f39f-80e8b882b962" executionId="26f79289-07fa-4a1a-af41-9cf7a971b49b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="aace09e2-e4f5-11f0-28b6-2467745b5dc9" executionId="a81c58cf-e373-4166-b738-648b4648537f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="01a489b8-7b45-3861-fb3d-7bef7761227a" executionId="8ad52e7b-a0c9-4cec-8985-8e15c069ebff" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="97f80d17-9b6e-c3f1-6dd7-bf4f0835c8cc" executionId="0bf4a245-fc1a-4faa-91f7-dee19f787ec7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="99044bd6-895d-75c1-3fe3-846cb4d5bdd1" executionId="99a0ab34-f745-457b-a39e-ecdc54ef4212" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="07f5c7ec-1927-8c95-75f5-b090251cc289" executionId="f07defe9-d46a-4769-bda8-3137c7525208" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b44c9835-8bd0-f81e-8652-b9dc3298b55e" executionId="e3e609da-2d3b-4f26-9145-142c33a84b17" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="43db68f0-415b-e18e-308d-cf8d1928f1f2" executionId="c087517e-e17d-49c1-b651-3c6dfa20daf9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="cc3a7a7f-4486-1123-4862-a0efa6838dd3" executionId="1345b4d7-3377-4cb6-8e4a-4b7d0565f7b5" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f943094e-a171-ff79-7287-1c4fbd0de16e" executionId="0307d645-bfe3-4c36-9f0b-aac61c23a396" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="3d295954-dcf1-d067-6e61-df2921d9cc2e" executionId="cf03c4d6-4cdc-4191-8caf-acd9cd68cb03" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="97798fc9-4d57-83f5-eb38-70677cf3ceac" executionId="6ddfba51-2a9b-4bfe-805a-1770138aff2b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Список результатов" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="Все загруженные результаты" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Failed">
+    <Counters total="48" executed="48" passed="25" failed="23" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v2.8.2+699d445a1a (64-bit .NET 9.0.9)&#xD;
+[xUnit.net 00:00:00.12]   Discovering: SecureChat.Cryptography.Tests&#xD;
+[xUnit.net 00:00:00.16]   Discovered:  SecureChat.Cryptography.Tests&#xD;
+[xUnit.net 00:00:00.17]   Starting:    SecureChat.Cryptography.Tests&#xD;
+key: DF-9E-02-F5-AD-F2-47-3C-14-57-FD-6B-B7-5B-3C-01&#xD;
+key: 41-42-43-44-45-46-47-48-41-42-43-44-45-46-47-48&#xD;
+key: 24-28-94-66-E5-A8-45-D4-C7-98-35-D6-E4-32-FB-A6&#xD;
+padded.Length = 32&#xD;
+padded = 53-65-72-70-65-6E-74-20-43-42-43-20-54-65-73-74-20-49-6E-70-75-74-21-09-09-09-09-09-09-09-09-09&#xD;
+Block 0: 53-65-72-70-65-6E-74-20-43-42-43-20-54-65-73-74&#xD;
+Block 1: 20-49-6E-70-75-74-21-09-09-09-09-09-09-09-09-09&#xD;
+padded.Length = 24&#xD;
+padded = 52-43-35-20-54-65-73-74-20-49-6E-70-75-74-2D-2D-2D-07-07-07-07-07-07-07&#xD;
+Block 0: 52-43-35-20-54-65-73-74&#xD;
+Block 1: 20-49-6E-70-75-74-2D-2D&#xD;
+Block 2: 2D-07-07-07-07-07-07-07&#xD;
+key: DD-44-57-7A-07-4C-6F-F0-1F-7C-29-8B-8E-6D-20-20&#xD;
+key: 12-87-93-75-0E-C2-FE-E4-6F-35-EE-B8-BC-FA-88-24&#xD;
+[xUnit.net 00:00:00.23]       System.ArgumentException : Data length must be a multiple of 16&#xD;
+[xUnit.net 00:00:00.23]       Stack Trace:&#xD;
+[xUnit.net 00:00:00.23]         c:\Users\TorchPochmak\Desktop\Help\SecureChat\Cryptography\Serpent\Serpent.cs(86,0): at Cryptography.Serpent.Serpent.Decrypt(Byte[] data)&#xD;
+[xUnit.net 00:00:00.23]         c:\Users\TorchPochmak\Desktop\Help\SecureChat\Cryptography\CipherMode\CBC.cs(48,0): at Cryptography.CipherMode.CBC.DecryptCBC(Byte[] data, ISymmetricEncryptionAlgorithm encryptor, Byte[] IV)&#xD;
+[xUnit.net 00:00:00.23]         c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\CFBTests.cs(21,0): at CFBTests.Encrypt_Decrypt_SerpentCBC_Padded()&#xD;
+[xUnit.net 00:00:00.23]            at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)&#xD;
+[xUnit.net 00:00:00.23]            at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)&#xD;
+[xUnit.net 00:00:00.23]       System.ArgumentException : Data length must be a multiple of 16&#xD;
+[xUnit.net 00:00:00.23]       Stack Trace:&#xD;
+[xUnit.net 00:00:00.23]         c:\Users\TorchPochmak\Desktop\Help\SecureChat\Cryptography\Serpent\Serpent.cs(86,0): at Cryptography.Serpent.Serpent.Decrypt(Byte[] data)&#xD;
+[xUnit.net 00:00:00.23]         c:\Users\TorchPochmak\Desktop\Help\SecureChat\Cryptography\CipherMode\CBC.cs(48,0): at Cryptography.CipherMode.CBC.DecryptCBC(Byte[] data, ISymmetricEncryptionAlgorithm encryptor, Byte[] IV)&#xD;
+[xUnit.net 00:00:00.23]         c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\SerpentTests.cs(37,0): at SerpentTests.Encrypt_Decrypt_MatchesBouncyCastle()&#xD;
+[xUnit.net 00:00:00.23]            at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)&#xD;
+[xUnit.net 00:00:00.23]            at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)&#xD;
+key: 32-3D-0E-9C-51-BA-39-AD-5B-C0-1E-30-19-D7-6B-9B&#xD;
+key: 30-31-32-33-34-35-36-37-38-39-41-42-43-44-45-46&#xD;
+[xUnit.net 00:00:00.24]       Assert.Equal() Failure: Collections differ&#xD;
+[xUnit.net 00:00:00.24]                                ↓ (pos 8)&#xD;
+[xUnit.net 00:00:00.24]       Expected: [···, 86, 235, 59, 166, 103, ···]&#xD;
+[xUnit.net 00:00:00.24]       Actual:   [···, 86, 235, 24, 133, 199, ···]&#xD;
+[xUnit.net 00:00:00.24]                                ↑ (pos 8)&#xD;
+[xUnit.net 00:00:00.24]       Stack Trace:&#xD;
+[xUnit.net 00:00:00.24]         c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\CipherModeTests.cs(135,0): at SecureChat.Cryptography.Tests.CipherModeTests.CFB_FeedbackMode_ShouldWork()&#xD;
+[xUnit.net 00:00:00.24]            at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)&#xD;
+key: 44-E8-47-D6-C3-3C-C1-57-39-72-0A-91-54-29-1F-26&#xD;
+[xUnit.net 00:00:00.24]            at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)&#xD;
+[xUnit.net 00:00:00.24]       Assert.Equal() Failure: Collections differ&#xD;
+[xUnit.net 00:00:00.24]                                 ↓ (pos 16)&#xD;
+[xUnit.net 00:00:00.24]       Expected: [···, 115, 116, 32, 73, 110, ···]&#xD;
+[xUnit.net 00:00:00.25]       Actual:   [···, 115, 116, 31, 91, 197, ···]&#xD;
+[xUnit.net 00:00:00.25]                                 ↑ (pos 16)&#xD;
+[xUnit.net 00:00:00.25]       Stack Trace:&#xD;
+[xUnit.net 00:00:00.25]         c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\CFBTests.cs(75,0): at CFBTests.Encrypt_Decrypt_SerpentCFB_Padded()&#xD;
+[xUnit.net 00:00:00.25]            at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)&#xD;
+[xUnit.net 00:00:00.25]            at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)&#xD;
+key: 7C-DC-61-19-AD-6E-61-56-88-4D-0D-27-CE-F9-4E-06&#xD;
+key: FB-75-66-07-0B-0A-44-94-B3-F9-CF-40-E8-E3-2C-74&#xD;
+key: 30-31-32-33-34-35-36-37-38-39-41-42-43-44-45-46&#xD;
+key: 30-31-32-33-34-35-36-37-38-39-41-42-43-44-45-46&#xD;
+key: E8-01-32-62-FB-89-79-4C-A2-0D-A3-9F-0D-52-88-85&#xD;
+key: E8-01-32-62-FB-89-79-4C-A2-0D-A3-9F-0D-52-88-85&#xD;
+key: 30-31-32-33-34-35-36-37-38-39-41-42-43-44-45-46&#xD;
+key: 6B-E6-AD-F6-12-99-BC-B7-40-3A-C6-0C-5A-F0-70-0B&#xD;
+key: 94-6A-34-27-A4-92-73-43-B5-E0-CF-F3-F1-0F-0E-B7&#xD;
+key: 30-31-32-33-34-35-36-37-38-39-41-42-43-44-45-46&#xD;
+key: 30-31-32-33-34-35-36-37-38-39-41-42-43-44-45-46&#xD;
+key: B0-81-77-EF-BC-49-66-F4-7D-7A-76-3B-16-9C-3E-D6&#xD;
+key: 30-31-32-33-34-35-36-37-38-39-41-42-43-44-45-46&#xD;
+key: 30-31-32-33-34-35-36-37-38-39-41-42-43-44-45-46&#xD;
+key: 30-31-32-33-34-35-36-37-38-39-41-42-43-44-45-46&#xD;
+key: 30-31-32-33-34-35-36-37-38-39-41-42-43-44-45-46&#xD;
+key: 64-11-40-D4-33-7A-7F-BE-27-27-89-B3-66-E0-83-1E&#xD;
+key: 30-31-32-33-34-35-36-37-38-39-41-42-43-44-45-46&#xD;
+key: 30-31-32-33-34-35-36-37-38-39-41-42-43-44-45-46&#xD;
+[xUnit.net 00:00:00.32]       Assert.Equal() Failure: Collections differ&#xD;
+[xUnit.net 00:00:00.32]       Expected: [···, 103, 75]&#xD;
+[xUnit.net 00:00:00.32]       Actual:   [···, 103, 75, 16, 16, 16, ···]&#xD;
+[xUnit.net 00:00:00.32]                                ↑ (pos 48)&#xD;
+[xUnit.net 00:00:00.32]       Stack Trace:&#xD;
+[xUnit.net 00:00:00.32]         c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\CipherModeTests.cs(117,0): at SecureChat.Cryptography.Tests.CipherModeTests.CTR_StreamCipher_ShouldWork()&#xD;
+[xUnit.net 00:00:00.32]            at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)&#xD;
+[xUnit.net 00:00:00.32]            at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)&#xD;
+[xUnit.net 00:00:00.33]       System.ArgumentException : IV length must match algorithm block size (8 bytes)&#xD;
+[xUnit.net 00:00:00.33]       Stack Trace:&#xD;
+[xUnit.net 00:00:00.33]         c:\Users\TorchPochmak\Desktop\Help\SecureChat\Cryptography\CipherMode\CTR.cs(26,0): at Cryptography.CipherMode.CTR.EncryptCTR(Byte[] data, ISymmetricEncryptionAlgorithm encryptor, Byte[] IV)&#xD;
+[xUnit.net 00:00:00.33]         c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\CipherModeTests.cs(271,0): at SecureChat.Cryptography.Tests.CipherModeTests.AllModes_Consistency_ShouldWork()&#xD;
+[xUnit.net 00:00:00.33]            at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)&#xD;
+[xUnit.net 00:00:00.33]            at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)&#xD;
+[xUnit.net 00:00:00.33]       System.ArgumentException : IV length must match algorithm block size (8 bytes)&#xD;
+[xUnit.net 00:00:00.33]       Stack Trace:&#xD;
+[xUnit.net 00:00:00.33]         c:\Users\TorchPochmak\Desktop\Help\SecureChat\Cryptography\CipherMode\CTR.cs(26,0): at Cryptography.CipherMode.CTR.EncryptCTR(Byte[] data, ISymmetricEncryptionAlgorithm encryptor, Byte[] IV)&#xD;
+[xUnit.net 00:00:00.33]         c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\CipherModeTests.cs(246,0): at SecureChat.Cryptography.Tests.CipherModeTests.AllModes_WithEmptyData_ShouldWork()&#xD;
+[xUnit.net 00:00:00.33]            at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)&#xD;
+[xUnit.net 00:00:00.33]            at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)&#xD;
+[xUnit.net 00:00:00.33]       System.ArgumentException : Source array was not long enough. Check the source index, length, and the array's lower bounds. (Parameter 'sourceArray')&#xD;
+[xUnit.net 00:00:00.33]       Stack Trace:&#xD;
+[xUnit.net 00:00:00.33]            at System.Array.CopyImpl(Array sourceArray, Int32 sourceIndex, Array destinationArray, Int32 destinationIndex, Int32 length, Boolean reliable)&#xD;
+[xUnit.net 00:00:00.33]            at System.Array.Copy(Array sourceArray, Int32 sourceIndex, Array destinationArray, Int32 destinationIndex, Int32 length)&#xD;
+[xUnit.net 00:00:00.33]         c:\Users\TorchPochmak\Desktop\Help\SecureChat\Cryptography\CipherMode\CBC.cs(26,0): at Cryptography.CipherMode.CBC.EncryptCBC(Byte[] data, ISymmetricEncryptionAlgorithm encryptor, Byte[] IV)&#xD;
+[xUnit.net 00:00:00.33]         c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\CipherModeTests.cs(213,0): at SecureChat.Cryptography.Tests.CipherModeTests.AllModes_WithStringData_ShouldWork()&#xD;
+[xUnit.net 00:00:00.33]            at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)&#xD;
+[xUnit.net 00:00:00.33]            at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)&#xD;
+[xUnit.net 00:00:00.33]       Assert.Equal() Failure: Collections differ&#xD;
+[xUnit.net 00:00:00.33]                               ↓ (pos 8)&#xD;
+[xUnit.net 00:00:00.33]       Expected: [···, 66, 32, 84, 101, 115, ···]&#xD;
+[xUnit.net 00:00:00.33]       Actual:   [···, 66, 32, 128, 225, 124, ···]&#xD;
+[xUnit.net 00:00:00.33]                               ↑ (pos 8)&#xD;
+[xUnit.net 00:00:00.33]       Stack Trace:&#xD;
+[xUnit.net 00:00:00.33]         c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\CFBTests.cs(88,0): at CFBTests.Encrypt_Decrypt_RC5CFB_Padded()&#xD;
+[xUnit.net 00:00:00.33]            at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)&#xD;
+[xUnit.net 00:00:00.33]            at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)&#xD;
+[xUnit.net 00:00:00.33]       System.ArgumentException : IV length must match algorithm block size (8 bytes)&#xD;
+[xUnit.net 00:00:00.35]       Stack Trace:&#xD;
+[xUnit.net 00:00:00.35]         c:\Users\TorchPochmak\Desktop\Help\SecureChat\Cryptography\CipherMode\OFB.cs(26,0): at Cryptography.CipherMode.OFB.EncryptOFB(Byte[] data, ISymmetricEncryptionAlgorithm encryptor, Byte[] IV)&#xD;
+[xUnit.net 00:00:00.35]         c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\CipherModeTests.cs(149,0): at SecureChat.Cryptography.Tests.CipherModeTests.OFB_OutputFeedback_ShouldWork()&#xD;
+[xUnit.net 00:00:00.35]            at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)&#xD;
+[xUnit.net 00:00:00.35]            at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)&#xD;
+[xUnit.net 00:00:00.35]       Assert.Equal() Failure: Collections differ&#xD;
+[xUnit.net 00:00:00.35]       Expected: [···, 116, 33]&#xD;
+[xUnit.net 00:00:00.35]       Actual:   [···, 116, 33, 9, 9, 9, ···]&#xD;
+[xUnit.net 00:00:00.35]                                ↑ (pos 23)&#xD;
+[xUnit.net 00:00:00.35]       Stack Trace:&#xD;
+[xUnit.net 00:00:00.35]         c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\CFBTests.cs(101,0): at CFBTests.Encrypt_Decrypt_SerpentOFB_Padded()&#xD;
+[xUnit.net 00:00:00.35]            at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)&#xD;
+[xUnit.net 00:00:00.35]            at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)&#xD;
+[xUnit.net 00:00:00.35]       System.AggregateException : One or more errors occurred. (Offset and length were out of bounds for the array or count is greater than the number of elements from index to the end of the source collection.)&#xD;
+[xUnit.net 00:00:00.35]       ---- System.ArgumentException : Offset and length were out of bounds for the array or count is greater than the number of elements from index to the end of the source collection.&#xD;
+[xUnit.net 00:00:00.35]       Stack Trace:&#xD;
+[xUnit.net 00:00:00.35]            at System.Threading.Tasks.TaskReplicator.Run[TState](ReplicatableUserAction`1 action, ParallelOptions options, Boolean stopOnFirstFailure)&#xD;
+[xUnit.net 00:00:00.35]            at System.Threading.Tasks.Parallel.ForWorker[TLocal,TInt](TInt fromInclusive, TInt toExclusive, ParallelOptions parallelOptions, Action`1 body, Action`2 bodyWithState, Func`4 bodyWithLocal, Func`1 localInit, Action`1 localFinally)&#xD;
+[xUnit.net 00:00:00.35]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:00.35]            at System.Threading.Tasks.Parallel.ForWorker[TLocal,TInt](TInt fromInclusive, TInt toExclusive, ParallelOptions parallelOptions, Action`1 body, Action`2 bodyWithState, Func`4 bodyWithLocal, Func`1 localInit, Action`1 localFinally)&#xD;
+[xUnit.net 00:00:00.35]            at System.Threading.Tasks.Parallel.For(Int32 fromInclusive, Int32 toExclusive, Action`1 body)&#xD;
+[xUnit.net 00:00:00.35]         c:\Users\TorchPochmak\Desktop\Help\SecureChat\Cryptography\CipherMode\ECB.cs(53,0): at Cryptography.CipherMode.ECB.DecryptECB(Byte[] data, ISymmetricEncryptionAlgorithm encryptor)&#xD;
+[xUnit.net 00:00:00.35]         c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\CFBTests.cs(163,0): at CFBTests.Encrypt_Decrypt_SerpentECB_AllPaddings(Mode mode)&#xD;
+[xUnit.net 00:00:00.35]            at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)&#xD;
+[xUnit.net 00:00:00.35]            at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)&#xD;
+[xUnit.net 00:00:00.35]         ----- Inner Stack Trace -----&#xD;
+[xUnit.net 00:00:00.35]            at System.Buffer.BlockCopy(Array src, Int32 srcOffset, Array dst, Int32 dstOffset, Int32 count)&#xD;
+[xUnit.net 00:00:00.35]         c:\Users\TorchPochmak\Desktop\Help\SecureChat\Cryptography\CipherMode\ECB.cs(59,0): at Cryptography.CipherMode.ECB.&lt;&gt;c__DisplayClass2_0.&lt;DecryptECB&gt;b__0(Int32 i)&#xD;
+[xUnit.net 00:00:00.35]            at System.Threading.Tasks.Parallel.&lt;&gt;c__DisplayClass19_0`2.&lt;ForWorker&gt;b__1(RangeWorker&amp; currentWorker, Int64 timeout, Boolean&amp; replicationDelegateYieldedBeforeCompletion)&#xD;
+[xUnit.net 00:00:00.35]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:00.35]            at System.Threading.Tasks.Parallel.&lt;&gt;c__DisplayClass19_0`2.&lt;ForWorker&gt;b__1(RangeWorker&amp; currentWorker, Int64 timeout, Boolean&amp; replicationDelegateYieldedBeforeCompletion)&#xD;
+[xUnit.net 00:00:00.35]            at System.Threading.Tasks.TaskReplicator.Replica.Execute()&#xD;
+[xUnit.net 00:00:00.36]       System.AggregateException : One or more errors occurred. (Offset and length were out of bounds for the array or count is greater than the number of elements from index to the end of the source collection.) (Offset and length were out of bounds for the array or count is greater than the number of elements from index to the end of the source collection.)&#xD;
+[xUnit.net 00:00:00.36]       ---- System.ArgumentException : Offset and length were out of bounds for the array or count is greater than the number of elements from index to the end of the source collection.&#xD;
+[xUnit.net 00:00:00.36]       ---- System.ArgumentException : Offset and length were out of bounds for the array or count is greater than the number of elements from index to the end of the source collection.&#xD;
+[xUnit.net 00:00:00.36]       Stack Trace:&#xD;
+[xUnit.net 00:00:00.36]            at System.Threading.Tasks.TaskReplicator.Run[TState](ReplicatableUserAction`1 action, ParallelOptions options, Boolean stopOnFirstFailure)&#xD;
+[xUnit.net 00:00:00.36]            at System.Threading.Tasks.Parallel.ForWorker[TLocal,TInt](TInt fromInclusive, TInt toExclusive, ParallelOptions parallelOptions, Action`1 body, Action`2 bodyWithState, Func`4 bodyWithLocal, Func`1 localInit, Action`1 localFinally)&#xD;
+[xUnit.net 00:00:00.36]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:00.36]            at System.Threading.Tasks.Parallel.ForWorker[TLocal,TInt](TInt fromInclusive, TInt toExclusive, ParallelOptions parallelOptions, Action`1 body, Action`2 bodyWithState, Func`4 bodyWithLocal, Func`1 localInit, Action`1 localFinally)&#xD;
+[xUnit.net 00:00:00.36]            at System.Threading.Tasks.Parallel.For(Int32 fromInclusive, Int32 toExclusive, Action`1 body)&#xD;
+[xUnit.net 00:00:00.36]         c:\Users\TorchPochmak\Desktop\Help\SecureChat\Cryptography\CipherMode\ECB.cs(53,0): at Cryptography.CipherMode.ECB.DecryptECB(Byte[] data, ISymmetricEncryptionAlgorithm encryptor)&#xD;
+[xUnit.net 00:00:00.36]         c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\CFBTests.cs(163,0): at CFBTests.Encrypt_Decrypt_SerpentECB_AllPaddings(Mode mode)&#xD;
+[xUnit.net 00:00:00.36]            at InvokeStub_CFBTests.Encrypt_Decrypt_SerpentECB_AllPaddings(Object, Span`1)&#xD;
+[xUnit.net 00:00:00.36]            at System.Reflection.MethodBaseInvoker.InvokeWithOneArg(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)&#xD;
+[xUnit.net 00:00:00.36]         ----- Inner Stack Trace #1 (System.ArgumentException) -----&#xD;
+[xUnit.net 00:00:00.36]            at System.Buffer.BlockCopy(Array src, Int32 srcOffset, Array dst, Int32 dstOffset, Int32 count)&#xD;
+[xUnit.net 00:00:00.36]         c:\Users\TorchPochmak\Desktop\Help\SecureChat\Cryptography\CipherMode\ECB.cs(59,0): at Cryptography.CipherMode.ECB.&lt;&gt;c__DisplayClass2_0.&lt;DecryptECB&gt;b__0(Int32 i)&#xD;
+[xUnit.net 00:00:00.36]            at System.Threading.Tasks.Parallel.&lt;&gt;c__DisplayClass19_0`2.&lt;ForWorker&gt;b__1(RangeWorker&amp; currentWorker, Int64 timeout, Boolean&amp; replicationDelegateYieldedBeforeCompletion)&#xD;
+[xUnit.net 00:00:00.36]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:00.36]            at System.Threading.Tasks.Parallel.&lt;&gt;c__DisplayClass19_0`2.&lt;ForWorker&gt;b__1(RangeWorker&amp; currentWorker, Int64 timeout, Boolean&amp; replicationDelegateYieldedBeforeCompletion)&#xD;
+[xUnit.net 00:00:00.36]            at System.Threading.Tasks.TaskReplicator.Replica.Execute()&#xD;
+[xUnit.net 00:00:00.36]         ----- Inner Stack Trace #2 (System.ArgumentException) -----&#xD;
+[xUnit.net 00:00:00.36]            at System.Buffer.BlockCopy(Array src, Int32 srcOffset, Array dst, Int32 dstOffset, Int32 count)&#xD;
+[xUnit.net 00:00:00.36]         c:\Users\TorchPochmak\Desktop\Help\SecureChat\Cryptography\CipherMode\ECB.cs(59,0): at Cryptography.CipherMode.ECB.&lt;&gt;c__DisplayClass2_0.&lt;DecryptECB&gt;b__0(Int32 i)&#xD;
+[xUnit.net 00:00:00.36]            at System.Threading.Tasks.Parallel.&lt;&gt;c__DisplayClass19_0`2.&lt;ForWorker&gt;b__1(RangeWorker&amp; currentWorker, Int64 timeout, Boolean&amp; replicationDelegateYieldedBeforeCompletion)&#xD;
+[xUnit.net 00:00:00.36]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:00.36]            at System.Threading.Tasks.Parallel.&lt;&gt;c__DisplayClass19_0`2.&lt;ForWorker&gt;b__1(RangeWorker&amp; currentWorker, Int64 timeout, Boolean&amp; replicationDelegateYieldedBeforeCompletion)&#xD;
+[xUnit.net 00:00:00.36]            at System.Threading.Tasks.TaskReplicator.Replica.Execute()&#xD;
+[xUnit.net 00:00:00.36]       System.AggregateException : One or more errors occurred. (Offset and length were out of bounds for the array or count is greater than the number of elements from index to the end of the source collection.)&#xD;
+[xUnit.net 00:00:00.36]       ---- System.ArgumentException : Offset and length were out of bounds for the array or count is greater than the number of elements from index to the end of the source collection.&#xD;
+[xUnit.net 00:00:00.36]       Stack Trace:&#xD;
+[xUnit.net 00:00:00.36]            at System.Threading.Tasks.TaskReplicator.Run[TState](ReplicatableUserAction`1 action, ParallelOptions options, Boolean stopOnFirstFailure)&#xD;
+[xUnit.net 00:00:00.36]            at System.Threading.Tasks.Parallel.ForWorker[TLocal,TInt](TInt fromInclusive, TInt toExclusive, ParallelOptions parallelOptions, Action`1 body, Action`2 bodyWithState, Func`4 bodyWithLocal, Func`1 localInit, Action`1 localFinally)&#xD;
+[xUnit.net 00:00:00.36]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:00.36]            at System.Threading.Tasks.Parallel.ForWorker[TLocal,TInt](TInt fromInclusive, TInt toExclusive, ParallelOptions parallelOptions, Action`1 body, Action`2 bodyWithState, Func`4 bodyWithLocal, Func`1 localInit, Action`1 localFinally)&#xD;
+[xUnit.net 00:00:00.36]            at System.Threading.Tasks.Parallel.For(Int32 fromInclusive, Int32 toExclusive, Action`1 body)&#xD;
+[xUnit.net 00:00:00.36]         c:\Users\TorchPochmak\Desktop\Help\SecureChat\Cryptography\CipherMode\ECB.cs(53,0): at Cryptography.CipherMode.ECB.DecryptECB(Byte[] data, ISymmetricEncryptionAlgorithm encryptor)&#xD;
+[xUnit.net 00:00:00.36]         c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\CFBTests.cs(163,0): at CFBTests.Encrypt_Decrypt_SerpentECB_AllPaddings(Mode mode)&#xD;
+[xUnit.net 00:00:00.36]            at InvokeStub_CFBTests.Encrypt_Decrypt_SerpentECB_AllPaddings(Object, Span`1)&#xD;
+[xUnit.net 00:00:00.36]            at System.Reflection.MethodBaseInvoker.InvokeWithOneArg(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)&#xD;
+[xUnit.net 00:00:00.36]         ----- Inner Stack Trace -----&#xD;
+[xUnit.net 00:00:00.36]            at System.Buffer.BlockCopy(Array src, Int32 srcOffset, Array dst, Int32 dstOffset, Int32 count)&#xD;
+[xUnit.net 00:00:00.37]         c:\Users\TorchPochmak\Desktop\Help\SecureChat\Cryptography\CipherMode\ECB.cs(59,0): at Cryptography.CipherMode.ECB.&lt;&gt;c__DisplayClass2_0.&lt;DecryptECB&gt;b__0(Int32 i)&#xD;
+[xUnit.net 00:00:00.37]            at System.Threading.Tasks.Parallel.&lt;&gt;c__DisplayClass19_0`2.&lt;ForWorker&gt;b__1(RangeWorker&amp; currentWorker, Int64 timeout, Boolean&amp; replicationDelegateYieldedBeforeCompletion)&#xD;
+[xUnit.net 00:00:00.37]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:00.37]            at System.Threading.Tasks.Parallel.&lt;&gt;c__DisplayClass19_0`2.&lt;ForWorker&gt;b__1(RangeWorker&amp; currentWorker, Int64 timeout, Boolean&amp; replicationDelegateYieldedBeforeCompletion)&#xD;
+[xUnit.net 00:00:00.37]            at System.Threading.Tasks.TaskReplicator.Replica.Execute()&#xD;
+[xUnit.net 00:00:00.37]       System.AggregateException : One or more errors occurred. (Offset and length were out of bounds for the array or count is greater than the number of elements from index to the end of the source collection.)&#xD;
+[xUnit.net 00:00:00.37]       ---- System.ArgumentException : Offset and length were out of bounds for the array or count is greater than the number of elements from index to the end of the source collection.&#xD;
+[xUnit.net 00:00:00.37]       Stack Trace:&#xD;
+[xUnit.net 00:00:00.37]            at System.Threading.Tasks.TaskReplicator.Run[TState](ReplicatableUserAction`1 action, ParallelOptions options, Boolean stopOnFirstFailure)&#xD;
+[xUnit.net 00:00:00.37]            at System.Threading.Tasks.Parallel.ForWorker[TLocal,TInt](TInt fromInclusive, TInt toExclusive, ParallelOptions parallelOptions, Action`1 body, Action`2 bodyWithState, Func`4 bodyWithLocal, Func`1 localInit, Action`1 localFinally)&#xD;
+[xUnit.net 00:00:00.37]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:00.37]            at System.Threading.Tasks.Parallel.ForWorker[TLocal,TInt](TInt fromInclusive, TInt toExclusive, ParallelOptions parallelOptions, Action`1 body, Action`2 bodyWithState, Func`4 bodyWithLocal, Func`1 localInit, Action`1 localFinally)&#xD;
+[xUnit.net 00:00:00.37]            at System.Threading.Tasks.Parallel.For(Int32 fromInclusive, Int32 toExclusive, Action`1 body)&#xD;
+[xUnit.net 00:00:00.37]         c:\Users\TorchPochmak\Desktop\Help\SecureChat\Cryptography\CipherMode\ECB.cs(53,0): at Cryptography.CipherMode.ECB.DecryptECB(Byte[] data, ISymmetricEncryptionAlgorithm encryptor)&#xD;
+[xUnit.net 00:00:00.37]         c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\CFBTests.cs(163,0): at CFBTests.Encrypt_Decrypt_SerpentECB_AllPaddings(Mode mode)&#xD;
+[xUnit.net 00:00:00.37]            at InvokeStub_CFBTests.Encrypt_Decrypt_SerpentECB_AllPaddings(Object, Span`1)&#xD;
+[xUnit.net 00:00:00.37]            at System.Reflection.MethodBaseInvoker.InvokeWithOneArg(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)&#xD;
+[xUnit.net 00:00:00.37]         ----- Inner Stack Trace -----&#xD;
+[xUnit.net 00:00:00.37]            at System.Buffer.BlockCopy(Array src, Int32 srcOffset, Array dst, Int32 dstOffset, Int32 count)&#xD;
+[xUnit.net 00:00:00.37]         c:\Users\TorchPochmak\Desktop\Help\SecureChat\Cryptography\CipherMode\ECB.cs(59,0): at Cryptography.CipherMode.ECB.&lt;&gt;c__DisplayClass2_0.&lt;DecryptECB&gt;b__0(Int32 i)&#xD;
+[xUnit.net 00:00:00.37]            at System.Threading.Tasks.Parallel.&lt;&gt;c__DisplayClass19_0`2.&lt;ForWorker&gt;b__1(RangeWorker&amp; currentWorker, Int64 timeout, Boolean&amp; replicationDelegateYieldedBeforeCompletion)&#xD;
+[xUnit.net 00:00:00.37]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:00.37]            at System.Threading.Tasks.Parallel.&lt;&gt;c__DisplayClass19_0`2.&lt;ForWorker&gt;b__1(RangeWorker&amp; currentWorker, Int64 timeout, Boolean&amp; replicationDelegateYieldedBeforeCompletion)&#xD;
+[xUnit.net 00:00:00.37]            at System.Threading.Tasks.TaskReplicator.Replica.Execute()&#xD;
+[xUnit.net 00:00:00.37]       System.ArgumentException : IV length must match algorithm block size (8 bytes)&#xD;
+[xUnit.net 00:00:00.37]       Stack Trace:&#xD;
+[xUnit.net 00:00:00.37]         c:\Users\TorchPochmak\Desktop\Help\SecureChat\Cryptography\CipherMode\OFB.cs(26,0): at Cryptography.CipherMode.OFB.EncryptOFB(Byte[] data, ISymmetricEncryptionAlgorithm encryptor, Byte[] IV)&#xD;
+[xUnit.net 00:00:00.37]         c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\CFBTests.cs(111,0): at CFBTests.Encrypt_Decrypt_RC5OFB_Padded()&#xD;
+[xUnit.net 00:00:00.37]            at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)&#xD;
+[xUnit.net 00:00:00.37]            at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)&#xD;
+[xUnit.net 00:00:00.37]       System.AggregateException : One or more errors occurred. (Offset and length were out of bounds for the array or count is greater than the number of elements from index to the end of the source collection.)&#xD;
+[xUnit.net 00:00:00.37]       ---- System.ArgumentException : Offset and length were out of bounds for the array or count is greater than the number of elements from index to the end of the source collection.&#xD;
+[xUnit.net 00:00:00.37]       Stack Trace:&#xD;
+[xUnit.net 00:00:00.37]            at System.Threading.Tasks.TaskReplicator.Run[TState](ReplicatableUserAction`1 action, ParallelOptions options, Boolean stopOnFirstFailure)&#xD;
+[xUnit.net 00:00:00.37]            at System.Threading.Tasks.Parallel.ForWorker[TLocal,TInt](TInt fromInclusive, TInt toExclusive, ParallelOptions parallelOptions, Action`1 body, Action`2 bodyWithState, Func`4 bodyWithLocal, Func`1 localInit, Action`1 localFinally)&#xD;
+[xUnit.net 00:00:00.37]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:00.37]            at System.Threading.Tasks.Parallel.ForWorker[TLocal,TInt](TInt fromInclusive, TInt toExclusive, ParallelOptions parallelOptions, Action`1 body, Action`2 bodyWithState, Func`4 bodyWithLocal, Func`1 localInit, Action`1 localFinally)&#xD;
+[xUnit.net 00:00:00.37]            at System.Threading.Tasks.Parallel.For(Int32 fromInclusive, Int32 toExclusive, Action`1 body)&#xD;
+[xUnit.net 00:00:00.37]         c:\Users\TorchPochmak\Desktop\Help\SecureChat\Cryptography\CipherMode\ECB.cs(53,0): at Cryptography.CipherMode.ECB.DecryptECB(Byte[] data, ISymmetricEncryptionAlgorithm encryptor)&#xD;
+[xUnit.net 00:00:00.37]         c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\CFBTests.cs(47,0): at CFBTests.Encrypt_Decrypt_SerpentECB_Padded()&#xD;
+[xUnit.net 00:00:00.37]            at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)&#xD;
+[xUnit.net 00:00:00.37]            at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)&#xD;
+[xUnit.net 00:00:00.37]         ----- Inner Stack Trace -----&#xD;
+[xUnit.net 00:00:00.37]            at System.Buffer.BlockCopy(Array src, Int32 srcOffset, Array dst, Int32 dstOffset, Int32 count)&#xD;
+[xUnit.net 00:00:00.37]         c:\Users\TorchPochmak\Desktop\Help\SecureChat\Cryptography\CipherMode\ECB.cs(59,0): at Cryptography.CipherMode.ECB.&lt;&gt;c__DisplayClass2_0.&lt;DecryptECB&gt;b__0(Int32 i)&#xD;
+[xUnit.net 00:00:00.37]            at System.Threading.Tasks.Parallel.&lt;&gt;c__DisplayClass19_0`2.&lt;ForWorker&gt;b__1(RangeWorker&amp; currentWorker, Int64 timeout, Boolean&amp; replicationDelegateYieldedBeforeCompletion)&#xD;
+[xUnit.net 00:00:00.37]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:00.37]            at System.Threading.Tasks.Parallel.&lt;&gt;c__DisplayClass19_0`2.&lt;ForWorker&gt;b__1(RangeWorker&amp; currentWorker, Int64 timeout, Boolean&amp; replicationDelegateYieldedBeforeCompletion)&#xD;
+[xUnit.net 00:00:00.37]            at System.Threading.Tasks.TaskReplicator.Replica.Execute()&#xD;
+[xUnit.net 00:00:01.36]       System.ArgumentException : IV length must match algorithm block size (8 bytes)&#xD;
+[xUnit.net 00:00:01.36]       Stack Trace:&#xD;
+[xUnit.net 00:00:01.36]         c:\Users\TorchPochmak\Desktop\Help\SecureChat\Cryptography\CipherMode\CTR.cs(26,0): at Cryptography.CipherMode.CTR.EncryptCTR(Byte[] data, ISymmetricEncryptionAlgorithm encryptor, Byte[] IV)&#xD;
+[xUnit.net 00:00:01.36]         c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\CipherModeTests.cs(299,0): at SecureChat.Cryptography.Tests.CipherModeTests.AllModes_Performance_ShouldCompleteInReasonableTime()&#xD;
+[xUnit.net 00:00:01.36]            at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)&#xD;
+[xUnit.net 00:00:01.36]            at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)&#xD;
+[xUnit.net 00:00:01.36]       System.AggregateException : One or more errors occurred. (Offset and length were out of bounds for the array or count is greater than the number of elements from index to the end of the source collection.)&#xD;
+[xUnit.net 00:00:01.36]       ---- System.ArgumentException : Offset and length were out of bounds for the array or count is greater than the number of elements from index to the end of the source collection.&#xD;
+[xUnit.net 00:00:01.36]       Stack Trace:&#xD;
+[xUnit.net 00:00:01.36]            at System.Threading.Tasks.TaskReplicator.Run[TState](ReplicatableUserAction`1 action, ParallelOptions options, Boolean stopOnFirstFailure)&#xD;
+[xUnit.net 00:00:01.36]            at System.Threading.Tasks.Parallel.ForWorker[TLocal,TInt](TInt fromInclusive, TInt toExclusive, ParallelOptions parallelOptions, Action`1 body, Action`2 bodyWithState, Func`4 bodyWithLocal, Func`1 localInit, Action`1 localFinally)&#xD;
+[xUnit.net 00:00:01.36]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:01.36]            at System.Threading.Tasks.Parallel.ForWorker[TLocal,TInt](TInt fromInclusive, TInt toExclusive, ParallelOptions parallelOptions, Action`1 body, Action`2 bodyWithState, Func`4 bodyWithLocal, Func`1 localInit, Action`1 localFinally)&#xD;
+[xUnit.net 00:00:01.36]            at System.Threading.Tasks.Parallel.For(Int32 fromInclusive, Int32 toExclusive, Action`1 body)&#xD;
+[xUnit.net 00:00:01.36]         c:\Users\TorchPochmak\Desktop\Help\SecureChat\Cryptography\CipherMode\ECB.cs(53,0): at Cryptography.CipherMode.ECB.DecryptECB(Byte[] data, ISymmetricEncryptionAlgorithm encryptor)&#xD;
+[xUnit.net 00:00:01.36]         c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\CipherModeTests.cs(27,0): at SecureChat.Cryptography.Tests.CipherModeTests.CipherMode_BlockSizeDetection_ShouldWork(Type algorithmType, Int32 expectedBlockSize)&#xD;
+[xUnit.net 00:00:01.36]            at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)&#xD;
+[xUnit.net 00:00:01.36]            at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)&#xD;
+[xUnit.net 00:00:01.36]         ----- Inner Stack Trace -----&#xD;
+[xUnit.net 00:00:01.36]            at System.Buffer.BlockCopy(Array src, Int32 srcOffset, Array dst, Int32 dstOffset, Int32 count)&#xD;
+[xUnit.net 00:00:01.36]         c:\Users\TorchPochmak\Desktop\Help\SecureChat\Cryptography\CipherMode\ECB.cs(59,0): at Cryptography.CipherMode.ECB.&lt;&gt;c__DisplayClass2_0.&lt;DecryptECB&gt;b__0(Int32 i)&#xD;
+[xUnit.net 00:00:01.36]            at System.Threading.Tasks.Parallel.&lt;&gt;c__DisplayClass19_0`2.&lt;ForWorker&gt;b__1(RangeWorker&amp; currentWorker, Int64 timeout, Boolean&amp; replicationDelegateYieldedBeforeCompletion)&#xD;
+[xUnit.net 00:00:01.36]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:01.37]            at System.Threading.Tasks.Parallel.&lt;&gt;c__DisplayClass19_0`2.&lt;ForWorker&gt;b__1(RangeWorker&amp; currentWorker, Int64 timeout, Boolean&amp; replicationDelegateYieldedBeforeCompletion)&#xD;
+[xUnit.net 00:00:01.37]            at System.Threading.Tasks.TaskReplicator.Replica.Execute()&#xD;
+Performance test completed in 3732ms&#xD;
+key: 9D-9B-D6-47-BB-B1-61-0E-E6-1D-A2-AA-18-37-19-70&#xD;
+[xUnit.net 00:00:03.95]       Assert.Equal() Failure: Collections differ&#xD;
+[xUnit.net 00:00:03.95]       Expected: [···, 13, 237]&#xD;
+[xUnit.net 00:00:03.95]       Actual:   [···, 13, 237, 0, 0, 0, ···]&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+[xUnit.net 00:00:03.95]                                ↑ (pos 17)&#xD;
+[xUnit.net 00:00:03.95]       Stack Trace:&#xD;
+[xUnit.net 00:00:03.95]         c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\CryptoTestBase.cs(66,0): at SecureChat.Cryptography.Tests.CryptoTestBase.TestRoundTrip[T](T algorithm, Byte[] originalData, Byte[] key)&#xD;
+[xUnit.net 00:00:03.95]         c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\AlgorithmComparisonTests.cs(230,0): at SecureChat.Cryptography.Tests.AlgorithmComparisonTests.AllAlgorithms_StressTest_ShouldWork()&#xD;
+[xUnit.net 00:00:03.95]            at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)&#xD;
+[xUnit.net 00:00:03.95]            at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)&#xD;
+[xUnit.net 00:00:03.95]       System.ArgumentException : Serpent key scheduler requires a 128-bit (16-byte) key&#xD;
+[xUnit.net 00:00:03.95]       Stack Trace:&#xD;
+[xUnit.net 00:00:03.95]         c:\Users\TorchPochmak\Desktop\Help\SecureChat\Cryptography\Serpent\Serpent.cs(141,0): at Cryptography.Serpent.Serpent.KeySchedule(Byte[] key)&#xD;
+[xUnit.net 00:00:03.95]         c:\Users\TorchPochmak\Desktop\Help\SecureChat\Cryptography\Serpent\Serpent.cs(36,0): at Cryptography.Serpent.Serpent..ctor(Byte[] key)&#xD;
+[xUnit.net 00:00:03.95]         c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\AlgorithmComparisonTests.cs(49,0): at SecureChat.Cryptography.Tests.AlgorithmComparisonTests.Serpent_ConsistencyTest_ShouldProduceConsistentResults()&#xD;
+[xUnit.net 00:00:03.95]            at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)&#xD;
+[xUnit.net 00:00:03.95]            at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: B8-D8-E5-DE-4A-BA-BB-B0-A1-77-D4-65-54-BD-D7-00&#xD;
+key: CB-6F-40-F8-41-9D-C2-27-14-C4-26-FA-C0-82-69-22&#xD;
+key: 23-13-15-D8-66-12-7E-71-81-75-62-BA-52-31-E6-C8&#xD;
+key: C1-38-97-FA-24-D7-83-46-C5-62-A7-94-CF-B7-78-C4&#xD;
+key: C1-38-97-FA-24-D7-83-46-C5-62-A7-94-CF-B7-78-C4&#xD;
+[xUnit.net 00:00:04.29]       Assert.Equal() Failure: Strings differ&#xD;
+[xUnit.net 00:00:04.30]       Expected: "Hello, World!"&#xD;
+[xUnit.net 00:00:04.30]       Actual:   "Hello, World!\0\0\0"&#xD;
+[xUnit.net 00:00:04.30]                               ↑ (pos 13)&#xD;
+key: 2D-AD-CF-9D-AC-77-DE-3A-5C-FF-AD-0B-65-A8-EB-D7&#xD;
+[xUnit.net 00:00:04.30]       Stack Trace:&#xD;
+[xUnit.net 00:00:04.30]         c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\AlgorithmComparisonTests.cs(169,0): at SecureChat.Cryptography.Tests.AlgorithmComparisonTests.AllAlgorithms_StringData_ShouldWork()&#xD;
+[xUnit.net 00:00:04.30]            at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)&#xD;
+[xUnit.net 00:00:04.30]            at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)&#xD;
+[xUnit.net 00:00:04.30]       Assert.NotEmpty() Failure: Collection was empty&#xD;
+[xUnit.net 00:00:04.30]       Stack Trace:&#xD;
+[xUnit.net 00:00:04.30]         c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\CryptoTestBase.cs(57,0): at SecureChat.Cryptography.Tests.CryptoTestBase.TestRoundTrip[T](T algorithm, Byte[] originalData, Byte[] key)&#xD;
+[xUnit.net 00:00:04.30]         c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Cryptography.Tests\AlgorithmComparisonTests.cs(131,0): at SecureChat.Cryptography.Tests.AlgorithmComparisonTests.AllAlgorithms_EdgeCases_ShouldHandleGracefully()&#xD;
+[xUnit.net 00:00:04.30]            at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)&#xD;
+[xUnit.net 00:00:04.30]            at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)&#xD;
+[xUnit.net 00:00:04.30]   Finished:    SecureChat.Cryptography.Tests&#xD;
+</StdOut>
+    </Output>
+    <RunInfos>
+      <RunInfo computerName="DESKTOP-LRFJRMC" outcome="Error" timestamp="2025-10-22T02:19:57.7697348+03:00">
+        <Text>[xUnit.net 00:00:00.22]     CFBTests.Encrypt_Decrypt_SerpentCBC_Padded [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="DESKTOP-LRFJRMC" outcome="Error" timestamp="2025-10-22T02:19:57.7733861+03:00">
+        <Text>[xUnit.net 00:00:00.23]     SerpentTests.Encrypt_Decrypt_MatchesBouncyCastle [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="DESKTOP-LRFJRMC" outcome="Error" timestamp="2025-10-22T02:19:57.7897669+03:00">
+        <Text>[xUnit.net 00:00:00.24]     SecureChat.Cryptography.Tests.CipherModeTests.CFB_FeedbackMode_ShouldWork [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="DESKTOP-LRFJRMC" outcome="Error" timestamp="2025-10-22T02:19:57.7902253+03:00">
+        <Text>[xUnit.net 00:00:00.24]     CFBTests.Encrypt_Decrypt_SerpentCFB_Padded [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="DESKTOP-LRFJRMC" outcome="Error" timestamp="2025-10-22T02:19:57.9570827+03:00">
+        <Text>[xUnit.net 00:00:00.32]     SecureChat.Cryptography.Tests.CipherModeTests.CTR_StreamCipher_ShouldWork [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="DESKTOP-LRFJRMC" outcome="Error" timestamp="2025-10-22T02:19:57.9596686+03:00">
+        <Text>[xUnit.net 00:00:00.32]     SecureChat.Cryptography.Tests.CipherModeTests.AllModes_Consistency_ShouldWork [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="DESKTOP-LRFJRMC" outcome="Error" timestamp="2025-10-22T02:19:57.9601621+03:00">
+        <Text>[xUnit.net 00:00:00.33]     SecureChat.Cryptography.Tests.CipherModeTests.AllModes_WithEmptyData_ShouldWork [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="DESKTOP-LRFJRMC" outcome="Error" timestamp="2025-10-22T02:19:57.9609791+03:00">
+        <Text>[xUnit.net 00:00:00.33]     SecureChat.Cryptography.Tests.CipherModeTests.AllModes_WithStringData_ShouldWork [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="DESKTOP-LRFJRMC" outcome="Error" timestamp="2025-10-22T02:19:57.9611744+03:00">
+        <Text>[xUnit.net 00:00:00.33]     CFBTests.Encrypt_Decrypt_RC5CFB_Padded [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="DESKTOP-LRFJRMC" outcome="Error" timestamp="2025-10-22T02:19:57.9622784+03:00">
+        <Text>[xUnit.net 00:00:00.33]     SecureChat.Cryptography.Tests.CipherModeTests.OFB_OutputFeedback_ShouldWork [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="DESKTOP-LRFJRMC" outcome="Error" timestamp="2025-10-22T02:19:57.9630782+03:00">
+        <Text>[xUnit.net 00:00:00.35]     CFBTests.Encrypt_Decrypt_SerpentOFB_Padded [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="DESKTOP-LRFJRMC" outcome="Error" timestamp="2025-10-22T02:19:57.9644552+03:00">
+        <Text>[xUnit.net 00:00:00.35]     CFBTests.Encrypt_Decrypt_SerpentECB_AllPaddings(mode: Zeros) [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="DESKTOP-LRFJRMC" outcome="Error" timestamp="2025-10-22T02:19:57.9701021+03:00">
+        <Text>[xUnit.net 00:00:00.36]     CFBTests.Encrypt_Decrypt_SerpentECB_AllPaddings(mode: PKCS7) [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="DESKTOP-LRFJRMC" outcome="Error" timestamp="2025-10-22T02:19:57.9709255+03:00">
+        <Text>[xUnit.net 00:00:00.36]     CFBTests.Encrypt_Decrypt_SerpentECB_AllPaddings(mode: ISO_10126) [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="DESKTOP-LRFJRMC" outcome="Error" timestamp="2025-10-22T02:19:57.9755936+03:00">
+        <Text>[xUnit.net 00:00:00.37]     CFBTests.Encrypt_Decrypt_SerpentECB_AllPaddings(mode: ANSI_X_923) [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="DESKTOP-LRFJRMC" outcome="Error" timestamp="2025-10-22T02:19:57.9812622+03:00">
+        <Text>[xUnit.net 00:00:00.37]     CFBTests.Encrypt_Decrypt_RC5OFB_Padded [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="DESKTOP-LRFJRMC" outcome="Error" timestamp="2025-10-22T02:19:57.9816056+03:00">
+        <Text>[xUnit.net 00:00:00.37]     CFBTests.Encrypt_Decrypt_SerpentECB_Padded [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="DESKTOP-LRFJRMC" outcome="Error" timestamp="2025-10-22T02:19:58.9080166+03:00">
+        <Text>[xUnit.net 00:00:01.36]     SecureChat.Cryptography.Tests.CipherModeTests.AllModes_Performance_ShouldCompleteInReasonableTime [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="DESKTOP-LRFJRMC" outcome="Error" timestamp="2025-10-22T02:19:58.9091197+03:00">
+        <Text>[xUnit.net 00:00:01.36]     SecureChat.Cryptography.Tests.CipherModeTests.CipherMode_BlockSizeDetection_ShouldWork(algorithmType: typeof(Cryptography.Serpent.Serpent), expectedBlockSize: 16) [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="DESKTOP-LRFJRMC" outcome="Error" timestamp="2025-10-22T02:20:01.5030304+03:00">
+        <Text>[xUnit.net 00:00:03.95]     SecureChat.Cryptography.Tests.AlgorithmComparisonTests.AllAlgorithms_StressTest_ShouldWork [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="DESKTOP-LRFJRMC" outcome="Error" timestamp="2025-10-22T02:20:01.5032315+03:00">
+        <Text>[xUnit.net 00:00:03.95]     SecureChat.Cryptography.Tests.AlgorithmComparisonTests.Serpent_ConsistencyTest_ShouldProduceConsistentResults [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="DESKTOP-LRFJRMC" outcome="Error" timestamp="2025-10-22T02:20:01.8403902+03:00">
+        <Text>[xUnit.net 00:00:04.29]     SecureChat.Cryptography.Tests.AlgorithmComparisonTests.AllAlgorithms_StringData_ShouldWork [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="DESKTOP-LRFJRMC" outcome="Error" timestamp="2025-10-22T02:20:01.8421046+03:00">
+        <Text>[xUnit.net 00:00:04.30]     SecureChat.Cryptography.Tests.AlgorithmComparisonTests.AllAlgorithms_EdgeCases_ShouldHandleGracefully [FAIL]</Text>
+      </RunInfo>
+    </RunInfos>
+  </ResultSummary>
+</TestRun>

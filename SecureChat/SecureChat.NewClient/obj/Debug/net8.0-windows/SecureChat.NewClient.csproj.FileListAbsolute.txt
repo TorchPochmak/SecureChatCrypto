@@ -1,0 +1,17 @@
+c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.NewClient\obj\Debug\net8.0-windows\MainWindow.baml
+c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.NewClient\obj\Debug\net8.0-windows\Views\ChatsView.baml
+c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.NewClient\obj\Debug\net8.0-windows\MainWindow.g.cs
+c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.NewClient\obj\Debug\net8.0-windows\Views\ChatsView.g.cs
+c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.NewClient\obj\Debug\net8.0-windows\App.g.cs
+c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.NewClient\obj\Debug\net8.0-windows\SecureChat.NewClient_MarkupCompile.cache
+c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.NewClient\obj\Debug\net8.0-windows\Views\LoginView.baml
+c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.NewClient\obj\Debug\net8.0-windows\Views\PersChatView.baml
+c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.NewClient\obj\Debug\net8.0-windows\Views\RegisterView.baml
+c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.NewClient\obj\Debug\net8.0-windows\Views\LoginView.g.cs
+c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.NewClient\obj\Debug\net8.0-windows\Views\PersChatView.g.cs
+c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.NewClient\obj\Debug\net8.0-windows\Views\RegisterView.g.cs
+c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.NewClient\obj\Debug\net8.0-windows\SecureChat.NewClient.g.resources
+c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.NewClient\obj\Debug\net8.0-windows\SecureChat.NewClient.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.NewClient\obj\Debug\net8.0-windows\SecureChat.NewClient.AssemblyInfoInputs.cache
+c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.NewClient\obj\Debug\net8.0-windows\SecureChat.NewClient.AssemblyInfo.cs
+c:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.NewClient\obj\Debug\net8.0-windows\SecureChat.NewClient.csproj.CoreCompileInputs.cache

@@ -1,0 +1,195 @@
+name: dockercompose8605679567964779242
+services:
+  init-kafka:
+    command:
+      - |2
+        # blocks until kafka is reachable
+        kafka-topics --bootstrap-server kafka:9092 --list
+        echo -e 'Creating kafka topics'
+        kafka-topics --bootstrap-server kafka:9092 --create --if-not-exists --topic chat-messages --replication-factor 1 --partitions 1
+        kafka-topics --bootstrap-server kafka:9092 --create --if-not-exists --topic chat-events --replication-factor 1 --partitions 1
+        echo -e 'Successfully created the following topics:'
+        kafka-topics --bootstrap-server kafka:9092 --list
+    depends_on:
+      kafka:
+        condition: service_started
+        required: true
+    entrypoint:
+      - /bin/sh
+      - -c
+    image: confluentinc/cp-kafka:6.1.1
+    networks:
+      default: null
+  kafka:
+    environment:
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka:9092
+      KAFKA_AUTO_CREATE_TOPICS_ENABLE: "true"
+      KAFKA_BROKER_ID: "1"
+      KAFKA_DEFAULT_REPLICATION_FACTOR: "1"
+      KAFKA_FETCH_MESSAGE_MAX_BYTES: "10485760"
+      KAFKA_INTER_BROKER_LISTENER_NAME: PLAINTEXT
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: PLAINTEXT:PLAINTEXT
+      KAFKA_LISTENERS: PLAINTEXT://0.0.0.0:9092
+      KAFKA_MAX_PARTITION_FETCH_BYTES: "10485760"
+      KAFKA_MESSAGE_MAX_BYTES: "10485760"
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: "1"
+      KAFKA_REPLICA_FETCH_MAX_BYTES: "10485760"
+      KAFKA_SOCKET_REQUEST_MAX_BYTES: "10485760"
+      KAFKA_ZOOKEEPER_CONNECT: zookeeper:2181
+    hostname: kafka
+    image: confluentinc/cp-kafka:6.1.1
+    networks:
+      securechat_network: null
+    ports:
+      - mode: ingress
+        target: 9092
+        published: "9097"
+        protocol: tcp
+  securechat.database:
+    image: postgres:latest
+    networks:
+      securechat_network: null
+    ports:
+      - mode: ingress
+        target: 5432
+        published: "5440"
+        protocol: tcp
+    volumes:
+      - type: volume
+        source: postgres_data
+        target: /var/lib/postgresql/data
+        volume: {}
+  securechat.server:
+    build:
+      context: C:\Users\TorchPochmak\Desktop\Help
+      dockerfile: SecureChat/SecureChat.Server/Dockerfile
+      args:
+        BUILD_CONFIGURATION: Debug
+        LAUNCHING_FROM_VS: "true"
+      labels:
+        com.microsoft.created-by: visual-studio
+        com.microsoft.visual-studio.project-name: SecureChat.Server
+      target: base
+    depends_on:
+      kafka:
+        condition: service_started
+        required: true
+      securechat.database:
+        condition: service_started
+        required: true
+    entrypoint:
+      - dotnet
+      - --roll-forward
+      - Major
+      - /VSTools/DistrolessHelper/DistrolessHelper.dll
+      - --wait
+    environment:
+      ASPNETCORE_LOGGING__CONSOLE__DISABLECOLORS: "true"
+      DOTNET_USE_POLLING_FILE_WATCHER: "1"
+      KAFKA_BOOTSTRAP_SERVERS: kafka:9092
+      NUGET_FALLBACK_PACKAGES: /.nuget/fallbackpackages
+    image: securechat-server:dev
+    labels:
+      com.microsoft.visualstudio.debuggee.arguments: ' --additionalProbingPath /.nuget/packages --additionalProbingPath /.nuget/fallbackpackages  "/app/bin/Debug/net8.0/SecureChat.Server.dll"'
+      com.microsoft.visualstudio.debuggee.killprogram: dotnet --roll-forward Major /VSTools/DistrolessHelper/DistrolessHelper.dll --stop dotnet
+      com.microsoft.visualstudio.debuggee.program: dotnet
+      com.microsoft.visualstudio.debuggee.workingdirectory: /app
+    networks:
+      securechat_network: null
+    ports:
+      - mode: ingress
+        target: 8080
+        published: "8080"
+        protocol: tcp
+    tty: true
+    volumes:
+      - type: volume
+        source: aspnet-data-protection-keys
+        target: /root/.aspnet/DataProtection-Keys
+        volume: {}
+      - type: bind
+        source: C:\Users\TorchPochmak\Desktop\Help\SecureChat\SecureChat.Server
+        target: /app
+        bind:
+          create_host_path: true
+      - type: bind
+        source: C:\Users\TorchPochmak\Desktop\Help
+        target: /src
+        bind:
+          create_host_path: true
+      - type: bind
+        source: C:\Users\TorchPochmak\vsdbg\vs2017u5
+        target: /remote_debugger
+        bind:
+          create_host_path: true
+      - type: bind
+        source: C:\Users\TorchPochmak\.nuget\packages
+        target: /.nuget/packages
+        read_only: true
+        bind:
+          create_host_path: true
+      - type: bind
+        source: C:\Program Files (x86)\Microsoft Visual Studio\Shared\NuGetPackages
+        target: /.nuget/fallbackpackages
+        read_only: true
+        bind:
+          create_host_path: true
+      - type: bind
+        source: C:\Users\TorchPochmak\AppData\Roaming\ASP.NET\Https
+        target: /root/.aspnet/https
+        read_only: true
+        bind:
+          create_host_path: true
+      - type: bind
+        source: C:\Users\TorchPochmak\AppData\Roaming\ASP.NET\Https
+        target: /home/app/.aspnet/https
+        read_only: true
+        bind:
+          create_host_path: true
+      - type: bind
+        source: C:\Users\TorchPochmak\AppData\Roaming\Microsoft\UserSecrets
+        target: /root/.microsoft/usersecrets
+        read_only: true
+        bind:
+          create_host_path: true
+      - type: bind
+        source: C:\Users\TorchPochmak\AppData\Roaming\Microsoft\UserSecrets
+        target: /home/app/.microsoft/usersecrets
+        read_only: true
+        bind:
+          create_host_path: true
+      - type: bind
+        source: C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Sdks\Microsoft.Docker.Sdk\tools\linux-x64\net8.0
+        target: /VSTools
+        read_only: true
+        bind:
+          create_host_path: true
+      - type: bind
+        source: C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\HotReload
+        target: /HotReloadAgent
+        read_only: true
+        bind:
+          create_host_path: true
+  zookeeper:
+    environment:
+      ZOOKEEPER_CLIENT_PORT: "2181"
+      ZOOKEEPER_TICK_TIME: "2000"
+    image: confluentinc/cp-zookeeper:latest
+    networks:
+      securechat_network: null
+    ports:
+      - mode: ingress
+        target: 2181
+        published: "2185"
+        protocol: tcp
+networks:
+  default:
+    name: dockercompose8605679567964779242_default
+  securechat_network:
+    name: nice_securechat_network
+    driver: bridge
+volumes:
+  aspnet-data-protection-keys:
+    name: dockercompose8605679567964779242_aspnet-data-protection-keys
+  postgres_data:
+    name: dockercompose8605679567964779242_postgres_data

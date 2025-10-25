@@ -1,0 +1,43 @@
+networks:
+  securechat_network:
+    name: nice_securechat_network
+    driver: bridge
+
+services:
+
+  securechat.server:
+    networks:
+      - securechat_network
+    image: securechat-server
+    environment:
+      REDIS_CONNECTION: redis:6379
+    volumes:
+      - aspnet-data-protection-keys:/root/.aspnet/DataProtection-Keys
+    build:
+      context: .
+      dockerfile: SecureChat/SecureChat.Server/Dockerfile
+    ports:
+      - "8080:8080"
+    depends_on:
+      - securechat.database
+      - redis
+  
+  securechat.database:
+    image: postgres:latest
+    ports:
+      - "5440:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    networks:
+      - securechat_network
+
+  redis:
+    image: redis:7-alpine
+    container_name: securechat-redis
+    ports:
+      - "6379:6379"
+    networks:
+      - securechat_network
+volumes:
+  postgres_data:
+  aspnet-data-protection-keys:

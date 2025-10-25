@@ -1,0 +1,61 @@
+name: dockercompose8605679567964779242
+services:
+  redis:
+    container_name: securechat-redis
+    image: redis:7-alpine
+    networks:
+      securechat_network: null
+    ports:
+      - mode: ingress
+        target: 6379
+        published: "6379"
+        protocol: tcp
+  securechat.database:
+    image: postgres:latest
+    networks:
+      securechat_network: null
+    ports:
+      - mode: ingress
+        target: 5432
+        published: "5440"
+        protocol: tcp
+    volumes:
+      - type: volume
+        source: postgres_data
+        target: /var/lib/postgresql/data
+        volume: {}
+  securechat.server:
+    build:
+      context: C:\Users\TorchPochmak\Desktop\Help
+      dockerfile: SecureChat/SecureChat.Server/Dockerfile
+    depends_on:
+      redis:
+        condition: service_started
+        required: true
+      securechat.database:
+        condition: service_started
+        required: true
+    environment:
+      REDIS_CONNECTION: redis:6379
+    image: securechat-server
+    networks:
+      securechat_network: null
+    ports:
+      - mode: ingress
+        target: 8080
+        published: "8080"
+        protocol: tcp
+    volumes:
+      - type: volume
+        source: aspnet-data-protection-keys
+        target: /root/.aspnet/DataProtection-Keys
+        volume: {}
+networks:
+  securechat_network:
+    name: nice_securechat_network
+    driver: bridge
+volumes:
+  aspnet-data-protection-keys:
+    name: dockercompose8605679567964779242_aspnet-data-protection-keys
+  postgres_data:
+    name: dockercompose8605679567964779242_postgres_data

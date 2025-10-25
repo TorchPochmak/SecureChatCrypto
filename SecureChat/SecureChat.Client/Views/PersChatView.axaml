@@ -1,0 +1,127 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="using:SecureChat.Client.ViewModels"
+             x:Class="SecureChat.Client.Views.PersChatView"
+             x:DataType="vm:PersChatViewModel"
+             x:Name="Root">
+  <Grid RowDefinitions="Auto,*,Auto,Auto" Margin="20"
+    DragDrop.AllowDrop="{Binding CanSendMessages}"
+    DragDrop.DragOver="OnDragOver"
+    DragDrop.Drop="OnDrop">
+
+    <!-- Header with Chat Name and Back Button -->
+    <Grid Grid.Row="0" Margin="0,0,0,10">
+      <Grid.ColumnDefinitions>
+        <ColumnDefinition Width="*"/>
+        <ColumnDefinition Width="Auto"/>
+      </Grid.ColumnDefinitions>
+      <StackPanel>
+        <TextBlock Text="{Binding ChatName}" FontSize="24" FontWeight="Bold" VerticalAlignment="Center"/>
+        <TextBlock Text="{Binding Error}" Foreground="Red" IsVisible="{Binding Error, Converter={x:Static StringConverters.IsNotNullOrEmpty}}"/>
+      </StackPanel>
+      <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="8">
+        <Button Content="Leave Chat" Command="{Binding LeaveChatCommand}" IsVisible="{Binding ShowLeave}"/>
+        <Button Content="Main Menu" Command="{Binding MainMenuCommand}"/>
+      </StackPanel>
+    </Grid>
+
+    <!-- Messages List -->
+    <Grid Grid.Row="1">
+      <ScrollViewer Name="MessagesScroll">
+        <ItemsControl ItemsSource="{Binding Messages}">
+          <ItemsControl.ItemTemplate>
+            <DataTemplate x:DataType="vm:MessageModel">
+              <Border Margin="5"
+                      Padding="10"
+                      CornerRadius="8"
+                      Background="Gainsboro"
+                      BorderBrush="Gray"
+                      BorderThickness="2">
+                <StackPanel Spacing="4">
+                  <TextBlock Text="{Binding SenderUsername}" FontWeight="Bold"/>
+                  <TextBlock Text="{Binding Content}" TextWrapping="Wrap"/>
+
+                  <!-- File Message -->
+                  <StackPanel IsVisible="{Binding FileName, Converter={x:Static StringConverters.IsNotNullOrEmpty}}"
+                            Margin="0,5,0,0"
+                            Spacing="5">
+                    <TextBlock Text="{Binding FileName}" FontStyle="Italic"/>
+                    <Button Content="Download File"
+                            Command="{Binding DataContext.DownloadFileCommand, ElementName=Root}"
+                            CommandParameter="{Binding .}"/>
+                  </StackPanel>
+
+                  <TextBlock Text="{Binding SentAt}"
+                           FontSize="10"
+                           Foreground="#666666"
+                           Margin="0,5,0,0"/>
+                </StackPanel>
+              </Border>
+            </DataTemplate>
+          </ItemsControl.ItemTemplate>
+        </ItemsControl>
+      </ScrollViewer>
+
+      <!-- Drag & Drop Overlay -->
+      <Border IsVisible="{Binding IsDragOver}"
+              Background="#66000000"
+              CornerRadius="8"
+              BorderBrush="#99FFFFFF"
+              BorderThickness="2">
+        <TextBlock Text="Drop files to upload"
+                   HorizontalAlignment="Center"
+                   VerticalAlignment="Center"
+                   Foreground="White"
+                   FontSize="20"/>
+      </Border>
+    </Grid>
+
+    <!-- Chat Actions (Accept/Decline) -->
+    <StackPanel Grid.Row="2"
+                Orientation="Horizontal"
+                HorizontalAlignment="Center"
+                Spacing="10"
+                Margin="0,10"
+                IsVisible="{Binding ShowAcceptDecline}">
+      <Button Content="Accept Chat"
+              Command="{Binding AcceptInvitationCommand}"
+              IsEnabled="{Binding !IsLoading}"
+              Background="Green"/>
+      <Button Content="Decline Chat"
+              Command="{Binding DeclineCommand}"
+              IsEnabled="{Binding !IsLoading}"
+              Background="Red"/>
+    </StackPanel>
+
+    <!-- Message Input Area -->
+    <Grid Grid.Row="3" IsEnabled="{Binding CanSendMessages}">
+      <Grid.ColumnDefinitions>
+        <ColumnDefinition Width="*"/>
+        <ColumnDefinition Width="Auto"/>
+      </Grid.ColumnDefinitions>
+
+      <TextBox Text="{Binding NewMessage}"
+               Watermark="Type your message here..."
+               AcceptsReturn="True"
+               Height="40"/>
+
+      <StackPanel Grid.Column="1"
+                  Orientation="Horizontal"
+                  Spacing="8"
+                  Margin="8,0,0,0">
+        <Button Content="Send"
+                Command="{Binding SendMessageCommand}"
+                IsEnabled="{Binding !IsUploading}">
+          <Button.IsEnabled>
+            <Binding Path="!IsUploading"/>
+          </Button.IsEnabled>
+        </Button>
+        <Button Content="Upload File"
+                Command="{Binding UploadFileCommand}"
+                IsEnabled="{Binding !IsUploading}"/>
+      </StackPanel>
+    </Grid>
+  </Grid>
+  
+
+</UserControl>

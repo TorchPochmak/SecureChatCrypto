@@ -1,0 +1,19 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="using:SecureChat.Client.ViewModels"
+             x:Class="SecureChat.Client.Views.LoginView"
+             x:DataType="vm:LoginViewModel">
+    <Grid RowDefinitions="Auto,Auto,Auto,Auto,Auto,Auto" Margin="40">
+        <TextBlock Text="Login" FontSize="24" HorizontalAlignment="Center" Margin="0,0,0,20"/>
+        <StackPanel Grid.Row="1" Spacing="10">
+            <TextBox Watermark="Email" Text="{Binding Email}" IsEnabled="{Binding !IsLoading}"/>
+            <TextBox Watermark="Password" Text="{Binding Password}" PasswordChar="*" IsEnabled="{Binding !IsLoading}"/>
+        </StackPanel>
+        <TextBlock Grid.Row="2" Text="{Binding Error}" Foreground="Red" Margin="0,10,0,0"/>
+        <Button Grid.Row="3" Content="Login" Command="{Binding LoginCommand}" IsEnabled="{Binding !IsLoading}"/>
+        <StackPanel Grid.Row="4" Margin="0,10,0,0" HorizontalAlignment="Center" Orientation="Horizontal">
+            <TextBlock Text="Don't have an account? "/>
+            <Button Content="Sign up" Click="SignUpHyperlink_Click" Padding="0" Background="Transparent" BorderThickness="0"/>
+        </StackPanel>
+    </Grid>
+</UserControl>

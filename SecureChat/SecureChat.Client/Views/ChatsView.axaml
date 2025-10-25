@@ -1,0 +1,83 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="using:SecureChat.Client.ViewModels"
+             x:Class="SecureChat.Client.Views.ChatsView"
+             x:DataType="vm:ChatsViewModel"
+             x:Name="Root">
+    <Grid RowDefinitions="Auto,Auto,*,Auto" Margin="20">
+        <!-- Header with user info and error message -->
+        <Grid Grid.Row="0">
+            <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Spacing="10">
+                <TextBlock Text="Chats" FontSize="24" FontWeight="Bold"/>
+                <TextBlock Text="|" FontSize="24" Margin="5,0"/>
+                <TextBlock Text="{Binding CurrentUser.Username}" FontSize="18"/>
+                <Button Content="Logout" Command="{Binding LogoutCommand}"/>
+            </StackPanel>
+            <!-- Error message in top right -->
+            <TextBlock Text="{Binding Error}" 
+                       Foreground="Red" 
+                       HorizontalAlignment="Right" 
+                       VerticalAlignment="Center"
+                       Margin="0,0,10,0"/>
+        </Grid>
+
+        <!-- Search bar and crypto config -->
+        <StackPanel Grid.Row="1" Orientation="Horizontal" Spacing="10" Margin="0,10,0,10">
+            <TextBox Width="200" Watermark="Search users..." Text="{Binding SearchQuery}" IsEnabled="{Binding !IsLoading}"/>
+            <Button Content="Search" Command="{Binding SearchCommand}" IsEnabled="{Binding !IsLoading}"/>
+            <ComboBox Width="100" ItemsSource="{Binding Algorithms}" SelectedItem="{Binding Algorithm}" IsEnabled="{Binding !CreatingChat}"/>
+            <ComboBox Width="100" ItemsSource="{Binding Paddings}" SelectedItem="{Binding Padding}" IsEnabled="{Binding !CreatingChat}"/>
+            <ComboBox Width="100" ItemsSource="{Binding Modes}" SelectedItem="{Binding Mode}" IsEnabled="{Binding !CreatingChat}"/>
+        </StackPanel>
+
+        <!-- Chat/user list -->
+        <Grid Grid.Row="2" ColumnDefinitions="*,*">
+            <!-- Users (search results) -->
+            <StackPanel Grid.Column="0">
+                <TextBlock Text="Users" FontWeight="Bold"/>
+                <ItemsControl ItemsSource="{Binding Users}">
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate x:DataType="vm:UserModel">
+                            <Button Content="{Binding Username}" Margin="0,2"
+                                    Command="{Binding DataContext.CreateChatCommand, ElementName=Root}"
+                                    CommandParameter="{Binding Id}"/>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+                <TextBlock Text="No users found" IsVisible="{Binding !Users.Count}" FontStyle="Italic"/>
+            </StackPanel>
+            <!-- Chats -->
+            <StackPanel Grid.Column="1">
+                <TextBlock Text="Your Chats" FontWeight="Bold"/>
+                <ItemsControl ItemsSource="{Binding Chats}">
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate x:DataType="vm:ChatModel">
+                            <Button Margin="0,2"
+                                    Command="{Binding DataContext.OpenChatCommand, ElementName=Root}"
+                                    CommandParameter="{Binding Id}">
+                                <StackPanel Orientation="Horizontal" Spacing="10">
+                                    <TextBlock Text="{Binding Name}" FontWeight="SemiBold"/>
+                                    <TextBlock Text="{Binding LastMessage}" FontStyle="Italic"/>
+                                </StackPanel>
+                            </Button>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+                <TextBlock Text="No chats yet" IsVisible="{Binding !Chats.Count}" FontStyle="Italic"/>
+            </StackPanel>
+        </Grid>
+
+        <!-- Loading indicator -->
+        <Border Grid.RowSpan="4" Background="#80000000" IsVisible="{Binding IsLoading}">
+            <TextBlock Text="Loading..." Foreground="White" FontSize="24" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+        </Border>
+
+        <!-- Start Chat Button -->
+        <Button Grid.Row="3" 
+               Content="Search Users" 
+               Command="{Binding SearchCommand}"
+               HorizontalAlignment="Right" 
+               Margin="0,10,0,0"
+               IsEnabled="{Binding !IsLoading}"/>
+    </Grid>
+</UserControl>
